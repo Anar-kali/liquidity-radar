@@ -1,6 +1,30 @@
 {
- "dealCount": 693,
+ "dealCount": 692,
  "deals": [
+  {
+   "amountCr": 17850.0,
+   "amountRaw": "just over ₦2 trillion [$1.47 billion] (from article)",
+   "company": "Dangote Group",
+   "confidence": "medium",
+   "confirmed": false,
+   "createdAt": "2026-11-29T08:32:27.113500+00:00",
+   "dealType": "IPO-OFS",
+   "enrichmentState": null,
+   "id": 1449,
+   "individuals": [
+    "Aliko Dangote"
+   ],
+   "listed": false,
+   "oneLine": "Aliko Dangote is taking the Dangote Group refinery public in an IPO.",
+   "primaryOutlet": "Mint",
+   "seller": "Aliko Dangote",
+   "sizeBand": null,
+   "sizeSource": "stated",
+   "sourceCount": 1,
+   "ticker": null,
+   "updatedAt": "2026-11-29T08:32:34.227183+00:00",
+   "updates": []
+  },
   {
    "amountCr": 150.0,
    "amountRaw": "₹150 crore",
@@ -787,7 +811,7 @@
    "seller": null,
    "sizeBand": null,
    "sizeSource": "unknown",
-   "sourceCount": 3,
+   "sourceCount": 4,
    "ticker": null,
    "updatedAt": "2026-11-25T08:49:13.363178+00:00",
    "updates": [
@@ -798,6 +822,10 @@
     {
      "attachedAt": "2026-11-28T12:02:19.607552+00:00",
      "title": "Tata Sons’ shareholder charities seek to halt board meeting over chairman’s reappointment"
+    },
+    {
+     "attachedAt": "2026-11-29T08:32:27.108405+00:00",
+     "title": "Tata Sons listing back on the table: Board set to push IPO proposal despite Noel Tata opposition"
     }
    ]
   },
@@ -20869,56 +20897,9 @@
    "ticker": null,
    "updatedAt": "2026-08-31T09:31:22.442679+00:00",
    "updates": []
-  },
-  {
-   "amountCr": 750.0,
-   "amountRaw": "$90 Mn ≈ 750 Cr INR (at 88 INR/USD)",
-   "company": "DealShare",
-   "confidence": "medium",
-   "confirmed": false,
-   "createdAt": "2026-08-31T08:31:32.938418+00:00",
-   "dealType": "strategic buyout",
-   "enrichmentState": null,
-   "id": 653,
-   "individuals": [],
-   "listed": false,
-   "oneLine": "Truemeds acquiring DealShare at $90 Mn; founders cash out",
-   "primaryOutlet": "Inc42",
-   "seller": "DealShare founders/shareholders",
-   "sizeBand": null,
-   "sizeSource": "stated",
-   "sourceCount": 1,
-   "ticker": null,
-   "updatedAt": "2026-08-31T08:31:32.938418+00:00",
-   "updates": []
-  },
-  {
-   "amountCr": null,
-   "amountRaw": null,
-   "company": "AI Company (unnamed)",
-   "confidence": "medium",
-   "confirmed": false,
-   "createdAt": "2026-08-31T08:31:32.932813+00:00",
-   "dealType": "IPO-OFS",
-   "enrichmentState": null,
-   "id": 652,
-   "individuals": [
-    "Ashish Kacholia",
-    "Mukul Agrawal"
-   ],
-   "listed": false,
-   "oneLine": "Unnamed AI company planning IPO; Ashish Kacholia and Mukul Agrawal hold stakes",
-   "primaryOutlet": "Trade Brains",
-   "seller": null,
-   "sizeBand": null,
-   "sizeSource": "unknown",
-   "sourceCount": 1,
-   "ticker": null,
-   "updatedAt": "2026-08-31T08:31:32.932813+00:00",
-   "updates": []
   }
  ],
  "feedWindowDays": 90,
- "generatedAt": "2026-11-28T15:32:29.650626+00:00",
- "totalDeals": 1096
+ "generatedAt": "2026-11-29T08:32:34.227183+00:00",
+ "totalDeals": 1097
 }
