@@ -1,6 +1,147 @@
 {
- "dealCount": 693,
+ "dealCount": 690,
  "deals": [
+  {
+   "amountCr": null,
+   "amountRaw": null,
+   "company": "Tata Sons",
+   "confidence": "medium",
+   "confirmed": false,
+   "createdAt": "2026-11-29T14:16:21.444132+00:00",
+   "dealType": "other",
+   "enrichmentState": "failed",
+   "id": 1457,
+   "individuals": [
+    "N Chandrasekaran"
+   ],
+   "listed": false,
+   "oneLine": "Tata Sons board meets to discuss IPO roadmap.",
+   "primaryOutlet": "Zee Business",
+   "seller": null,
+   "sizeBand": "OVER_2000",
+   "sizeSource": "band",
+   "sourceCount": 2,
+   "ticker": null,
+   "updatedAt": "2026-11-29T14:16:21.444132+00:00",
+   "updates": [
+    {
+     "attachedAt": "2026-11-29T14:16:21.452006+00:00",
+     "title": "Tata Sons board to discuss way ahead on listing, Chandra reappointment amid Noel concerns"
+    }
+   ]
+  },
+  {
+   "amountCr": 200.0,
+   "amountRaw": "Rs 200 Cr",
+   "company": "Adventures Overland",
+   "confidence": "medium",
+   "confirmed": false,
+   "createdAt": "2026-11-29T14:16:21.437380+00:00",
+   "dealType": "DRHP filing",
+   "enrichmentState": null,
+   "id": 1456,
+   "individuals": [
+    "Sanjay Madan"
+   ],
+   "listed": false,
+   "oneLine": "Adventures Overland aims for Rs 200 Cr revenue by FY30 and plans IPO.",
+   "primaryOutlet": "Rediff MoneyWiz",
+   "seller": null,
+   "sizeBand": null,
+   "sizeSource": "stated",
+   "sourceCount": 1,
+   "ticker": null,
+   "updatedAt": "2026-11-29T14:16:42.542692+00:00",
+   "updates": []
+  },
+  {
+   "amountCr": 10000.0,
+   "amountRaw": "Rs 10,000 crore (from article)",
+   "company": "State power utilities",
+   "confidence": "medium",
+   "confirmed": false,
+   "createdAt": "2026-11-29T14:16:21.430314+00:00",
+   "dealType": "DRHP filing",
+   "enrichmentState": null,
+   "id": 1455,
+   "individuals": [],
+   "listed": false,
+   "oneLine": "States line up power utility listings.",
+   "primaryOutlet": "The New Indian Express",
+   "seller": "Maharashtra State Electricity Distribution Company Ltd",
+   "sizeBand": null,
+   "sizeSource": "stated",
+   "sourceCount": 1,
+   "ticker": null,
+   "updatedAt": "2026-11-29T14:16:38.422223+00:00",
+   "updates": []
+  },
+  {
+   "amountCr": null,
+   "amountRaw": null,
+   "company": "Multiple Companies",
+   "confidence": "medium",
+   "confirmed": false,
+   "createdAt": "2026-11-29T14:16:21.388418+00:00",
+   "dealType": "DRHP filing",
+   "enrichmentState": "failed",
+   "id": 1454,
+   "individuals": [],
+   "listed": false,
+   "oneLine": "SEBI gives IPO nod to 8 companies.",
+   "primaryOutlet": "NewsBytes",
+   "seller": null,
+   "sizeBand": null,
+   "sizeSource": "unknown",
+   "sourceCount": 1,
+   "ticker": null,
+   "updatedAt": "2026-11-29T14:16:21.388418+00:00",
+   "updates": []
+  },
+  {
+   "amountCr": 280.0,
+   "amountRaw": "Rs 280 Cr",
+   "company": "IGI",
+   "confidence": "medium",
+   "confirmed": false,
+   "createdAt": "2026-11-29T14:16:21.045030+00:00",
+   "dealType": "block deal",
+   "enrichmentState": null,
+   "id": 1453,
+   "individuals": [],
+   "listed": false,
+   "oneLine": "Blackstone sells 1.55% IGI stake for Rs 280 Cr to meet norms.",
+   "primaryOutlet": "Rediff MoneyWiz",
+   "seller": "Blackstone",
+   "sizeBand": null,
+   "sizeSource": "stated",
+   "sourceCount": 1,
+   "ticker": null,
+   "updatedAt": "2026-11-29T14:16:31.754492+00:00",
+   "updates": []
+  },
+  {
+   "amountCr": 1663.0,
+   "amountRaw": "₹1,663 Crore",
+   "company": "Pricol",
+   "confidence": "medium",
+   "confirmed": false,
+   "createdAt": "2026-11-29T14:16:21.028188+00:00",
+   "dealType": "promoter sale",
+   "enrichmentState": "failed",
+   "id": 1452,
+   "individuals": [],
+   "listed": true,
+   "oneLine": "Pricol's ₹1,663 crore promoter stake sale raises valuation concerns.",
+   "primaryOutlet": "Trade Brains",
+   "seller": "promoter",
+   "sizeBand": null,
+   "sizeSource": "stated",
+   "sourceCount": 1,
+   "ticker": "PRICOLLTD.NS",
+   "updatedAt": "2026-11-29T14:16:21.028188+00:00",
+   "updates": []
+  },
   {
    "amountCr": 2044.8,
    "amountRaw": "$246 mn",
@@ -18,10 +159,15 @@
    "seller": "British American Tobacco",
    "sizeBand": null,
    "sizeSource": "stated",
-   "sourceCount": 1,
+   "sourceCount": 2,
    "ticker": "ITCHOTELS.NS",
    "updatedAt": "2026-11-29T09:17:15.369171+00:00",
-   "updates": []
+   "updates": [
+    {
+     "attachedAt": "2026-11-29T14:16:21.424462+00:00",
+     "title": "BAT To Exit ITC Hotels, Sell Entire Stake In Rs 2,289-Crore Block Deal"
+    }
+   ]
   },
   {
    "amountCr": 17850.0,
@@ -67,10 +213,23 @@
    "seller": "Batuk Popatlal Shah and Joy Joseph Malamel",
    "sizeBand": null,
    "sizeSource": "stated",
-   "sourceCount": 1,
+   "sourceCount": 4,
    "ticker": null,
    "updatedAt": "2026-11-28T15:32:29.650626+00:00",
-   "updates": []
+   "updates": [
+    {
+     "attachedAt": "2026-11-29T14:16:21.396403+00:00",
+     "title": "Craftsman Automation Limited Approves EATA Deal With ₹150 Crore Cap"
+    },
+    {
+     "attachedAt": "2026-11-29T14:16:21.398673+00:00",
+     "title": "Craftsman Automation to acquire 100% stake in EATA for ₹150 cr; invest ₹110 cr in German arm"
+    },
+    {
+     "attachedAt": "2026-11-29T14:16:21.400746+00:00",
+     "title": "Craftsman Automation to acquire EATA for up to ₹150 crore"
+    }
+   ]
   },
   {
    "amountCr": null,
@@ -227,8 +386,8 @@
    "updates": []
   },
   {
-   "amountCr": 26400.0,
-   "amountRaw": "$3 Billion-Plus",
+   "amountCr": 15510.0,
+   "amountRaw": "INR 15,510 crore",
    "company": "APL Apollo",
    "confidence": "medium",
    "confirmed": false,
@@ -240,12 +399,12 @@
    "listed": true,
    "oneLine": "Market regulator reviews Tata Steel's $3 billion-plus acquisition of APL Apollo.",
    "primaryOutlet": "BigGo Finance",
-   "seller": null,
+   "seller": "promoter",
    "sizeBand": null,
    "sizeSource": "stated",
-   "sourceCount": 5,
+   "sourceCount": 6,
    "ticker": "APLAPOLLO.NS",
-   "updatedAt": "2026-11-28T12:02:18.879928+00:00",
+   "updatedAt": "2026-11-29T14:16:21.018014+00:00",
    "updates": [
     {
      "attachedAt": "2026-11-28T12:02:18.883836+00:00",
@@ -262,6 +421,10 @@
     {
      "attachedAt": "2026-11-28T12:02:19.613649+00:00",
      "title": "India markets regulator examining Tata Steel-APL Apollo deal, sources say"
+    },
+    {
+     "attachedAt": "2026-11-29T14:16:21.016515+00:00",
+     "title": "Tata Steel buys APL Apollo promoter stake for INR 15,510 crore, plus open offer"
     }
    ]
   },
@@ -390,7 +553,7 @@
    "seller": null,
    "sizeBand": null,
    "sizeSource": "stated",
-   "sourceCount": 4,
+   "sourceCount": 5,
    "ticker": null,
    "updatedAt": "2026-11-28T12:02:18.829622+00:00",
    "updates": [
@@ -405,12 +568,16 @@
     {
      "attachedAt": "2026-11-28T15:32:19.114873+00:00",
      "title": "Swaraj Green Power and Fuel Limited"
+    },
+    {
+     "attachedAt": "2026-11-29T14:16:21.051741+00:00",
+     "title": "Swaraj Green Power files IPO papers with SEBI to raise Rs 1,100 crore for debt"
     }
    ]
   },
   {
-   "amountCr": 150.0,
-   "amountRaw": "₹150 Cr",
+   "amountCr": 799.88,
+   "amountRaw": "₹799.88 Crore",
    "company": "Swara Baby Products",
    "confidence": "medium",
    "confirmed": false,
@@ -425,9 +592,9 @@
    "seller": "FirstCry",
    "sizeBand": null,
    "sizeSource": "stated",
-   "sourceCount": 5,
+   "sourceCount": 7,
    "ticker": null,
-   "updatedAt": "2026-11-28T12:02:55.026141+00:00",
+   "updatedAt": "2026-11-29T14:16:21.422049+00:00",
    "updates": [
     {
      "attachedAt": "2026-11-28T12:02:18.871745+00:00",
@@ -444,6 +611,14 @@
     {
      "attachedAt": "2026-11-28T12:02:19.592522+00:00",
      "title": "FirstCry Halves Stake Sale To ₹150 Cr In Swara Baby IPO"
+    },
+    {
+     "attachedAt": "2026-11-29T14:16:21.407959+00:00",
+     "title": "Swara prioritises 90% fresh issue before OFS in shortfall"
+    },
+    {
+     "attachedAt": "2026-11-29T14:16:21.421078+00:00",
+     "title": "Swara Baby Products Ltd. IPO: ₹799.88 Crore Mainboard Issue Opens December 2, 2026"
     }
    ]
   },
@@ -511,7 +686,7 @@
    "seller": "Sterlite Electric",
    "sizeBand": null,
    "sizeSource": "stated",
-   "sourceCount": 4,
+   "sourceCount": 5,
    "ticker": null,
    "updatedAt": "2026-11-28T12:02:42.047328+00:00",
    "updates": [
@@ -526,6 +701,10 @@
     {
      "attachedAt": "2026-11-28T12:02:18.845693+00:00",
      "title": "SEBI IPO Approvals: Eight Companies Including Sterlite Electric and Svatantra Microfin Cleared to List"
+    },
+    {
+     "attachedAt": "2026-11-29T14:16:21.347569+00:00",
+     "title": "Upcoming IPOs: Sterlite, Svatantra among 8 firms cleared by SEBI; 2 withdraw, fundraise plans top ₹4,870 crore"
     }
    ]
   },
@@ -628,7 +807,7 @@
    "seller": "Schaeffler India promoter",
    "sizeBand": null,
    "sizeSource": "stated",
-   "sourceCount": 4,
+   "sourceCount": 5,
    "ticker": "SCHAEFFLER.NS",
    "updatedAt": "2026-11-28T12:02:16.922399+00:00",
    "updates": [
@@ -643,6 +822,10 @@
     {
      "attachedAt": "2026-11-28T12:02:18.489087+00:00",
      "title": "Block Deals: Schaeffler India promoter sells 6.5% stake; Norwest Venture Partners offloads over 2% in..."
+    },
+    {
+     "attachedAt": "2026-11-29T14:16:21.025785+00:00",
+     "title": "Schaeffler India Promoter Entity Sells 1,01,59,738 Shares on NSE"
     }
    ]
   },
@@ -776,7 +959,7 @@
    "seller": "LG ELECTRONICS INC",
    "sizeBand": null,
    "sizeSource": "stated",
-   "sourceCount": 4,
+   "sourceCount": 5,
    "ticker": "LGEINDIA.NS",
    "updatedAt": "2026-11-26T22:55:28.944608+00:00",
    "updates": [
@@ -791,6 +974,10 @@
     {
      "attachedAt": "2026-11-28T12:02:17.872040+00:00",
      "title": "LG Electronics To Sell Up To 2% Stake In India Arm For Rs 2,320 Cr"
+    },
+    {
+     "attachedAt": "2026-11-29T14:16:19.796199+00:00",
+     "title": "LG Electronics India promoter sells 2% stake via ₹2,405 crore block trade"
     }
    ]
   },
@@ -1286,7 +1473,7 @@
    "seller": "Promoters",
    "sizeBand": null,
    "sizeSource": "stated",
-   "sourceCount": 5,
+   "sourceCount": 6,
    "ticker": null,
    "updatedAt": "2026-11-21T11:03:00.107882+00:00",
    "updates": [
@@ -1305,6 +1492,10 @@
     {
      "attachedAt": "2026-11-28T12:02:18.822104+00:00",
      "title": "NLC India Renewables DRHP: structure, financial profile and key risks for IPO advisors"
+    },
+    {
+     "attachedAt": "2026-11-29T14:16:21.393964+00:00",
+     "title": "NLC India Renewables IPO: What the Draft Prospectus Tells Investors so Far"
     }
    ]
   },
@@ -5229,7 +5420,7 @@
    "seller": "Promoters / Existing Shareholders",
    "sizeBand": null,
    "sizeSource": "stated",
-   "sourceCount": 7,
+   "sourceCount": 8,
    "ticker": null,
    "updatedAt": "2026-10-23T07:16:09.614053+00:00",
    "updates": [
@@ -5256,6 +5447,10 @@
     {
      "attachedAt": "2026-10-26T04:01:13.689802+00:00",
      "title": "Integris Medtech Limited"
+    },
+    {
+     "attachedAt": "2026-11-29T14:16:21.416028+00:00",
+     "title": "Medical technology platform Integris Medtech IPO to hit Dalal Street on December 4 with Rs 600 crore fresh issue"
     }
    ]
   },
@@ -20595,333 +20790,9 @@
      "title": "CNBC-TV18 Newsbreak confirmed: ITC Infotech to buy 22.1% Happiest Minds stake for ₹1,330 crore"
     }
    ]
-  },
-  {
-   "amountCr": 1033.71,
-   "amountRaw": "₹209 per share for 74.12% stake; total deal ₹1,033.71 crore",
-   "company": "TBZ (Tribhovandas Bhimji Zaveri)",
-   "confidence": "high",
-   "confirmed": false,
-   "createdAt": "2026-08-31T13:31:23.855312+00:00",
-   "dealType": "strategic buyout",
-   "enrichmentState": null,
-   "id": 663,
-   "individuals": [
-    "Zaveris family"
-   ],
-   "listed": false,
-   "oneLine": "TBZ promoters sell 74.12% stake to GRT Jewellers for ₹1,034 crore",
-   "primaryOutlet": "scanx.trade",
-   "seller": "TBZ promoters",
-   "sizeBand": null,
-   "sizeSource": "stated",
-   "sourceCount": 13,
-   "ticker": null,
-   "updatedAt": "2026-09-01T02:31:03.880336+00:00",
-   "updates": [
-    {
-     "attachedAt": "2026-08-31T13:31:23.858108+00:00",
-     "title": "GRT Jewellers to Buy 74% Stake in TBZ for ₹1,034 Crore"
-    },
-    {
-     "attachedAt": "2026-08-31T13:31:24.169598+00:00",
-     "title": "GRT Jewellers to acquire 74.12% stake in TBZ in ₹1,033.71 crore deal"
-    },
-    {
-     "attachedAt": "2026-08-31T13:31:24.175576+00:00",
-     "title": "GRT Jewellers to acquire 74.12% in Tribhovandas Bhimji Zaveri for ₹1,034 crore, eyes full control via open offer"
-    },
-    {
-     "attachedAt": "2026-08-31T13:31:24.178215+00:00",
-     "title": "GRT Jewellers India to acquire 74.12% stake in Tribhovandas Bhimji Zaveri"
-    },
-    {
-     "attachedAt": "2026-09-01T01:32:38.786258+00:00",
-     "title": "GRT Jewellers to buy controlling stake in TBZ for up to Rs 1,034 crore"
-    },
-    {
-     "attachedAt": "2026-09-01T02:31:03.879159+00:00",
-     "title": "Five Generations, 162 Years & a 31% Discount: Why Did the Zaveris Sell TBZ to GRT?"
-    },
-    {
-     "attachedAt": "2026-09-01T03:31:12.065370+00:00",
-     "title": "Chennai's GRT to scoop 74% stake in Mumbai's TBZ for Rs 1,034 crore"
-    },
-    {
-     "attachedAt": "2026-09-01T06:31:35.848685+00:00",
-     "title": "TBZ stake sale, open offer at a steep discount, but stock in 20% upper circuit"
-    },
-    {
-     "attachedAt": "2026-09-01T06:31:35.858584+00:00",
-     "title": "Happiest Minds Drops 7% on ITC Infotech Merger; TBZ Surges on Stake Sale"
-    },
-    {
-     "attachedAt": "2026-09-01T08:31:13.755187+00:00",
-     "title": "TBZ shares zoom 20%, hit upper circuit after GRT Jewellers open offer"
-    },
-    {
-     "attachedAt": "2026-09-02T02:31:09.311482+00:00",
-     "title": "GRT Jewellers to acquire 74.12 pc promoter stake in TBZ for Rs 1,033 crore"
-    },
-    {
-     "attachedAt": "2026-09-03T06:32:00.427672+00:00",
-     "title": "TBZ deal buzz sends scrip soaring 20% after GRT Jewellers buys controlling stake"
-    }
-   ]
-  },
-  {
-   "amountCr": null,
-   "amountRaw": null,
-   "company": "Cloud Wave",
-   "confidence": "medium",
-   "confirmed": false,
-   "createdAt": "2026-08-31T12:31:12.464697+00:00",
-   "dealType": "strategic buyout",
-   "enrichmentState": null,
-   "id": 662,
-   "individuals": [],
-   "listed": false,
-   "oneLine": "AXISCADES acquires majority stake in Cloud Wave; size undisclosed",
-   "primaryOutlet": "Manufacturing Today India",
-   "seller": "Cloud Wave shareholders (unnamed)",
-   "sizeBand": null,
-   "sizeSource": "unknown",
-   "sourceCount": 1,
-   "ticker": null,
-   "updatedAt": "2026-08-31T12:31:12.464697+00:00",
-   "updates": []
-  },
-  {
-   "amountCr": 408.0,
-   "amountRaw": "20% x mcap ~Rs 2040cr = ~Rs 408cr",
-   "company": "Tribhovandas Bhimji Zaveri",
-   "confidence": "high",
-   "confirmed": false,
-   "createdAt": "2026-08-31T12:31:12.460135+00:00",
-   "dealType": "strategic buyout",
-   "enrichmentState": null,
-   "id": 661,
-   "individuals": [],
-   "listed": true,
-   "oneLine": "GRT Jewellers acquires 74% of Tribhovandas Bhimji Zaveri for Rs 1,034 crore",
-   "primaryOutlet": "Moneycontrol.com",
-   "seller": "Tribhovandas Bhimji Zaveri shareholders (unnamed)",
-   "sizeBand": null,
-   "sizeSource": "stated",
-   "sourceCount": 17,
-   "ticker": "TBZ.NS",
-   "updatedAt": "2026-09-01T06:31:36.234950+00:00",
-   "updates": [
-    {
-     "attachedAt": "2026-09-01T01:32:37.807991+00:00",
-     "title": "GRT Jewellers to buy out TBZ promoters for ₹1,034cr"
-    },
-    {
-     "attachedAt": "2026-09-01T01:32:37.833963+00:00",
-     "title": "GRT to acquire majority stake in Tribhovandas Bhimji Zaveri for ₹1,033.71 crore"
-    },
-    {
-     "attachedAt": "2026-09-01T01:32:37.839392+00:00",
-     "title": "GRT Jewellers to acquire 74.12% stake in TBZ for up to ₹1,033.7 crore"
-    },
-    {
-     "attachedAt": "2026-09-01T01:32:37.841373+00:00",
-     "title": "GRT Jewellers set to acquire 74.12% stake in Tribhovandas Bhimji Zaveri for up to Rs 1,034 cr"
-    },
-    {
-     "attachedAt": "2026-09-01T01:32:38.775523+00:00",
-     "title": "GRT Jewellers To Buy Controlling 74.12% Stake In Tribhovandas Bhimji Zaveri"
-    },
-    {
-     "attachedAt": "2026-09-01T01:32:38.779096+00:00",
-     "title": "GRT Jewellers to acquire 74.12% stake in Tribhovandas Bhimji Zaveri for Rs 1,033.71 crore"
-    },
-    {
-     "attachedAt": "2026-09-01T01:32:38.782658+00:00",
-     "title": "GRT Jewellers to acquire 74.12% stake in 162-year-old TBZ for ₹1,034 cr"
-    },
-    {
-     "attachedAt": "2026-09-01T01:32:38.836213+00:00",
-     "title": "GRT Jewellers seeks control of Tribhovandas Bhimji Zaveri in up to $109 million deal"
-    },
-    {
-     "attachedAt": "2026-09-01T06:31:35.851322+00:00",
-     "title": "Why Did Tribhovandas Bhimji Zaveri Shares Hit 20% Upper Circuit Today? Check the Reason"
-    },
-    {
-     "attachedAt": "2026-09-01T06:31:36.215467+00:00",
-     "title": "TBZ shares surge 20% to hit upper circuit on GRT Jewellers takeover deal"
-    },
-    {
-     "attachedAt": "2026-09-01T06:31:36.218303+00:00",
-     "title": "GRT Jewellers to Acquire Majority Stake in Tribhovandas Bhimji Zaveri Ltd"
-    },
-    {
-     "attachedAt": "2026-09-01T06:31:36.221684+00:00",
-     "title": "TBZ share hits 20% upper circuit on GRT Jewellers stake buy"
-    },
-    {
-     "attachedAt": "2026-09-01T06:31:36.223937+00:00",
-     "title": "Tribhovandas Bhimji Zaveri shares hit 20% upper circuit as GRT Jewellers to acquire 74% stake for Rs 1,034..."
-    },
-    {
-     "attachedAt": "2026-09-01T06:31:36.227465+00:00",
-     "title": "Tribhovandas Bhimji Zaveri shares locked in 20% upper circuit; here is why"
-    },
-    {
-     "attachedAt": "2026-09-01T06:31:36.230511+00:00",
-     "title": "GRT Jewellers to buy 74.12% stake in Tribhovandas for Rs 1,034 crore"
-    },
-    {
-     "attachedAt": "2026-09-01T06:31:36.233898+00:00",
-     "title": "TBZ shares hit 20% upper circuit limit after GRT Jewellers open offer; check details"
-    }
-   ]
-  },
-  {
-   "amountCr": 565.0,
-   "amountRaw": "Rs. 565 Crore",
-   "company": "RMIL",
-   "confidence": "high",
-   "confirmed": false,
-   "createdAt": "2026-08-31T12:31:12.455557+00:00",
-   "dealType": "strategic buyout",
-   "enrichmentState": null,
-   "id": 660,
-   "individuals": [],
-   "listed": false,
-   "oneLine": "Gravita India to acquire RMIL for Rs 565 crore; sellers cash out",
-   "primaryOutlet": "scanx.trade",
-   "seller": "RMIL shareholders (unnamed)",
-   "sizeBand": null,
-   "sizeSource": "stated",
-   "sourceCount": 1,
-   "ticker": null,
-   "updatedAt": "2026-08-31T12:31:12.455557+00:00",
-   "updates": []
-  },
-  {
-   "amountCr": null,
-   "amountRaw": null,
-   "company": "Yatharth Hospitals",
-   "confidence": "medium",
-   "confirmed": false,
-   "createdAt": "2026-08-31T10:31:10.793924+00:00",
-   "dealType": "strategic buyout",
-   "enrichmentState": null,
-   "id": 658,
-   "individuals": [],
-   "listed": false,
-   "oneLine": "Yatharth Hospitals draws interest from Aster, Advent; early-stage M&A lead.",
-   "primaryOutlet": "Digital Health News",
-   "seller": null,
-   "sizeBand": null,
-   "sizeSource": "unknown",
-   "sourceCount": 1,
-   "ticker": null,
-   "updatedAt": "2026-08-31T10:31:10.793924+00:00",
-   "updates": []
-  },
-  {
-   "amountCr": null,
-   "amountRaw": "₹15 open offer (incomplete headline; likely ₹15 per share or similar)",
-   "company": "Aar Shyam India",
-   "confidence": "medium",
-   "confirmed": false,
-   "createdAt": "2026-08-31T10:31:10.789436+00:00",
-   "dealType": "open offer",
-   "enrichmentState": null,
-   "id": 657,
-   "individuals": [],
-   "listed": false,
-   "oneLine": "Avudari group launches open offer for Aar Shyam India; size unclear from headline.",
-   "primaryOutlet": "scanx.trade",
-   "seller": "Avudari group",
-   "sizeBand": null,
-   "sizeSource": "unknown",
-   "sourceCount": 2,
-   "ticker": null,
-   "updatedAt": "2026-09-22T05:25:44.417160+00:00",
-   "updates": [
-    {
-     "attachedAt": "2026-08-31T12:31:12.468640+00:00",
-     "title": "Aar Shyam India Investment Company Announces Open Offer at Rs 15"
-    }
-   ]
-  },
-  {
-   "amountCr": null,
-   "amountRaw": null,
-   "company": "South Eastern Coalfields",
-   "confidence": "medium",
-   "confirmed": false,
-   "createdAt": "2026-08-31T09:31:22.452990+00:00",
-   "dealType": "other",
-   "enrichmentState": null,
-   "id": 656,
-   "individuals": [],
-   "listed": false,
-   "oneLine": "Coal India plans IPOs of SECL and MCL by year-end; early prospecting lead.",
-   "primaryOutlet": "Business Line",
-   "seller": null,
-   "sizeBand": null,
-   "sizeSource": "unknown",
-   "sourceCount": 2,
-   "ticker": null,
-   "updatedAt": "2026-08-31T09:31:22.452990+00:00",
-   "updates": [
-    {
-     "attachedAt": "2026-08-31T10:31:10.797620+00:00",
-     "title": "South Eastern Coalfields, Mahanadi Coalfields IPOs Likely By Year-End: Official"
-    }
-   ]
-  },
-  {
-   "amountCr": null,
-   "amountRaw": null,
-   "company": "MCL",
-   "confidence": "medium",
-   "confirmed": false,
-   "createdAt": "2026-08-31T09:31:22.447565+00:00",
-   "dealType": "other",
-   "enrichmentState": null,
-   "id": 655,
-   "individuals": [],
-   "listed": false,
-   "oneLine": "Coal India targets IPOs for SECL and MCL subsidiaries; early lead.",
-   "primaryOutlet": "Whalesbook",
-   "seller": null,
-   "sizeBand": null,
-   "sizeSource": "unknown",
-   "sourceCount": 1,
-   "ticker": null,
-   "updatedAt": "2026-08-31T09:31:22.447565+00:00",
-   "updates": []
-  },
-  {
-   "amountCr": null,
-   "amountRaw": null,
-   "company": "SECL",
-   "confidence": "medium",
-   "confirmed": false,
-   "createdAt": "2026-08-31T09:31:22.442679+00:00",
-   "dealType": "other",
-   "enrichmentState": null,
-   "id": 654,
-   "individuals": [],
-   "listed": false,
-   "oneLine": "SECL and MCL IPOs expected by year-end; early prospecting lead.",
-   "primaryOutlet": "Rediff MoneyWiz",
-   "seller": null,
-   "sizeBand": null,
-   "sizeSource": "unknown",
-   "sourceCount": 1,
-   "ticker": null,
-   "updatedAt": "2026-08-31T09:31:22.442679+00:00",
-   "updates": []
   }
  ],
  "feedWindowDays": 90,
- "generatedAt": "2026-11-29T09:17:15.369171+00:00",
- "totalDeals": 1098
+ "generatedAt": "2026-11-29T14:16:42.542692+00:00",
+ "totalDeals": 1104
 }

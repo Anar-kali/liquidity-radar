@@ -1,0 +1,32 @@
+{
+ "advisers": [],
+ "amountCr": 280.0,
+ "amountRaw": "Rs 280 Cr",
+ "buyer": "WhiteOak Capital Mutual Fund, Old Bridge Mutual Fund, Stallion Asset Pvt Ltd, Susquehanna International Group +others",
+ "company": "IGI",
+ "confidence": "medium",
+ "confirmed": false,
+ "createdAt": "2026-11-29T14:16:21.045030+00:00",
+ "dealType": "block deal",
+ "enrichmentState": null,
+ "id": 1453,
+ "individuals": [],
+ "listed": false,
+ "oneLine": "Blackstone sells 1.55% IGI stake for Rs 280 Cr to meet norms.",
+ "primaryUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSXZhemZ2R2Fxa3h3Y3NSeTlvR1R1WTFxWTU4M2pTN2ZhUzZTZkRoT0V2UjZ6OENwdDRrMnBzWkNyT3RWS1pEYmJOd292eGdidUotWmpXdUhqckl3ZGc5aU4wSXo3c2trMERuQ1NKTVNiWTdGR2NMOC1hUGVhSTQ5NkZ3THc5M0U2MjFtWl9IMnVwLTV4Qkh4UU1EUmZ4X3JRZWZpOHJkWGxYTFNzV29ndtIBtgFBVV95cUxPY2hYWHpFR2xCRjhMR1JHV1FKcWR2Qm4tSHQ3Q3VXZFJrMzNHTjlheG5CVWtZRndYRHZOV2FablJoN2dlZVVYQUk4TlctcnQ3V0hwV0hWbTNUbjFMbjh3dzJ1blhJYVk3WVFGeTdhQ3piUlpGc2FabW1NSEFwZ1RFMU90UDBUU1pocXR1T1ZQVzVhdWlsdFg5RldpUmc1dUsxU0hZYjJpLW1IdU0wWnlCbUdtTDVlUQ?oc=5",
+ "seller": "Blackstone",
+ "sizeBand": null,
+ "sizeSource": "stated",
+ "sources": [
+  {
+   "attachedAt": "2026-11-29T14:16:21.046086+00:00",
+   "outlet": "Rediff MoneyWiz",
+   "resolvable": false,
+   "title": "Blackstone Sells 1.55% IGI Stake for Rs 280 Cr to Meet Norms",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSXZhemZ2R2Fxa3h3Y3NSeTlvR1R1WTFxWTU4M2pTN2ZhUzZTZkRoT0V2UjZ6OENwdDRrMnBzWkNyT3RWS1pEYmJOd292eGdidUotWmpXdUhqckl3ZGc5aU4wSXo3c2trMERuQ1NKTVNiWTdGR2NMOC1hUGVhSTQ5NkZ3THc5M0U2MjFtWl9IMnVwLTV4Qkh4UU1EUmZ4X3JRZWZpOHJkWGxYTFNzV29ndtIBtgFBVV95cUxPY2hYWHpFR2xCRjhMR1JHV1FKcWR2Qm4tSHQ3Q3VXZFJrMzNHTjlheG5CVWtZRndYRHZOV2FablJoN2dlZVVYQUk4TlctcnQ3V0hwV0hWbTNUbjFMbjh3dzJ1blhJYVk3WVFGeTdhQ3piUlpGc2FabW1NSEFwZ1RFMU90UDBUU1pocXR1T1ZQVzVhdWlsdFg5RldpUmc1dUsxU0hZYjJpLW1IdU0wWnlCbUdtTDVlUQ?oc=5"
+  }
+ ],
+ "synopsis": "Blackstone has divested a 1.55 per cent stake in International Gemological Institute through separate block deals on the NSE for Rs 280.06 crore. The transaction was executed via Blackstone's affiliate BCP Asia II Topco Pte Ltd to comply with SEBI's minimum public shareholding norms, reducing Blackstone's holding in the company from 76.55 per cent to 75 per cent. The shares were acquired by various domestic and foreign institutional investors, including WhiteOak Capital Mutual Fund, Old Bridge Mutual Fund, Stallion Asset Pvt Ltd, Susquehanna International Group, Ashoka India Equity Investment Trust, Morgan Stanley, and Citigroup Global Markets, at an average price of Rs 417 apiece.",
+ "ticker": null,
+ "updatedAt": "2026-11-29T14:16:31.754492+00:00"
+}

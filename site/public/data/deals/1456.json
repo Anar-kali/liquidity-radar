@@ -1,0 +1,34 @@
+{
+ "advisers": [],
+ "amountCr": 200.0,
+ "amountRaw": "Rs 200 Cr",
+ "buyer": null,
+ "company": "Adventures Overland",
+ "confidence": "medium",
+ "confirmed": false,
+ "createdAt": "2026-11-29T14:16:21.437380+00:00",
+ "dealType": "DRHP filing",
+ "enrichmentState": null,
+ "id": 1456,
+ "individuals": [
+  "Sanjay Madan"
+ ],
+ "listed": false,
+ "oneLine": "Adventures Overland aims for Rs 200 Cr revenue by FY30 and plans IPO.",
+ "primaryUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNM3BJN0s4QXRlN3JhQkx4WXB1U1UzcmpEMlhfSFRxTWZUZ3A0SHJnUUFRS3RLLXdQYmZDT291eVdEclliTXg3Q2dMU2RvYmE5cnJxN2JKUi1qTUdUR2xNVXlSVkcxWmVDZHRMRHZyaUxjcm1obUhWYkU4UzJJR3dqNE51SFpaQ0JJM3RlMUN2OGl0RTZSRlo0UWVTUVBxOUI5S0lSRnV5dkxJZ2FIRFIyc3AtWdIBswFBVV95cUxNM3BJN0s4QXRlN3JhQkx4WXB1U1UzcmpEMlhfSFRxTWZUZ3A0SHJnUUFRS3RLLXdQYmZDT291eVdEclliTXg3Q2dMU2RvYmE5cnJxN2JKUi1qTUdUR2xNVXlSVkcxWmVDZHRMRHZyaUxjcm1obUhWYkU4UzJJR3dqNE51SFpaQ0JJM3RlMUN2OGl0RTZSRlo0UWVTUVBxOUI5S0lSRnV5dkxJZ2FIRFIyc3AtWQ?oc=5",
+ "seller": null,
+ "sizeBand": null,
+ "sizeSource": "stated",
+ "sources": [
+  {
+   "attachedAt": "2026-11-29T14:16:21.438668+00:00",
+   "outlet": "Rediff MoneyWiz",
+   "resolvable": false,
+   "title": "Adventures Overland: Rs 200 Cr Revenue by FY30, IPO Planned",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNM3BJN0s4QXRlN3JhQkx4WXB1U1UzcmpEMlhfSFRxTWZUZ3A0SHJnUUFRS3RLLXdQYmZDT291eVdEclliTXg3Q2dMU2RvYmE5cnJxN2JKUi1qTUdUR2xNVXlSVkcxWmVDZHRMRHZyaUxjcm1obUhWYkU4UzJJR3dqNE51SFpaQ0JJM3RlMUN2OGl0RTZSRlo0UWVTUVBxOUI5S0lSRnV5dkxJZ2FIRFIyc3AtWdIBswFBVV95cUxNM3BJN0s4QXRlN3JhQkx4WXB1U1UzcmpEMlhfSFRxTWZUZ3A0SHJnUUFRS3RLLXdQYmZDT291eVdEclliTXg3Q2dMU2RvYmE5cnJxN2JKUi1qTUdUR2xNVXlSVkcxWmVDZHRMRHZyaUxjcm1obUhWYkU4UzJJR3dqNE51SFpaQ0JJM3RlMUN2OGl0RTZSRlo0UWVTUVBxOUI5S0lSRnV5dkxJZ2FIRFIyc3AtWQ?oc=5"
+  }
+ ],
+ "synopsis": "Niche travel company Adventures Overland is targeting revenue of Rs 150 to 200 crore by FY30 and plans to tap the capital markets to raise funds through an IPO after achieving this target. Founder Sanjay Madan stated that the company aims for Rs 35 crore revenue in the current financial year and Rs 70 crore by FY28, driven by higher trip volumes and new destinations. The company specializes in fully supported self-drive expeditions across countries and continents, such as its flagship Road to London journey, and is expanding globally, building its own vehicle fleet, and venturing into merchandise and car-related products.",
+ "ticker": null,
+ "updatedAt": "2026-11-29T14:16:42.542692+00:00"
+}

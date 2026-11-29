@@ -1,7 +1,7 @@
 {
  "advisers": [],
- "amountCr": 26400.0,
- "amountRaw": "$3 Billion-Plus",
+ "amountCr": 15510.0,
+ "amountRaw": "INR 15,510 crore",
  "buyer": "Tata Steel",
  "company": "APL Apollo",
  "confidence": "medium",
@@ -14,7 +14,7 @@
  "listed": true,
  "oneLine": "Market regulator reviews Tata Steel's $3 billion-plus acquisition of APL Apollo.",
  "primaryUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5HWmppb01SaU1oSjlWb0JiY2ZEZGZjX2tKWjQ5U1dic2VXTnhjSS1Cbk4zWGVXM0JJM1dRWURMYklFaFNCOS1WcnpGRTAzaGhaYlVBWnFfaWdOaVRqSXV1RG44UWVlYlBpR05hS3d5dWNMWU9zRFE?oc=5",
- "seller": null,
+ "seller": "promoter",
  "sizeBand": null,
  "sizeSource": "stated",
  "sources": [
@@ -52,9 +52,16 @@
    "resolvable": true,
    "title": "India markets regulator examining Tata Steel-APL Apollo deal, sources say",
    "url": "https://economictimes.indiatimes.com/industry/indl-goods/svs/steel/india-markets-regulator-examining-tata-steel-apl-apollo-deal-sources-say/articleshow/136218356.cms"
+  },
+  {
+   "attachedAt": "2026-11-29T14:16:21.016515+00:00",
+   "outlet": "PropNewsTime",
+   "resolvable": false,
+   "title": "Tata Steel buys APL Apollo promoter stake for INR 15,510 crore, plus open offer",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQVExNNW1UNW0tRnZ2R0MxaEdIU2JGN0dMUzRQUU9HUXI3YWJteHBLczJuUHlmWUN1SVZucGxKU3BWc3FGc0pNX09mNGRRS2c2VnNfR2JybE1hMHVzdk0tUUdfMml5bjI2aHNNR25yZEx1Q0wwaWZRcGlEZWFDRzVpQ2ZqRWkxRTRRa1c4QVlSemxNS3FxOEgxMW5idEZyd3JlYS0xY25rRTZkVFh0dm1mMV83ZGlIdDBnTkZoYWNkaXlnTmZoSVQ5XzJ3?oc=5"
   }
  ],
  "synopsis": null,
  "ticker": "APLAPOLLO.NS",
- "updatedAt": "2026-11-28T12:02:18.879928+00:00"
+ "updatedAt": "2026-11-29T14:16:21.018014+00:00"
 }

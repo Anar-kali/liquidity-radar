@@ -1,0 +1,32 @@
+{
+ "advisers": [],
+ "amountCr": null,
+ "amountRaw": null,
+ "buyer": null,
+ "company": "Multiple Companies",
+ "confidence": "medium",
+ "confirmed": false,
+ "createdAt": "2026-11-29T14:16:21.388418+00:00",
+ "dealType": "DRHP filing",
+ "enrichmentState": "failed",
+ "id": 1454,
+ "individuals": [],
+ "listed": false,
+ "oneLine": "SEBI gives IPO nod to 8 companies.",
+ "primaryUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQOC1ObjJtOUdBSGxYRkVjRWhKS0hmbVVIcE0xLWdKMnQ5Z3dYYUVoS2lPZ2g2eW51TjQ5ZkpTREZ1eWxGblA1Szg1ZlR4T3djV2xLWllhcUphamZTUXJQSk9seGVqa1dUTi1WbHFZWk4wUDdPYS01amNPUkN2ZlhKR3NFTHpJTVNtQWU4aGR3?oc=5",
+ "seller": null,
+ "sizeBand": null,
+ "sizeSource": "unknown",
+ "sources": [
+  {
+   "attachedAt": "2026-11-29T14:16:21.389619+00:00",
+   "outlet": "NewsBytes",
+   "resolvable": false,
+   "title": "SEBI gives IPO nod to 8 companies",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQOC1ObjJtOUdBSGxYRkVjRWhKS0hmbVVIcE0xLWdKMnQ5Z3dYYUVoS2lPZ2g2eW51TjQ5ZkpTREZ1eWxGblA1Szg1ZlR4T3djV2xLWllhcUphamZTUXJQSk9seGVqa1dUTi1WbHFZWk4wUDdPYS01amNPUkN2ZlhKR3NFTHpJTVNtQWU4aGR3?oc=5"
+  }
+ ],
+ "synopsis": null,
+ "ticker": null,
+ "updatedAt": "2026-11-29T14:16:21.388418+00:00"
+}

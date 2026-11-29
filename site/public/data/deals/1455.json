@@ -1,0 +1,32 @@
+{
+ "advisers": [],
+ "amountCr": 10000.0,
+ "amountRaw": "Rs 10,000 crore (from article)",
+ "buyer": null,
+ "company": "State power utilities",
+ "confidence": "medium",
+ "confirmed": false,
+ "createdAt": "2026-11-29T14:16:21.430314+00:00",
+ "dealType": "DRHP filing",
+ "enrichmentState": null,
+ "id": 1455,
+ "individuals": [],
+ "listed": false,
+ "oneLine": "States line up power utility listings.",
+ "primaryUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNei1jSjJ5QmZPN2Zuek5tTFFuMDVDZERGQWlZTDIzVFBFX3lXblFESDV6WkpTSmdpUUY1alY5SFN6NTE5dUxuclBuVm5BWjdaRFVzSTBCSEdXbXZoejYyNUxhV3lXaUVXY2locFAzMDlSOUxTV2xoM285QmM2YThILXB4d2FlMXFUdndWZ1lSbEY1ckVFSEHSAaMBQVVfeXFMTVUxOVN6TzhSczFZSms4QW1WaWVWYUZqR29QZW55VzgwTHMwZ1FBRmpBWEVGV3pSN1pHampOZ08telItNktSaXNXT1IxQ3FzZTJiVk9RNEpjWHJDNzRBbWNkQldZTldKU2dCRGR5TGx5YWMycG8tcGxTTkcxYzI0djlsWm5BNnNuUmFjMnNIc3BIMnhBYzEzT09EUURLYXlJdTVEbw?oc=5",
+ "seller": "Maharashtra State Electricity Distribution Company Ltd",
+ "sizeBand": null,
+ "sizeSource": "stated",
+ "sources": [
+  {
+   "attachedAt": "2026-11-29T14:16:21.431391+00:00",
+   "outlet": "The New Indian Express",
+   "resolvable": false,
+   "title": "States line up power utility listings",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNei1jSjJ5QmZPN2Zuek5tTFFuMDVDZERGQWlZTDIzVFBFX3lXblFESDV6WkpTSmdpUUY1alY5SFN6NTE5dUxuclBuVm5BWjdaRFVzSTBCSEdXbXZoejYyNUxhV3lXaUVXY2locFAzMDlSOUxTV2xoM285QmM2YThILXB4d2FlMXFUdndWZ1lSbEY1ckVFSEHSAaMBQVVfeXFMTVUxOVN6TzhSczFZSms4QW1WaWVWYUZqR29QZW55VzgwTHMwZ1FBRmpBWEVGV3pSN1pHampOZ08telItNktSaXNXT1IxQ3FzZTJiVk9RNEpjWHJDNzRBbWNkQldZTldKU2dCRGR5TGx5YWMycG8tcGxTTkcxYzI0djlsWm5BNnNuUmFjMnNIc3BIMnhBYzEzT09EUURLYXlJdTVEbw?oc=5"
+  }
+ ],
+ "synopsis": "States including Assam, Haryana, and Gujarat are considering listing their state power utilities on stock exchanges amid a push for asset monetisation and disinvestment, according to Power Secretary Pankaj Agarwal. Maharashtra plans to list the Maharashtra State Electricity Distribution Company Ltd (MSEDCL) to raise more than Rs 10,000 crore through an initial public offering, with plans to file its draft prospectus by December and list by February or March 2027. Merchant bankers have already been appointed for the Maharashtra listing. Additionally, Assam has identified the Assam Electricity Generation Company for listing, and Chhattisgarh approved an IPO for its power distribution utility in June. These moves come while the power distribution sector experiences financial stress, with cumulative losses of distribution utilities approaching Rs 7 lakh crore.",
+ "ticker": null,
+ "updatedAt": "2026-11-29T14:16:38.422223+00:00"
+}

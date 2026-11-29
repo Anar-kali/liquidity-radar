@@ -1,0 +1,41 @@
+{
+ "advisers": [],
+ "amountCr": null,
+ "amountRaw": null,
+ "buyer": null,
+ "company": "Tata Sons",
+ "confidence": "medium",
+ "confirmed": false,
+ "createdAt": "2026-11-29T14:16:21.444132+00:00",
+ "dealType": "other",
+ "enrichmentState": "failed",
+ "id": 1457,
+ "individuals": [
+  "N Chandrasekaran"
+ ],
+ "listed": false,
+ "oneLine": "Tata Sons board meets to discuss IPO roadmap.",
+ "primaryUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZkFTZk05ZEtEU0E0LUxDTGVvUXNxYmxJZnVBOWdmMnpCeWVvOWR0cHZxaVNtanc2b0FGLTUwRTRkc2lmUnBPSWd4TnA5SnR0cVlGbUp0QlVGUU9DUUp2RWlHNTVydDYtQnRLQVRqdnR6N29VSWVjNTUtNm5HQjd3UFZXZUl5eTFVVks2RHJTUkxCUlF4MjdDSzlZaUFIODFtb09teVpvQWFWM01pZWVmdGN0eVN5Sks4MVBZbEI4bFhuTWgtSXJfWUZ2b1U?oc=5",
+ "seller": null,
+ "sizeBand": "OVER_2000",
+ "sizeSource": "band",
+ "sources": [
+  {
+   "attachedAt": "2026-11-29T14:16:21.445183+00:00",
+   "outlet": "Zee Business",
+   "resolvable": false,
+   "title": "Tata Sons Board Meet on November 30: All eyes on N Chandrasekaran's third term, IPO roadmap",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZkFTZk05ZEtEU0E0LUxDTGVvUXNxYmxJZnVBOWdmMnpCeWVvOWR0cHZxaVNtanc2b0FGLTUwRTRkc2lmUnBPSWd4TnA5SnR0cVlGbUp0QlVGUU9DUUp2RWlHNTVydDYtQnRLQVRqdnR6N29VSWVjNTUtNm5HQjd3UFZXZUl5eTFVVks2RHJTUkxCUlF4MjdDSzlZaUFIODFtb09teVpvQWFWM01pZWVmdGN0eVN5Sks4MVBZbEI4bFhuTWgtSXJfWUZ2b1U?oc=5"
+  },
+  {
+   "attachedAt": "2026-11-29T14:16:21.452006+00:00",
+   "outlet": "Google News",
+   "resolvable": true,
+   "title": "Tata Sons board to discuss way ahead on listing, Chandra reappointment amid Noel concerns",
+   "url": "https://www.thehindubusinessline.com/companies/tata-sons-board-to-discuss-way-ahead-on-listing-chandra-reappointment-amid-noel-concerns/article71757401.ece"
+  }
+ ],
+ "synopsis": null,
+ "ticker": null,
+ "updatedAt": "2026-11-29T14:16:21.444132+00:00"
+}
