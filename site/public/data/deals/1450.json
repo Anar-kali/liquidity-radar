@@ -1,0 +1,32 @@
+{
+ "advisers": [],
+ "amountCr": 2044.8,
+ "amountRaw": "$246 mn",
+ "buyer": null,
+ "company": "ITC Hotels",
+ "confidence": "medium",
+ "confirmed": false,
+ "createdAt": "2026-11-29T09:17:11.482520+00:00",
+ "dealType": "block deal",
+ "enrichmentState": null,
+ "id": 1450,
+ "individuals": [],
+ "listed": true,
+ "oneLine": "British American Tobacco sells its 6.3% stake in ITC Hotels via a block deal for $246 million.",
+ "primaryUrl": "https://www.livemint.com/companies/news/bat-to-sell-entire-stake-in-itc-hotels-246-million-block-deal-11795939382059.html",
+ "seller": "British American Tobacco",
+ "sizeBand": null,
+ "sizeSource": "stated",
+ "sources": [
+  {
+   "attachedAt": "2026-11-29T09:17:11.483764+00:00",
+   "outlet": "Mint",
+   "resolvable": true,
+   "title": "Exclusive: BAT to sell entire 6.3% stake in ITC Hotels in $246 mn deal",
+   "url": "https://www.livemint.com/companies/news/bat-to-sell-entire-stake-in-itc-hotels-246-million-block-deal-11795939382059.html"
+  }
+ ],
+ "synopsis": "British American Tobacco Plc is expected to sell its entire remaining 6.3% stake in ITC Hotels in a block deal valued at $246 million, or approximately ₹2,045.8 crore. The transaction is set at a floor price of ₹175 per share, representing a 5.2% discount to the previous close. Jefferies is acting as the sole advisor to the transaction. This divestment follows an earlier stake sale in December as part of BAT's stated strategy to exit its non-core holding in the Indian hotel chain and direct proceeds toward its leverage targets.",
+ "ticker": "ITCHOTELS.NS",
+ "updatedAt": "2026-11-29T09:17:15.369171+00:00"
+}

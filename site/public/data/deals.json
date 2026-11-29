@@ -1,6 +1,28 @@
 {
- "dealCount": 692,
+ "dealCount": 693,
  "deals": [
+  {
+   "amountCr": 2044.8,
+   "amountRaw": "$246 mn",
+   "company": "ITC Hotels",
+   "confidence": "medium",
+   "confirmed": false,
+   "createdAt": "2026-11-29T09:17:11.482520+00:00",
+   "dealType": "block deal",
+   "enrichmentState": null,
+   "id": 1450,
+   "individuals": [],
+   "listed": true,
+   "oneLine": "British American Tobacco sells its 6.3% stake in ITC Hotels via a block deal for $246 million.",
+   "primaryOutlet": "Mint",
+   "seller": "British American Tobacco",
+   "sizeBand": null,
+   "sizeSource": "stated",
+   "sourceCount": 1,
+   "ticker": "ITCHOTELS.NS",
+   "updatedAt": "2026-11-29T09:17:15.369171+00:00",
+   "updates": []
+  },
   {
    "amountCr": 17850.0,
    "amountRaw": "just over ₦2 trillion [$1.47 billion] (from article)",
@@ -20900,6 +20922,6 @@
   }
  ],
  "feedWindowDays": 90,
- "generatedAt": "2026-11-29T08:32:34.227183+00:00",
- "totalDeals": 1097
+ "generatedAt": "2026-11-29T09:17:15.369171+00:00",
+ "totalDeals": 1098
 }
