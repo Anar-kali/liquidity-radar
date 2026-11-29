@@ -159,13 +159,17 @@
    "seller": "British American Tobacco",
    "sizeBand": null,
    "sizeSource": "stated",
-   "sourceCount": 2,
+   "sourceCount": 3,
    "ticker": "ITCHOTELS.NS",
    "updatedAt": "2026-11-29T09:17:15.369171+00:00",
    "updates": [
     {
      "attachedAt": "2026-11-29T14:16:21.424462+00:00",
      "title": "BAT To Exit ITC Hotels, Sell Entire Stake In Rs 2,289-Crore Block Deal"
+    },
+    {
+     "attachedAt": "2026-11-29T15:45:57.662905+00:00",
+     "title": "BAT to sell 6.3% stake in ITC Hotels via block deal worth ₹2,288 crore"
     }
    ]
   },
