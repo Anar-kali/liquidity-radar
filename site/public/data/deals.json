@@ -1,6 +1,30 @@
 {
- "dealCount": 690,
+ "dealCount": 687,
  "deals": [
+  {
+   "amountCr": 1500.0,
+   "amountRaw": "₹1,500 crore (from article)",
+   "company": "Beauty Garage",
+   "confidence": "medium",
+   "confirmed": false,
+   "createdAt": "2026-11-30T02:46:09.218843+00:00",
+   "dealType": "DRHP filing",
+   "enrichmentState": null,
+   "id": 1458,
+   "individuals": [
+    "Ananya Birla"
+   ],
+   "listed": false,
+   "oneLine": "Multiple companies including Beauty Garage get SEBI approval for IPO.",
+   "primaryOutlet": "Dailyhunt",
+   "seller": "Svatantra Microfin",
+   "sizeBand": null,
+   "sizeSource": "stated",
+   "sourceCount": 1,
+   "ticker": null,
+   "updatedAt": "2026-11-30T02:46:13.248030+00:00",
+   "updates": []
+  },
   {
    "amountCr": null,
    "amountRaw": null,
@@ -17,16 +41,28 @@
    "listed": false,
    "oneLine": "Tata Sons board meets to discuss IPO roadmap.",
    "primaryOutlet": "Zee Business",
-   "seller": null,
+   "seller": "Shapoorji Pallonji Group",
    "sizeBand": "OVER_2000",
    "sizeSource": "band",
-   "sourceCount": 2,
+   "sourceCount": 5,
    "ticker": null,
-   "updatedAt": "2026-11-29T14:16:21.444132+00:00",
+   "updatedAt": "2026-11-30T02:46:09.229566+00:00",
    "updates": [
     {
      "attachedAt": "2026-11-29T14:16:21.452006+00:00",
      "title": "Tata Sons board to discuss way ahead on listing, Chandra reappointment amid Noel concerns"
+    },
+    {
+     "attachedAt": "2026-11-30T02:46:09.228606+00:00",
+     "title": "Noel Tata’s proposals on SP Group and merger top Tata Sons agenda"
+    },
+    {
+     "attachedAt": "2026-11-30T02:46:09.231457+00:00",
+     "title": "Debt-strapped-SP Group presses Tata Sons for a swift buyback"
+    },
+    {
+     "attachedAt": "2026-11-30T02:46:09.235401+00:00",
+     "title": "Tata Sons board meeting: Why Nov 30 matters for N Chandrasekaran, Noel Tata &amp; every shareholder"
     }
    ]
   },
@@ -159,7 +195,7 @@
    "seller": "British American Tobacco",
    "sizeBand": null,
    "sizeSource": "stated",
-   "sourceCount": 3,
+   "sourceCount": 9,
    "ticker": "ITCHOTELS.NS",
    "updatedAt": "2026-11-29T09:17:15.369171+00:00",
    "updates": [
@@ -170,6 +206,30 @@
     {
      "attachedAt": "2026-11-29T15:45:57.662905+00:00",
      "title": "BAT to sell 6.3% stake in ITC Hotels via block deal worth ₹2,288 crore"
+    },
+    {
+     "attachedAt": "2026-11-30T02:46:09.189324+00:00",
+     "title": "BAT lines up sale of its last ITC Hotels stake at a 5.2% discount"
+    },
+    {
+     "attachedAt": "2026-11-30T02:46:09.195979+00:00",
+     "title": "Block deal: BAT unit Tobacco Manufacturers set to sell 6.28% stake in ITC Hotels in clean out trade"
+    },
+    {
+     "attachedAt": "2026-11-30T02:46:09.205754+00:00",
+     "title": "ITC Hotels Block Deal Buzz: BAT may offload entire 6.28% stake in Rs 2,288-crore transaction"
+    },
+    {
+     "attachedAt": "2026-11-30T02:46:09.212767+00:00",
+     "title": "BAT ITC Hotels Exit: BAT Launches $247 Million Block Deal to Sell 6.28% Stake"
+    },
+    {
+     "attachedAt": "2026-11-30T02:46:09.226584+00:00",
+     "title": "BAT arm to exit ITC Hotels through Rs 2.3k crore block deal"
+    },
+    {
+     "attachedAt": "2026-11-30T02:46:09.943973+00:00",
+     "title": "BAT to sell remaining 6.28% stake in ITC Hotels through block deal"
     }
    ]
   },
@@ -596,7 +656,7 @@
    "seller": "FirstCry",
    "sizeBand": null,
    "sizeSource": "stated",
-   "sourceCount": 7,
+   "sourceCount": 9,
    "ticker": null,
    "updatedAt": "2026-11-29T14:16:21.422049+00:00",
    "updates": [
@@ -623,6 +683,14 @@
     {
      "attachedAt": "2026-11-29T14:16:21.421078+00:00",
      "title": "Swara Baby Products Ltd. IPO: ₹799.88 Crore Mainboard Issue Opens December 2, 2026"
+    },
+    {
+     "attachedAt": "2026-11-30T02:46:09.202611+00:00",
+     "title": "Swara Baby Products: Brainbees holds 76.59% before IPO"
+    },
+    {
+     "attachedAt": "2026-11-30T02:46:09.222814+00:00",
+     "title": "Swara Baby Products issued 10.94 million acquisition shares"
     }
    ]
   },
@@ -20606,197 +20674,9 @@
      "title": "Nuvama Wealth: HSBC Joins Private Equity Firms Bidding For 54% Stake Valued At $1.8 Billion"
     }
    ]
-  },
-  {
-   "amountCr": 3265.0,
-   "amountRaw": "₹3,265 crore block deals",
-   "company": "Eternal",
-   "confidence": "high",
-   "confirmed": false,
-   "createdAt": "2026-09-01T01:32:38.818720+00:00",
-   "dealType": "block deal",
-   "enrichmentState": null,
-   "id": 668,
-   "individuals": [],
-   "listed": true,
-   "oneLine": "BNP Paribas and Millennium sell 10 crore Eternal shares for Rs 3,265 crore",
-   "primaryOutlet": "Inc42",
-   "seller": "BNP Paribas, Millennium Management",
-   "sizeBand": null,
-   "sizeSource": "stated",
-   "sourceCount": 1,
-   "ticker": "ETERNAL.NS",
-   "updatedAt": "2026-09-22T05:25:44.871609+00:00",
-   "updates": []
-  },
-  {
-   "amountCr": null,
-   "amountRaw": null,
-   "company": "Norfund-backed green energy company",
-   "confidence": "medium",
-   "confirmed": false,
-   "createdAt": "2026-09-01T01:32:38.789470+00:00",
-   "dealType": "PE primary",
-   "enrichmentState": null,
-   "id": 667,
-   "individuals": [],
-   "listed": false,
-   "oneLine": "Green energy company lines up fresh capital as IPO plan lingers",
-   "primaryOutlet": "HT Syndication",
-   "seller": null,
-   "sizeBand": null,
-   "sizeSource": "unknown",
-   "sourceCount": 1,
-   "ticker": null,
-   "updatedAt": "2026-09-01T01:32:38.789470+00:00",
-   "updates": []
-  },
-  {
-   "amountCr": null,
-   "amountRaw": null,
-   "company": "Neuberg Diagnostics",
-   "confidence": "medium",
-   "confirmed": false,
-   "createdAt": "2026-09-01T01:32:37.830917+00:00",
-   "dealType": "DRHP filing",
-   "enrichmentState": null,
-   "id": 666,
-   "individuals": [],
-   "listed": false,
-   "oneLine": "Neuberg Diagnostics to file IPO papers in early 2027; partners with Mahajan Imaging.",
-   "primaryOutlet": "Fortune India",
-   "seller": "Neuberg Diagnostics promoters/shareholders",
-   "sizeBand": null,
-   "sizeSource": "unknown",
-   "sourceCount": 2,
-   "ticker": null,
-   "updatedAt": "2026-09-22T05:25:44.422341+00:00",
-   "updates": [
-    {
-     "attachedAt": "2026-09-03T06:32:00.430092+00:00",
-     "title": "Neuberg Diagnostics exploring ₹400-500cr pre-IPO fundraise to fund acquisitions"
-    }
-   ]
-  },
-  {
-   "amountCr": 1330.0,
-   "amountRaw": "Rs 1,330 crore",
-   "company": "Happiest Minds Technologies",
-   "confidence": "high",
-   "confirmed": false,
-   "createdAt": "2026-09-01T01:32:37.795491+00:00",
-   "dealType": "strategic buyout",
-   "enrichmentState": null,
-   "id": 665,
-   "individuals": [
-    "Ashok Soota"
-   ],
-   "listed": true,
-   "oneLine": "Happiest Minds promoters sell 22.1% stake to ITC Infotech for Rs 1,330 crore; merger planned.",
-   "primaryOutlet": "The Indian Express",
-   "seller": "Happiest Minds promoters",
-   "sizeBand": null,
-   "sizeSource": "stated",
-   "sourceCount": 24,
-   "ticker": "HAPPSTMNDS.NS",
-   "updatedAt": "2026-09-01T01:32:38.804430+00:00",
-   "updates": [
-    {
-     "attachedAt": "2026-09-01T01:32:37.798881+00:00",
-     "title": "ITC Infotech to acquire 22.1% stake in Happiest Minds for ₹1,329 crore"
-    },
-    {
-     "attachedAt": "2026-09-01T01:32:37.801438+00:00",
-     "title": "Happiest Minds to merge with ITC Infotech, promoters to sell 22.1% stake for Rs 1,329.72 crore"
-    },
-    {
-     "attachedAt": "2026-09-01T01:32:37.803358+00:00",
-     "title": "Happiest Minds to merge with ITC Infotech; Soota-led promoter group to sell 22.1% stake for over Rs 1,300..."
-    },
-    {
-     "attachedAt": "2026-09-01T01:32:37.805700+00:00",
-     "title": "Happiest Minds approves merger with ITC Infotech; promoters sell stake"
-    },
-    {
-     "attachedAt": "2026-09-01T01:32:37.810135+00:00",
-     "title": "Happiest Minds Technologies and ITC Infotech Aim for $1 Billion Revenue in 15-Month Merger"
-    },
-    {
-     "attachedAt": "2026-09-01T01:32:37.813192+00:00",
-     "title": "ITC Infotech to buy 22.1% Happiest Minds stake for ₹1,330 crore"
-    },
-    {
-     "attachedAt": "2026-09-01T01:32:37.815611+00:00",
-     "title": "ITC Infotech to acquire 22.1% stake in Happiest Minds for Rs 1,330 crore; firms to merge"
-    },
-    {
-     "attachedAt": "2026-09-01T01:32:37.820228+00:00",
-     "title": "Happiest Minds to Merge with ITC Infotech After Promoter Stake Sale"
-    },
-    {
-     "attachedAt": "2026-09-01T01:32:37.822560+00:00",
-     "title": "Happiest Minds Promoters Sell 22% Stake as Board Clears Merger with ITC Infotech"
-    },
-    {
-     "attachedAt": "2026-09-01T01:32:37.824486+00:00",
-     "title": "ITC Infotech to buy 22.1% of Happiest Minds for ₹1,330 crore, then merge it in and list on the exchanges"
-    },
-    {
-     "attachedAt": "2026-09-01T01:32:37.837203+00:00",
-     "title": "ITC Infotech To Purchase 22.106% Stake In Happiest Minds For ₹1,330 Crore"
-    },
-    {
-     "attachedAt": "2026-09-01T01:32:38.803185+00:00",
-     "title": "ITC sets stage for its third listed firm, larger IT play with Happiest Minds merger"
-    },
-    {
-     "attachedAt": "2026-09-01T02:31:03.872414+00:00",
-     "title": "Soota’s Happiest Minds to merge with ITC Infotech"
-    },
-    {
-     "attachedAt": "2026-09-01T04:31:07.950101+00:00",
-     "title": "Happiest Minds Co-Executive Anticipates Merged Entity Listing In Q2-Q3 FY28"
-    },
-    {
-     "attachedAt": "2026-09-01T08:31:13.747191+00:00",
-     "title": "Happiest Minds approves merger with ITC Infotech; promoters to sell 22.11 pc stake for Rs 1,329.72 crore"
-    },
-    {
-     "attachedAt": "2026-09-01T08:31:13.749600+00:00",
-     "title": "Happiest Minds shares fall after ITC Infotech merger plan"
-    },
-    {
-     "attachedAt": "2026-09-01T08:31:13.751869+00:00",
-     "title": "ITC Infotech, Happiest Minds to merge, target $1 bn revenue by FY28"
-    },
-    {
-     "attachedAt": "2026-09-01T08:31:13.757468+00:00",
-     "title": "ITC Infotech Found a ₹11,920-Crore Shortcut to Dalal Street. Why Did Happiest Minds Lose 11%?"
-    },
-    {
-     "attachedAt": "2026-09-01T09:31:16.952419+00:00",
-     "title": "ITC Infotech, Happiest Minds Technologies to merge in ₹1,330 crore deal - business-standard.com"
-    },
-    {
-     "attachedAt": "2026-09-01T13:31:03.391114+00:00",
-     "title": "Happiest Minds stake sale: At 82, Ashok Soota’s next act is a ₹1,330 cr healthcare push"
-    },
-    {
-     "attachedAt": "2026-09-02T01:32:09.324702+00:00",
-     "title": "Ashok Soota's Happiest Minds stake sale to ITC Infotech not driven by AI fears"
-    },
-    {
-     "attachedAt": "2026-09-02T01:32:09.331849+00:00",
-     "title": "Soota to deploy Rs 1,300 cr stake-sale proceeds in healthcare ventures"
-    },
-    {
-     "attachedAt": "2026-09-02T03:31:07.169255+00:00",
-     "title": "CNBC-TV18 Newsbreak confirmed: ITC Infotech to buy 22.1% Happiest Minds stake for ₹1,330 crore"
-    }
-   ]
   }
  ],
  "feedWindowDays": 90,
- "generatedAt": "2026-11-29T14:16:42.542692+00:00",
- "totalDeals": 1104
+ "generatedAt": "2026-11-30T02:46:13.248030+00:00",
+ "totalDeals": 1105
 }
