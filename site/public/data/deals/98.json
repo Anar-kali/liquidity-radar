@@ -11,7 +11,7 @@
  "enrichmentState": null,
  "id": 98,
  "individuals": [],
- "listed": false,
+ "listed": true,
  "oneLine": "M.K.Sons Fine Jewels IPO date, price band, GMP details",
  "primaryUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5Pak9seDloSjM3cWRRdnZwbWViYjZEWE5CU2ZPTUNVZGc0NEZkakdqUjRiaHlibjhHZjFmLWRVVUt3WFB3U0cySXBqc29lSmFFTVFuOXFLVl9SU3Q5YTJvRDRoNVZubEk?oc=5",
  "seller": "M K Sons Fine Jewels Ltd",
@@ -27,6 +27,6 @@
   }
  ],
  "synopsis": null,
- "ticker": null,
+ "ticker": "MKJEWELS.NS",
  "updatedAt": "2026-09-22T05:25:45.058428+00:00"
 }

@@ -11,7 +11,7 @@
  "enrichmentState": "failed",
  "id": 1234,
  "individuals": [],
- "listed": false,
+ "listed": true,
  "oneLine": "BLS Polymers filed draft prospectus for an IPO, indicating upcoming promoter liquidity.",
  "primaryUrl": "https://www.sebi.gov.in/filings/public-issues/oct-2026/bls-polymers-limited-rhp_105327.html",
  "seller": null,
@@ -48,6 +48,6 @@
   }
  ],
  "synopsis": null,
- "ticker": null,
+ "ticker": "BLSPOLY.NS",
  "updatedAt": "2026-10-19T12:31:16.658031+00:00"
 }

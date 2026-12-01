@@ -11,7 +11,7 @@
  "enrichmentState": "failed",
  "id": 1249,
  "individuals": [],
- "listed": false,
+ "listed": true,
  "oneLine": "Crystal Corp Protection updates its DRHP with SEBI for an upcoming IPO.",
  "primaryUrl": "https://www.sebi.gov.in/filings/public-issues/oct-2026/crystal-corp-protection-limited-addendum-to-drhp-_105338.html",
  "seller": null,
@@ -62,6 +62,6 @@
   }
  ],
  "synopsis": null,
- "ticker": null,
+ "ticker": "CRYSTALCP.NS",
  "updatedAt": "2026-11-13T18:30:57.470608+00:00"
 }

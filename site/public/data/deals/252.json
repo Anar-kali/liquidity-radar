@@ -11,7 +11,7 @@
  "enrichmentState": null,
  "id": 252,
  "individuals": [],
- "listed": true,
+ "listed": false,
  "oneLine": "Mahindra acquires SML to grow commercial vehicle market share.",
  "primaryUrl": "https://www.thehindubusinessline.com/companies/mahindra-bets-on-sml-acquisition-eyes-10-12-cv-market-share-by-fy31/article71344065.ece",
  "seller": null,
@@ -27,6 +27,6 @@
   }
  ],
  "synopsis": null,
- "ticker": "SMLMAH.NS",
+ "ticker": null,
  "updatedAt": "2026-08-16T11:30:58.314492+00:00"
 }
