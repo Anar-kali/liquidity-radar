@@ -1,0 +1,42 @@
+{
+ "advisers": [],
+ "amountCr": 1148.72,
+ "amountRaw": "1148.72cr confirmed via NSE bulk deal",
+ "buyer": null,
+ "company": "Coforge Limited",
+ "confidence": "high",
+ "confirmed": true,
+ "createdAt": "2026-12-01T04:36:27.225534+00:00",
+ "dealType": "bulk deal",
+ "enrichmentState": null,
+ "id": 1459,
+ "individuals": [
+  "SOCIETE GENERALE",
+  "BNP PARIBAS FINANCIAL MARKETS"
+ ],
+ "listed": true,
+ "oneLine": "SOCIETE GENERALE sold shares in Coforge Limited (confirmed, NSE bulk deal)",
+ "primaryUrl": "",
+ "seller": "SOCIETE GENERALE",
+ "sizeBand": null,
+ "sizeSource": "stated",
+ "sources": [
+  {
+   "attachedAt": "2026-12-01T04:36:27.226473+00:00",
+   "outlet": "NSE",
+   "resolvable": true,
+   "title": "Coforge Limited: bulk deal",
+   "url": ""
+  },
+  {
+   "attachedAt": "2026-12-01T04:36:27.900012+00:00",
+   "outlet": "NSE",
+   "resolvable": true,
+   "title": "Coforge Limited: bulk deal",
+   "url": ""
+  }
+ ],
+ "synopsis": null,
+ "ticker": "COFORGE.NS",
+ "updatedAt": "2026-12-01T04:36:27.901025+00:00"
+}

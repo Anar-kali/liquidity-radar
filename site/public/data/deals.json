@@ -1,6 +1,60 @@
 {
- "dealCount": 677,
+ "dealCount": 675,
  "deals": [
+  {
+   "amountCr": 806.22,
+   "amountRaw": "806.22cr confirmed via NSE bulk deal",
+   "company": "Meesho Limited",
+   "confidence": "high",
+   "confirmed": true,
+   "createdAt": "2026-12-01T04:36:27.927823+00:00",
+   "dealType": "bulk deal",
+   "enrichmentState": null,
+   "id": 1460,
+   "individuals": [
+    "BNP PARIBAS FINANCIAL MARKETS"
+   ],
+   "listed": true,
+   "oneLine": "BNP PARIBAS FINANCIAL MARKETS sold shares in Meesho Limited (confirmed, NSE bulk deal)",
+   "primaryOutlet": "NSE",
+   "seller": "BNP PARIBAS FINANCIAL MARKETS",
+   "sizeBand": null,
+   "sizeSource": "stated",
+   "sourceCount": 1,
+   "ticker": "MEESHO.NS",
+   "updatedAt": "2026-12-01T04:36:27.927823+00:00",
+   "updates": []
+  },
+  {
+   "amountCr": 1148.72,
+   "amountRaw": "1148.72cr confirmed via NSE bulk deal",
+   "company": "Coforge Limited",
+   "confidence": "high",
+   "confirmed": true,
+   "createdAt": "2026-12-01T04:36:27.225534+00:00",
+   "dealType": "bulk deal",
+   "enrichmentState": null,
+   "id": 1459,
+   "individuals": [
+    "SOCIETE GENERALE",
+    "BNP PARIBAS FINANCIAL MARKETS"
+   ],
+   "listed": true,
+   "oneLine": "SOCIETE GENERALE sold shares in Coforge Limited (confirmed, NSE bulk deal)",
+   "primaryOutlet": "NSE",
+   "seller": "SOCIETE GENERALE",
+   "sizeBand": null,
+   "sizeSource": "stated",
+   "sourceCount": 2,
+   "ticker": "COFORGE.NS",
+   "updatedAt": "2026-12-01T04:36:27.901025+00:00",
+   "updates": [
+    {
+     "attachedAt": "2026-12-01T04:36:27.900012+00:00",
+     "title": "Coforge Limited: bulk deal"
+    }
+   ]
+  },
   {
    "amountCr": 1500.0,
    "amountRaw": "₹1,500 crore (from article)",
@@ -179,25 +233,27 @@
    "updates": []
   },
   {
-   "amountCr": 2044.8,
-   "amountRaw": "$246 mn",
+   "amountCr": 2367.05,
+   "amountRaw": "2367.05cr confirmed via NSE block deal",
    "company": "ITC Hotels",
    "confidence": "medium",
-   "confirmed": false,
+   "confirmed": true,
    "createdAt": "2026-11-29T09:17:11.482520+00:00",
    "dealType": "block deal",
    "enrichmentState": null,
    "id": 1450,
-   "individuals": [],
+   "individuals": [
+    "TOBACCO MANUFACTURERS INDIA LIMITED"
+   ],
    "listed": true,
    "oneLine": "British American Tobacco sells its 6.3% stake in ITC Hotels via a block deal for $246 million.",
    "primaryOutlet": "Mint",
    "seller": "British American Tobacco",
    "sizeBand": null,
    "sizeSource": "stated",
-   "sourceCount": 9,
+   "sourceCount": 11,
    "ticker": "ITCHOTELS.NS",
-   "updatedAt": "2026-11-29T09:17:15.369171+00:00",
+   "updatedAt": "2026-12-01T04:36:28.620068+00:00",
    "updates": [
     {
      "attachedAt": "2026-11-29T14:16:21.424462+00:00",
@@ -230,6 +286,14 @@
     {
      "attachedAt": "2026-11-30T02:46:09.943973+00:00",
      "title": "BAT to sell remaining 6.28% stake in ITC Hotels through block deal"
+    },
+    {
+     "attachedAt": "2026-12-01T04:36:27.916685+00:00",
+     "title": "ITC Hotels Limited: bulk deal"
+    },
+    {
+     "attachedAt": "2026-12-01T04:36:28.619138+00:00",
+     "title": "ITC Hotels Limited: block deal"
     }
    ]
   },
@@ -20272,102 +20336,9 @@
    "ticker": null,
    "updatedAt": "2026-09-02T08:31:23.424445+00:00",
    "updates": []
-  },
-  {
-   "amountCr": null,
-   "amountRaw": null,
-   "company": "Cloudnine Hospitals",
-   "confidence": "medium",
-   "confirmed": false,
-   "createdAt": "2026-09-02T01:32:09.395463+00:00",
-   "dealType": "PE secondary",
-   "enrichmentState": null,
-   "id": 685,
-   "individuals": [],
-   "listed": false,
-   "oneLine": "Permira acquires 25.71% stake in Cloudnine from True North Capital",
-   "primaryOutlet": "ET Corporate",
-   "seller": "True North Capital",
-   "sizeBand": "OVER_2000",
-   "sizeSource": "band",
-   "sourceCount": 1,
-   "ticker": null,
-   "updatedAt": "2026-09-22T05:25:44.877185+00:00",
-   "updates": []
-  },
-  {
-   "amountCr": null,
-   "amountRaw": null,
-   "company": "VA Platinum",
-   "confidence": "medium",
-   "confirmed": false,
-   "createdAt": "2026-09-02T01:32:09.375901+00:00",
-   "dealType": "strategic buyout",
-   "enrichmentState": null,
-   "id": 684,
-   "individuals": [],
-   "listed": false,
-   "oneLine": "Fusion CX acquires VA Platinum to establish Australia presence.",
-   "primaryOutlet": "Business Line",
-   "seller": "VA Platinum shareholders (unnamed)",
-   "sizeBand": null,
-   "sizeSource": "unknown",
-   "sourceCount": 1,
-   "ticker": null,
-   "updatedAt": "2026-09-02T01:32:09.375901+00:00",
-   "updates": []
-  },
-  {
-   "amountCr": 35200.0,
-   "amountRaw": "€3.8 billion ≈ ₹3.65 lakh crore (using 1 EUR = 96 INR); text states ₹40,000 crore in headline context",
-   "company": "Iveco Group",
-   "confidence": "high",
-   "confirmed": false,
-   "createdAt": "2026-09-02T01:32:09.361090+00:00",
-   "dealType": "strategic buyout",
-   "enrichmentState": null,
-   "id": 683,
-   "individuals": [],
-   "listed": false,
-   "oneLine": "Tata Motors acquires Iveco Group for €3.8 billion; ECB approval secured.",
-   "primaryOutlet": "Business Line",
-   "seller": "Iveco Group shareholders (unnamed)",
-   "sizeBand": null,
-   "sizeSource": "stated",
-   "sourceCount": 2,
-   "ticker": null,
-   "updatedAt": "2026-09-02T01:32:09.361090+00:00",
-   "updates": [
-    {
-     "attachedAt": "2026-09-02T01:32:09.382543+00:00",
-     "title": "Tata Motors secures all regulatory approvals for €3.8 billion Iveco Group acquisition"
-    }
-   ]
-  },
-  {
-   "amountCr": 880.0,
-   "amountRaw": "$1 billion ≈ ₹880 crore",
-   "company": "Nestlé vitamins, minerals and supplements business",
-   "confidence": "high",
-   "confirmed": false,
-   "createdAt": "2026-09-02T01:32:09.343345+00:00",
-   "dealType": "strategic buyout",
-   "enrichmentState": null,
-   "id": 682,
-   "individuals": [],
-   "listed": false,
-   "oneLine": "Nestlé sells vitamins and supplements business to Yellow Wood for $1 billion.",
-   "primaryOutlet": "Mint",
-   "seller": "Nestlé",
-   "sizeBand": null,
-   "sizeSource": "stated",
-   "sourceCount": 1,
-   "ticker": null,
-   "updatedAt": "2026-09-22T05:25:44.439075+00:00",
-   "updates": []
   }
  ],
  "feedWindowDays": 90,
- "generatedAt": "2026-11-30T02:46:13.248030+00:00",
- "totalDeals": 1105
+ "generatedAt": "2026-12-01T04:36:28.620068+00:00",
+ "totalDeals": 1107
 }

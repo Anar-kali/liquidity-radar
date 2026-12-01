@@ -1,6 +1,890 @@
 {
  "alerts": [
   {
+   "alertedAt": "2026-12-01T04:36:51.831629+00:00",
+   "company": "BLS Polymers Limited",
+   "firstTrade": "03-Nov-2026",
+   "id": 36,
+   "lastTrade": "19-Nov-2026",
+   "person": "MICROCURVES TRADING PRIVATE LIMITED",
+   "saleCount": 7,
+   "sales": [
+    {
+     "date": "03-Nov-2026",
+     "sources": [
+      "bulk"
+     ],
+     "valueCr": 83.5
+    },
+    {
+     "date": "04-Nov-2026",
+     "sources": [
+      "bulk"
+     ],
+     "valueCr": 68.6
+    },
+    {
+     "date": "05-Nov-2026",
+     "sources": [
+      "bulk"
+     ],
+     "valueCr": 19.49
+    },
+    {
+     "date": "13-Nov-2026",
+     "sources": [
+      "bulk"
+     ],
+     "valueCr": 64.56
+    },
+    {
+     "date": "17-Nov-2026",
+     "sources": [
+      "bulk"
+     ],
+     "valueCr": 17.65
+    },
+    {
+     "date": "18-Nov-2026",
+     "sources": [
+      "bulk"
+     ],
+     "valueCr": 17.05
+    },
+    {
+     "date": "19-Nov-2026",
+     "sources": [
+      "bulk"
+     ],
+     "valueCr": 40.26
+    }
+   ],
+   "storedTotalCr": 311.11,
+   "totalCr": 311.11,
+   "weeks": 2
+  },
+  {
+   "alertedAt": "2026-12-01T04:36:51.213100+00:00",
+   "company": "BLS Polymers Limited",
+   "firstTrade": "03-Nov-2026",
+   "id": 35,
+   "lastTrade": "19-Nov-2026",
+   "person": "JUNOMONETA FINSOL PRIVATE LIMITED",
+   "saleCount": 7,
+   "sales": [
+    {
+     "date": "03-Nov-2026",
+     "sources": [
+      "bulk"
+     ],
+     "valueCr": 42.1
+    },
+    {
+     "date": "04-Nov-2026",
+     "sources": [
+      "bulk"
+     ],
+     "valueCr": 19.62
+    },
+    {
+     "date": "05-Nov-2026",
+     "sources": [
+      "bulk"
+     ],
+     "valueCr": 9.68
+    },
+    {
+     "date": "13-Nov-2026",
+     "sources": [
+      "bulk"
+     ],
+     "valueCr": 48.3
+    },
+    {
+     "date": "17-Nov-2026",
+     "sources": [
+      "bulk"
+     ],
+     "valueCr": 19.28
+    },
+    {
+     "date": "18-Nov-2026",
+     "sources": [
+      "bulk"
+     ],
+     "valueCr": 21.48
+    },
+    {
+     "date": "19-Nov-2026",
+     "sources": [
+      "bulk"
+     ],
+     "valueCr": 31.47
+    }
+   ],
+   "storedTotalCr": 191.93,
+   "totalCr": 191.93,
+   "weeks": 2
+  },
+  {
+   "alertedAt": "2026-12-01T04:36:50.378140+00:00",
+   "company": "Transformers And Rectifie",
+   "firstTrade": "01-Oct-2026",
+   "id": 34,
+   "lastTrade": "14-Oct-2026",
+   "person": "MICROCURVES TRADING PRIVATE LIMITED",
+   "saleCount": 2,
+   "sales": [
+    {
+     "date": "01-Oct-2026",
+     "sources": [
+      "bulk"
+     ],
+     "valueCr": 91.43
+    },
+    {
+     "date": "14-Oct-2026",
+     "sources": [
+      "bulk"
+     ],
+     "valueCr": 75.57
+    }
+   ],
+   "storedTotalCr": 167.0,
+   "totalCr": 167.0,
+   "weeks": 2
+  },
+  {
+   "alertedAt": "2026-12-01T04:36:49.733396+00:00",
+   "company": "Moneyview Limited",
+   "firstTrade": "01-Oct-2026",
+   "id": 33,
+   "lastTrade": "09-Oct-2026",
+   "person": "MICROCURVES TRADING PRIVATE LIMITED",
+   "saleCount": 3,
+   "sales": [
+    {
+     "date": "01-Oct-2026",
+     "sources": [
+      "bulk"
+     ],
+     "valueCr": 70.59
+    },
+    {
+     "date": "05-Oct-2026",
+     "sources": [
+      "bulk"
+     ],
+     "valueCr": 49.21
+    },
+    {
+     "date": "09-Oct-2026",
+     "sources": [
+      "bulk"
+     ],
+     "valueCr": 115.91
+    }
+   ],
+   "storedTotalCr": 235.71,
+   "totalCr": 235.71,
+   "weeks": 1
+  },
+  {
+   "alertedAt": "2026-12-01T04:36:49.061802+00:00",
+   "company": "R Systems International L",
+   "firstTrade": "28-Sep-2026",
+   "id": 32,
+   "lastTrade": "09-Oct-2026",
+   "person": "MICROCURVES TRADING PRIVATE LIMITED",
+   "saleCount": 3,
+   "sales": [
+    {
+     "date": "28-Sep-2026",
+     "sources": [
+      "bulk"
+     ],
+     "valueCr": 108.99
+    },
+    {
+     "date": "29-Sep-2026",
+     "sources": [
+      "bulk"
+     ],
+     "valueCr": 92.12
+    },
+    {
+     "date": "09-Oct-2026",
+     "sources": [
+      "bulk"
+     ],
+     "valueCr": 31.35
+    }
+   ],
+   "storedTotalCr": 232.46,
+   "totalCr": 232.46,
+   "weeks": 2
+  },
+  {
+   "alertedAt": "2026-12-01T04:36:45.208585+00:00",
+   "company": "SEDEMAC Mechatronics Ltd",
+   "firstTrade": "24-Sep-2026",
+   "id": 31,
+   "lastTrade": "24-Sep-2026",
+   "person": "MACE PRIVATE LIMITED",
+   "saleCount": 2,
+   "sales": [
+    {
+     "date": "24-Sep-2026",
+     "sources": [
+      "bulk",
+      "block"
+     ],
+     "valueCr": 145.26
+    },
+    {
+     "date": "24-Sep-2026",
+     "sources": [
+      "bulk",
+      "block"
+     ],
+     "valueCr": 73.98
+    }
+   ],
+   "storedTotalCr": 219.24,
+   "totalCr": 219.24,
+   "weeks": 1
+  },
+  {
+   "alertedAt": "2026-12-01T04:36:44.549241+00:00",
+   "company": "SS Retail Limited",
+   "firstTrade": "23-Sep-2026",
+   "id": 30,
+   "lastTrade": "14-Oct-2026",
+   "person": "MICROCURVES TRADING PRIVATE LIMITED",
+   "saleCount": 6,
+   "sales": [
+    {
+     "date": "23-Sep-2026",
+     "sources": [
+      "bulk"
+     ],
+     "valueCr": 50.98
+    },
+    {
+     "date": "24-Sep-2026",
+     "sources": [
+      "bulk"
+     ],
+     "valueCr": 61.88
+    },
+    {
+     "date": "25-Sep-2026",
+     "sources": [
+      "bulk"
+     ],
+     "valueCr": 88.26
+    },
+    {
+     "date": "28-Sep-2026",
+     "sources": [
+      "bulk"
+     ],
+     "valueCr": 31.35
+    },
+    {
+     "date": "06-Oct-2026",
+     "sources": [
+      "bulk"
+     ],
+     "valueCr": 39.02
+    },
+    {
+     "date": "14-Oct-2026",
+     "sources": [
+      "bulk"
+     ],
+     "valueCr": 55.48
+    }
+   ],
+   "storedTotalCr": 326.97,
+   "totalCr": 326.97,
+   "weeks": 3
+  },
+  {
+   "alertedAt": "2026-12-01T04:36:43.898604+00:00",
+   "company": "SS Retail Limited",
+   "firstTrade": "23-Sep-2026",
+   "id": 29,
+   "lastTrade": "14-Oct-2026",
+   "person": "JUNOMONETA FINSOL PRIVATE LIMITED",
+   "saleCount": 7,
+   "sales": [
+    {
+     "date": "23-Sep-2026",
+     "sources": [
+      "bulk"
+     ],
+     "valueCr": 42.86
+    },
+    {
+     "date": "24-Sep-2026",
+     "sources": [
+      "bulk"
+     ],
+     "valueCr": 41.7
+    },
+    {
+     "date": "25-Sep-2026",
+     "sources": [
+      "bulk"
+     ],
+     "valueCr": 51.09
+    },
+    {
+     "date": "28-Sep-2026",
+     "sources": [
+      "bulk"
+     ],
+     "valueCr": 48.29
+    },
+    {
+     "date": "29-Sep-2026",
+     "sources": [
+      "bulk"
+     ],
+     "valueCr": 28.91
+    },
+    {
+     "date": "06-Oct-2026",
+     "sources": [
+      "bulk"
+     ],
+     "valueCr": 25.92
+    },
+    {
+     "date": "14-Oct-2026",
+     "sources": [
+      "bulk"
+     ],
+     "valueCr": 29.34
+    }
+   ],
+   "storedTotalCr": 268.11,
+   "totalCr": 268.11,
+   "weeks": 3
+  },
+  {
+   "alertedAt": "2026-12-01T04:36:43.184167+00:00",
+   "company": "Fintech Cloud",
+   "firstTrade": "2026-09-23",
+   "id": 28,
+   "lastTrade": "2026-09-23",
+   "person": "Sachin Mittal",
+   "saleCount": 2,
+   "sales": [
+    {
+     "date": "2026-09-23",
+     "sources": [
+      "news"
+     ],
+     "valueCr": 1050.0
+    },
+    {
+     "date": "2026-09-23",
+     "sources": [
+      "news"
+     ],
+     "valueCr": 1500.0
+    }
+   ],
+   "storedTotalCr": 2550.0,
+   "totalCr": 2550.0,
+   "weeks": 1
+  },
+  {
+   "alertedAt": "2026-12-01T04:36:42.438448+00:00",
+   "company": "Kanohar Electricals Ltd",
+   "firstTrade": "17-Sep-2026",
+   "id": 27,
+   "lastTrade": "07-Oct-2026",
+   "person": "MICROCURVES TRADING PRIVATE LIMITED",
+   "saleCount": 3,
+   "sales": [
+    {
+     "date": "17-Sep-2026",
+     "sources": [
+      "bulk"
+     ],
+     "valueCr": 100.44
+    },
+    {
+     "date": "05-Oct-2026",
+     "sources": [
+      "bulk"
+     ],
+     "valueCr": 48.3
+    },
+    {
+     "date": "07-Oct-2026",
+     "sources": [
+      "bulk"
+     ],
+     "valueCr": 44.54
+    }
+   ],
+   "storedTotalCr": 193.28,
+   "totalCr": 193.28,
+   "weeks": 3
+  },
+  {
+   "alertedAt": "2026-12-01T04:36:38.654875+00:00",
+   "company": "Glass Wall System (I) Ltd",
+   "firstTrade": "17-Sep-2026",
+   "id": 26,
+   "lastTrade": "22-Sep-2026",
+   "person": "DIPAN MEHTA COMMODITIES PRIVATE LIMITED",
+   "saleCount": 4,
+   "sales": [
+    {
+     "date": "17-Sep-2026",
+     "sources": [
+      "bulk"
+     ],
+     "valueCr": 15.74
+    },
+    {
+     "date": "18-Sep-2026",
+     "sources": [
+      "bulk"
+     ],
+     "valueCr": 54.35
+    },
+    {
+     "date": "21-Sep-2026",
+     "sources": [
+      "bulk"
+     ],
+     "valueCr": 47.23
+    },
+    {
+     "date": "22-Sep-2026",
+     "sources": [
+      "bulk"
+     ],
+     "valueCr": 41.71
+    }
+   ],
+   "storedTotalCr": 159.03,
+   "totalCr": 159.03,
+   "weeks": 1
+  },
+  {
+   "alertedAt": "2026-12-01T04:36:38.020820+00:00",
+   "company": "Kanohar Electricals Ltd",
+   "firstTrade": "16-Sep-2026",
+   "id": 25,
+   "lastTrade": "08-Oct-2026",
+   "person": "JUNOMONETA FINSOL PRIVATE LIMITED",
+   "saleCount": 5,
+   "sales": [
+    {
+     "date": "16-Sep-2026",
+     "sources": [
+      "bulk"
+     ],
+     "valueCr": 76.7
+    },
+    {
+     "date": "17-Sep-2026",
+     "sources": [
+      "bulk"
+     ],
+     "valueCr": 63.04
+    },
+    {
+     "date": "05-Oct-2026",
+     "sources": [
+      "bulk"
+     ],
+     "valueCr": 46.66
+    },
+    {
+     "date": "07-Oct-2026",
+     "sources": [
+      "bulk"
+     ],
+     "valueCr": 45.75
+    },
+    {
+     "date": "08-Oct-2026",
+     "sources": [
+      "bulk"
+     ],
+     "valueCr": 52.22
+    }
+   ],
+   "storedTotalCr": 284.37,
+   "totalCr": 284.37,
+   "weeks": 3
+  },
+  {
+   "alertedAt": "2026-12-01T04:36:37.371701+00:00",
+   "company": "Glass Wall System (I) Ltd",
+   "firstTrade": "16-Sep-2026",
+   "id": 24,
+   "lastTrade": "23-Sep-2026",
+   "person": "MICROCURVES TRADING PRIVATE LIMITED",
+   "saleCount": 6,
+   "sales": [
+    {
+     "date": "16-Sep-2026",
+     "sources": [
+      "bulk"
+     ],
+     "valueCr": 25.31
+    },
+    {
+     "date": "17-Sep-2026",
+     "sources": [
+      "bulk"
+     ],
+     "valueCr": 71.55
+    },
+    {
+     "date": "18-Sep-2026",
+     "sources": [
+      "bulk"
+     ],
+     "valueCr": 57.3
+    },
+    {
+     "date": "21-Sep-2026",
+     "sources": [
+      "bulk"
+     ],
+     "valueCr": 51.88
+    },
+    {
+     "date": "22-Sep-2026",
+     "sources": [
+      "bulk"
+     ],
+     "valueCr": 65.41
+    },
+    {
+     "date": "23-Sep-2026",
+     "sources": [
+      "bulk"
+     ],
+     "valueCr": 18.37
+    }
+   ],
+   "storedTotalCr": 289.82,
+   "totalCr": 289.82,
+   "weeks": 1
+  },
+  {
+   "alertedAt": "2026-12-01T04:36:36.682512+00:00",
+   "company": "Raymond Ltd.",
+   "firstTrade": "11-Sep-2026",
+   "id": 23,
+   "lastTrade": "16-Sep-2026",
+   "person": "JUNOMONETA FINSOL PRIVATE LIMITED",
+   "saleCount": 3,
+   "sales": [
+    {
+     "date": "11-Sep-2026",
+     "sources": [
+      "bulk"
+     ],
+     "valueCr": 45.53
+    },
+    {
+     "date": "15-Sep-2026",
+     "sources": [
+      "bulk"
+     ],
+     "valueCr": 105.52
+    },
+    {
+     "date": "16-Sep-2026",
+     "sources": [
+      "bulk"
+     ],
+     "valueCr": 82.11
+    }
+   ],
+   "storedTotalCr": 233.16,
+   "totalCr": 233.16,
+   "weeks": 1
+  },
+  {
+   "alertedAt": "2026-12-01T04:36:35.980193+00:00",
+   "company": "Ratnaveer Precision Eng L",
+   "firstTrade": "11-Sep-2026",
+   "id": 22,
+   "lastTrade": "27-Nov-2026",
+   "person": "THAKKAR NILESHKUMAR FARSHURAM HUF",
+   "saleCount": 9,
+   "sales": [
+    {
+     "date": "11-Sep-2026",
+     "sources": [
+      "bulk"
+     ],
+     "valueCr": 23.2
+    },
+    {
+     "date": "07-Oct-2026",
+     "sources": [
+      "bulk"
+     ],
+     "valueCr": 27.26
+    },
+    {
+     "date": "08-Oct-2026",
+     "sources": [
+      "bulk"
+     ],
+     "valueCr": 3.32
+    },
+    {
+     "date": "14-Oct-2026",
+     "sources": [
+      "bulk"
+     ],
+     "valueCr": 23.58
+    },
+    {
+     "date": "19-Oct-2026",
+     "sources": [
+      "bulk"
+     ],
+     "valueCr": 0.01
+    },
+    {
+     "date": "02-Nov-2026",
+     "sources": [
+      "bulk"
+     ],
+     "valueCr": 19.0
+    },
+    {
+     "date": "03-Nov-2026",
+     "sources": [
+      "bulk"
+     ],
+     "valueCr": 18.97
+    },
+    {
+     "date": "04-Nov-2026",
+     "sources": [
+      "bulk"
+     ],
+     "valueCr": 32.34
+    },
+    {
+     "date": "27-Nov-2026",
+     "sources": [
+      "bulk"
+     ],
+     "valueCr": 25.41
+    }
+   ],
+   "storedTotalCr": 173.09,
+   "totalCr": 173.09,
+   "weeks": 11
+  },
+  {
+   "alertedAt": "2026-12-01T04:36:32.137042+00:00",
+   "company": "Share Ind. Securities Ltd",
+   "firstTrade": "10-Sep-2026",
+   "id": 21,
+   "lastTrade": "18-Sep-2026",
+   "person": "JUNOMONETA FINSOL PRIVATE LIMITED",
+   "saleCount": 4,
+   "sales": [
+    {
+     "date": "10-Sep-2026",
+     "sources": [
+      "bulk"
+     ],
+     "valueCr": 62.4
+    },
+    {
+     "date": "11-Sep-2026",
+     "sources": [
+      "bulk"
+     ],
+     "valueCr": 23.89
+    },
+    {
+     "date": "17-Sep-2026",
+     "sources": [
+      "bulk"
+     ],
+     "valueCr": 51.32
+    },
+    {
+     "date": "18-Sep-2026",
+     "sources": [
+      "bulk"
+     ],
+     "valueCr": 38.39
+    }
+   ],
+   "storedTotalCr": 176.0,
+   "totalCr": 176.0,
+   "weeks": 1
+  },
+  {
+   "alertedAt": "2026-12-01T04:36:31.440967+00:00",
+   "company": "MV Electrosystems Limited",
+   "firstTrade": "10-Sep-2026",
+   "id": 20,
+   "lastTrade": "16-Nov-2026",
+   "person": "JUNOMONETA FINSOL PRIVATE LIMITED",
+   "saleCount": 10,
+   "sales": [
+    {
+     "date": "10-Sep-2026",
+     "sources": [
+      "bulk"
+     ],
+     "valueCr": 33.03
+    },
+    {
+     "date": "11-Sep-2026",
+     "sources": [
+      "bulk"
+     ],
+     "valueCr": 35.37
+    },
+    {
+     "date": "15-Sep-2026",
+     "sources": [
+      "bulk"
+     ],
+     "valueCr": 15.27
+    },
+    {
+     "date": "16-Sep-2026",
+     "sources": [
+      "bulk"
+     ],
+     "valueCr": 17.82
+    },
+    {
+     "date": "18-Sep-2026",
+     "sources": [
+      "bulk"
+     ],
+     "valueCr": 17.65
+    },
+    {
+     "date": "21-Sep-2026",
+     "sources": [
+      "bulk"
+     ],
+     "valueCr": 13.24
+    },
+    {
+     "date": "14-Oct-2026",
+     "sources": [
+      "bulk"
+     ],
+     "valueCr": 42.7
+    },
+    {
+     "date": "15-Oct-2026",
+     "sources": [
+      "bulk"
+     ],
+     "valueCr": 22.18
+    },
+    {
+     "date": "13-Nov-2026",
+     "sources": [
+      "bulk"
+     ],
+     "valueCr": 15.46
+    },
+    {
+     "date": "16-Nov-2026",
+     "sources": [
+      "bulk"
+     ],
+     "valueCr": 21.39
+    }
+   ],
+   "storedTotalCr": 234.11,
+   "totalCr": 234.11,
+   "weeks": 10
+  },
+  {
+   "alertedAt": "2026-12-01T04:36:30.781292+00:00",
+   "company": "MV Electrosystems Limited",
+   "firstTrade": "07-Aug-2026",
+   "id": 19,
+   "lastTrade": "16-Nov-2026",
+   "person": "MICROCURVES TRADING PRIVATE LIMITED",
+   "saleCount": 7,
+   "sales": [
+    {
+     "date": "07-Aug-2026",
+     "sources": [
+      "bulk"
+     ],
+     "valueCr": 34.9
+    },
+    {
+     "date": "10-Aug-2026",
+     "sources": [
+      "bulk"
+     ],
+     "valueCr": 10.21
+    },
+    {
+     "date": "07-Sep-2026",
+     "sources": [
+      "bulk"
+     ],
+     "valueCr": 95.45
+    },
+    {
+     "date": "16-Sep-2026",
+     "sources": [
+      "bulk"
+     ],
+     "valueCr": 11.76
+    },
+    {
+     "date": "14-Oct-2026",
+     "sources": [
+      "bulk"
+     ],
+     "valueCr": 58.14
+    },
+    {
+     "date": "15-Oct-2026",
+     "sources": [
+      "bulk"
+     ],
+     "valueCr": 39.13
+    },
+    {
+     "date": "16-Nov-2026",
+     "sources": [
+      "bulk"
+     ],
+     "valueCr": 35.81
+    }
+   ],
+   "storedTotalCr": 240.29,
+   "totalCr": 285.4,
+   "weeks": 14
+  },
+  {
    "alertedAt": "2026-09-21T19:18:09.378229+00:00",
    "company": "Tata Sons",
    "firstTrade": "2026-09-17",
@@ -468,6 +1352,6 @@
    "weeks": 15
   }
  ],
- "count": 11,
- "generatedAt": "2026-11-30T02:46:13.248030+00:00"
+ "count": 29,
+ "generatedAt": "2026-12-01T04:36:28.620068+00:00"
 }
