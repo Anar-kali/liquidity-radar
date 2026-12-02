@@ -1,0 +1,39 @@
+{
+ "advisers": [],
+ "amountCr": null,
+ "amountRaw": null,
+ "buyer": null,
+ "company": "Gujarat Victory Forgings Limited",
+ "confidence": "medium",
+ "confirmed": false,
+ "createdAt": "2026-12-02T12:17:33.435674+00:00",
+ "dealType": "DRHP filing",
+ "enrichmentState": "failed",
+ "id": 1474,
+ "individuals": [],
+ "listed": false,
+ "oneLine": "Gujarat Victory Forgings Limited issued an abridged prospectus for its upcoming IPO.",
+ "primaryUrl": "https://www.sebi.gov.in/filings/public-issues/dec-2026/gujarat-victory-forgings-limited-rhp_80600.html",
+ "seller": null,
+ "sizeBand": null,
+ "sizeSource": "unknown",
+ "sources": [
+  {
+   "attachedAt": "2026-12-02T12:17:33.436789+00:00",
+   "outlet": "SEBI",
+   "resolvable": true,
+   "title": "Gujarat Victory Forgings Limited – RHPGujarat Victory Forgings Limited – Abridged Prospectus",
+   "url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/gujarat-victory-forgings-limited-rhp_80600.html"
+  },
+  {
+   "attachedAt": "2026-12-02T12:17:33.440653+00:00",
+   "outlet": "SEBI",
+   "resolvable": true,
+   "title": "Gujarat Victory Forgings Limited – Abridged Prospectus",
+   "url": "https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Gujarat%20Victory%20Forgings%20Limited%20AP_p.pdf"
+  }
+ ],
+ "synopsis": null,
+ "ticker": null,
+ "updatedAt": "2026-12-02T12:17:33.435674+00:00"
+}

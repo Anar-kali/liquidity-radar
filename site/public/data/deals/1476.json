@@ -1,0 +1,34 @@
+{
+ "advisers": [],
+ "amountCr": 6000.0,
+ "amountRaw": "₹6,000 crore",
+ "buyer": null,
+ "company": "Lifelong",
+ "confidence": "high",
+ "confirmed": false,
+ "createdAt": "2026-12-02T12:17:33.458038+00:00",
+ "dealType": "IPO-OFS",
+ "enrichmentState": null,
+ "id": 1476,
+ "individuals": [
+  "Sunil Kant Munjal"
+ ],
+ "listed": false,
+ "oneLine": "Sunil Kant Munjal-backed Lifelong explores an IPO at a ₹6,000 crore valuation.",
+ "primaryUrl": "https://www.livemint.com/companies/start-ups/lifelong-online-ipo-rs-6000-crore-valuation-sunil-munjal-11796191005833.html",
+ "seller": "Sunil Kant Munjal",
+ "sizeBand": null,
+ "sizeSource": "stated",
+ "sources": [
+  {
+   "attachedAt": "2026-12-02T12:17:33.459100+00:00",
+   "outlet": "Mint",
+   "resolvable": true,
+   "title": "Sunil Kant Munjal-backed Lifelong explores IPO at ₹6,000 crore valuation",
+   "url": "https://www.livemint.com/companies/start-ups/lifelong-online-ipo-rs-6000-crore-valuation-sunil-munjal-11796191005833.html"
+  }
+ ],
+ "synopsis": "Lifelong Online Retail Pvt. Ltd is exploring an initial public offering that could value the company at up to ₹6,000 crore. The planned offering is expected to include a fresh issue of shares alongside an offer for sale. Existing backers, including Hero Enterprise Partner Ventures, Celeres Investments, and Tanglin Venture Partners, are expected to sell shares worth up to ₹2,000 crore. Banker pitches are ongoing, and a final list of investment banks is expected to be firmed up within a month or two. The company recently crossed ₹1,000 crore in revenue in the current fiscal year and has turned profitable.",
+ "ticker": null,
+ "updatedAt": "2026-12-02T12:17:46.181936+00:00"
+}

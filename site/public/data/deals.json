@@ -1,6 +1,189 @@
 {
- "dealCount": 666,
+ "dealCount": 673,
  "deals": [
+  {
+   "amountCr": null,
+   "amountRaw": null,
+   "company": "Emcure Pharma",
+   "confidence": "medium",
+   "confirmed": false,
+   "createdAt": "2026-12-02T12:17:33.474410+00:00",
+   "dealType": "promoter sale",
+   "enrichmentState": null,
+   "id": 1479,
+   "individuals": [
+    "Satish R Mehta",
+    "Samit Satish Mehta",
+    "Sunil Rajanikant Mehta",
+    "Namita Vikas Thapar",
+    "Vikas M Thapar",
+    "Bhavana Satish Mehta",
+    "Pushpa Rajnikant Mehta",
+    "Surekha Umakant Shah",
+    "Smita Paresh Shah"
+   ],
+   "listed": false,
+   "oneLine": "Emcure Pharma promoters look to divest up to 2.87% stake to meet minimum public shareholding.",
+   "primaryOutlet": "Business Line",
+   "seller": "promoter group members",
+   "sizeBand": null,
+   "sizeSource": "unknown",
+   "sourceCount": 1,
+   "ticker": null,
+   "updatedAt": "2026-12-02T12:18:10.393960+00:00",
+   "updates": []
+  },
+  {
+   "amountCr": 250.0,
+   "amountRaw": "₹250 Cr",
+   "company": "Zetwerk",
+   "confidence": "medium",
+   "confirmed": false,
+   "createdAt": "2026-12-02T12:17:33.467207+00:00",
+   "dealType": "block deal",
+   "enrichmentState": null,
+   "id": 1478,
+   "individuals": [],
+   "listed": true,
+   "oneLine": "Kae Capital offloads Zetwerk shares worth ₹250 Cr through a block deal.",
+   "primaryOutlet": "Inc42",
+   "seller": "Kae Capital",
+   "sizeBand": null,
+   "sizeSource": "stated",
+   "sourceCount": 1,
+   "ticker": "ZETWERK.NS",
+   "updatedAt": "2026-12-02T12:18:06.218618+00:00",
+   "updates": []
+  },
+  {
+   "amountCr": 625.76,
+   "amountRaw": "$75.2 Mn",
+   "company": "Anthropic",
+   "confidence": "high",
+   "confirmed": false,
+   "createdAt": "2026-12-02T12:17:33.462731+00:00",
+   "dealType": "promoter sale",
+   "enrichmentState": null,
+   "id": 1477,
+   "individuals": [
+    "Krishna Rao"
+   ],
+   "listed": false,
+   "oneLine": "Anthropic CFO Krishna Rao nets $75.2 Mn in a post-IPO share sale.",
+   "primaryOutlet": "Inc42",
+   "seller": "Krishna Rao",
+   "sizeBand": null,
+   "sizeSource": "stated",
+   "sourceCount": 1,
+   "ticker": null,
+   "updatedAt": "2026-12-02T12:17:50.137107+00:00",
+   "updates": []
+  },
+  {
+   "amountCr": 6000.0,
+   "amountRaw": "₹6,000 crore",
+   "company": "Lifelong",
+   "confidence": "high",
+   "confirmed": false,
+   "createdAt": "2026-12-02T12:17:33.458038+00:00",
+   "dealType": "IPO-OFS",
+   "enrichmentState": null,
+   "id": 1476,
+   "individuals": [
+    "Sunil Kant Munjal"
+   ],
+   "listed": false,
+   "oneLine": "Sunil Kant Munjal-backed Lifelong explores an IPO at a ₹6,000 crore valuation.",
+   "primaryOutlet": "Mint",
+   "seller": "Sunil Kant Munjal",
+   "sizeBand": null,
+   "sizeSource": "stated",
+   "sourceCount": 1,
+   "ticker": null,
+   "updatedAt": "2026-12-02T12:17:46.181936+00:00",
+   "updates": []
+  },
+  {
+   "amountCr": null,
+   "amountRaw": null,
+   "company": "Mehta Hitech Industries Limited",
+   "confidence": "medium",
+   "confirmed": false,
+   "createdAt": "2026-12-02T12:17:33.446363+00:00",
+   "dealType": "DRHP filing",
+   "enrichmentState": "failed",
+   "id": 1475,
+   "individuals": [],
+   "listed": false,
+   "oneLine": "Mehta Hitech Industries Limited issued an abridged prospectus for its upcoming IPO.",
+   "primaryOutlet": "SEBI",
+   "seller": null,
+   "sizeBand": null,
+   "sizeSource": "unknown",
+   "sourceCount": 2,
+   "ticker": null,
+   "updatedAt": "2026-12-02T12:17:33.446363+00:00",
+   "updates": [
+    {
+     "attachedAt": "2026-12-02T12:17:33.451190+00:00",
+     "title": "Mehta Hitech Industries Limited- Abridged Prospectus"
+    }
+   ]
+  },
+  {
+   "amountCr": null,
+   "amountRaw": null,
+   "company": "Gujarat Victory Forgings Limited",
+   "confidence": "medium",
+   "confirmed": false,
+   "createdAt": "2026-12-02T12:17:33.435674+00:00",
+   "dealType": "DRHP filing",
+   "enrichmentState": "failed",
+   "id": 1474,
+   "individuals": [],
+   "listed": false,
+   "oneLine": "Gujarat Victory Forgings Limited issued an abridged prospectus for its upcoming IPO.",
+   "primaryOutlet": "SEBI",
+   "seller": null,
+   "sizeBand": null,
+   "sizeSource": "unknown",
+   "sourceCount": 2,
+   "ticker": null,
+   "updatedAt": "2026-12-02T12:17:33.435674+00:00",
+   "updates": [
+    {
+     "attachedAt": "2026-12-02T12:17:33.440653+00:00",
+     "title": "Gujarat Victory Forgings Limited – Abridged Prospectus"
+    }
+   ]
+  },
+  {
+   "amountCr": null,
+   "amountRaw": null,
+   "company": "Meganet Technologies Global Limited",
+   "confidence": "medium",
+   "confirmed": false,
+   "createdAt": "2026-12-02T12:17:33.424418+00:00",
+   "dealType": "DRHP filing",
+   "enrichmentState": "failed",
+   "id": 1473,
+   "individuals": [],
+   "listed": false,
+   "oneLine": "Meganet Technologies Global Limited filed a draft offer document with SEBI for an IPO.",
+   "primaryOutlet": "SEBI",
+   "seller": null,
+   "sizeBand": null,
+   "sizeSource": "unknown",
+   "sourceCount": 2,
+   "ticker": null,
+   "updatedAt": "2026-12-02T12:17:33.424418+00:00",
+   "updates": [
+    {
+     "attachedAt": "2026-12-02T12:17:33.429845+00:00",
+     "title": "Meganet Technologies Global Limited – Draft Abridged Prospectus"
+    }
+   ]
+  },
   {
    "amountCr": null,
    "amountRaw": null,
@@ -20101,6 +20284,6 @@
   }
  ],
  "feedWindowDays": 90,
- "generatedAt": "2026-12-02T08:18:44.011374+00:00",
- "totalDeals": 1119
+ "generatedAt": "2026-12-02T12:18:10.393960+00:00",
+ "totalDeals": 1126
 }

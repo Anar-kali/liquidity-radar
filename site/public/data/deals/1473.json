@@ -1,0 +1,39 @@
+{
+ "advisers": [],
+ "amountCr": null,
+ "amountRaw": null,
+ "buyer": null,
+ "company": "Meganet Technologies Global Limited",
+ "confidence": "medium",
+ "confirmed": false,
+ "createdAt": "2026-12-02T12:17:33.424418+00:00",
+ "dealType": "DRHP filing",
+ "enrichmentState": "failed",
+ "id": 1473,
+ "individuals": [],
+ "listed": false,
+ "oneLine": "Meganet Technologies Global Limited filed a draft offer document with SEBI for an IPO.",
+ "primaryUrl": "https://www.sebi.gov.in/filings/public-issues/dec-2026/meganet-technologies-global-limited-drhp_82612.html",
+ "seller": null,
+ "sizeBand": null,
+ "sizeSource": "unknown",
+ "sources": [
+  {
+   "attachedAt": "2026-12-02T12:17:33.425724+00:00",
+   "outlet": "SEBI",
+   "resolvable": true,
+   "title": "Meganet Technologies Global Limited – DRHPMeganet Technologies Global Limited – Draft Abridged Prospectus",
+   "url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/meganet-technologies-global-limited-drhp_82612.html"
+  },
+  {
+   "attachedAt": "2026-12-02T12:17:33.429845+00:00",
+   "outlet": "SEBI",
+   "resolvable": true,
+   "title": "Meganet Technologies Global Limited – Draft Abridged Prospectus",
+   "url": "https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Meganet%20Technologies%20Global%20%20Limited-p_p.pdf"
+  }
+ ],
+ "synopsis": null,
+ "ticker": null,
+ "updatedAt": "2026-12-02T12:17:33.424418+00:00"
+}

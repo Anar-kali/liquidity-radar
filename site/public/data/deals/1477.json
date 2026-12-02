@@ -1,0 +1,34 @@
+{
+ "advisers": [],
+ "amountCr": 625.76,
+ "amountRaw": "$75.2 Mn",
+ "buyer": "Anthropic",
+ "company": "Anthropic",
+ "confidence": "high",
+ "confirmed": false,
+ "createdAt": "2026-12-02T12:17:33.462731+00:00",
+ "dealType": "promoter sale",
+ "enrichmentState": null,
+ "id": 1477,
+ "individuals": [
+  "Krishna Rao"
+ ],
+ "listed": false,
+ "oneLine": "Anthropic CFO Krishna Rao nets $75.2 Mn in a post-IPO share sale.",
+ "primaryUrl": "https://inc42.com/buzz/anthropics-cfo-krishna-rao-nets-75-2-mn-in-post-ipo-share-sale/",
+ "seller": "Krishna Rao",
+ "sizeBand": null,
+ "sizeSource": "stated",
+ "sources": [
+  {
+   "attachedAt": "2026-12-02T12:17:33.463702+00:00",
+   "outlet": "Inc42",
+   "resolvable": true,
+   "title": "Anthropic’s CFO Krishna Rao Nets $75.2 Mn In Post-IPO Share Sale",
+   "url": "https://inc42.com/buzz/anthropics-cfo-krishna-rao-nets-75-2-mn-in-post-ipo-share-sale/"
+  }
+ ],
+ "synopsis": "Anthropic CFO Krishna Rao sold 830,000 shares worth approximately $75.2 million in a post-IPO share sale on November 27. Rao executed stock options at $1.3 apiece for a total exercise cost of about $1.1 million, netting an estimated $74.1 million before taxes. The sale occurred less than two weeks after Anthropic's stock market debut. Following the transaction, Rao's remaining equity holdings, including stock options and unvested awards, are estimated to be worth around $1.61 billion. Additionally, Anthropic's seven cofounders, including CEO Dario Amodei and President Daniela Amodei, previously sold nearly $2 billion worth of shares during the company's IPO, offloading around 3.38 million shares each at the IPO price of $83 per share.",
+ "ticker": null,
+ "updatedAt": "2026-12-02T12:17:50.137107+00:00"
+}

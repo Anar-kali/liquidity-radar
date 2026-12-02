@@ -1,0 +1,39 @@
+{
+ "advisers": [],
+ "amountCr": null,
+ "amountRaw": null,
+ "buyer": null,
+ "company": "Mehta Hitech Industries Limited",
+ "confidence": "medium",
+ "confirmed": false,
+ "createdAt": "2026-12-02T12:17:33.446363+00:00",
+ "dealType": "DRHP filing",
+ "enrichmentState": "failed",
+ "id": 1475,
+ "individuals": [],
+ "listed": false,
+ "oneLine": "Mehta Hitech Industries Limited issued an abridged prospectus for its upcoming IPO.",
+ "primaryUrl": "https://www.sebi.gov.in/filings/public-issues/dec-2026/mehta-hitech-industries-limited-rhp_82713.html",
+ "seller": null,
+ "sizeBand": null,
+ "sizeSource": "unknown",
+ "sources": [
+  {
+   "attachedAt": "2026-12-02T12:17:33.447289+00:00",
+   "outlet": "SEBI",
+   "resolvable": true,
+   "title": "Mehta Hitech Industries Limited- RHPMehta Hitech Industries Limited- Abridged Prospectus",
+   "url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/mehta-hitech-industries-limited-rhp_82713.html"
+  },
+  {
+   "attachedAt": "2026-12-02T12:17:33.451190+00:00",
+   "outlet": "SEBI",
+   "resolvable": true,
+   "title": "Mehta Hitech Industries Limited- Abridged Prospectus",
+   "url": "https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Mehta%20Hitech%20Industries%20Limitd%20-%20Abridged%20Prospectus_p.pdf"
+  }
+ ],
+ "synopsis": null,
+ "ticker": null,
+ "updatedAt": "2026-12-02T12:17:33.446363+00:00"
+}

@@ -1,0 +1,32 @@
+{
+ "advisers": [],
+ "amountCr": 250.0,
+ "amountRaw": "₹250 Cr",
+ "buyer": "Capital Group and Lombard Odier Asset Management",
+ "company": "Zetwerk",
+ "confidence": "medium",
+ "confirmed": false,
+ "createdAt": "2026-12-02T12:17:33.467207+00:00",
+ "dealType": "block deal",
+ "enrichmentState": null,
+ "id": 1478,
+ "individuals": [],
+ "listed": true,
+ "oneLine": "Kae Capital offloads Zetwerk shares worth ₹250 Cr through a block deal.",
+ "primaryUrl": "https://inc42.com/buzz/kae-capital-offloads-zetwerk-shares-worth-%e2%82%b9250-cr/",
+ "seller": "Kae Capital",
+ "sizeBand": null,
+ "sizeSource": "stated",
+ "sources": [
+  {
+   "attachedAt": "2026-12-02T12:17:33.468240+00:00",
+   "outlet": "Inc42",
+   "resolvable": true,
+   "title": "Kae Capital Offloads Zetwerk Shares Worth ₹250 Cr",
+   "url": "https://inc42.com/buzz/kae-capital-offloads-zetwerk-shares-worth-%e2%82%b9250-cr/"
+  }
+ ],
+ "synopsis": "Venture capital firm Kae Capital sold a 0.78% stake in B2B manufacturing company Zetwerk for 250 crore rupees through a block deal. Kae Capital Fund II offloaded 1.33 crore shares at 188.50 rupees apiece, reducing its holding in Zetwerk from 2.54% to 1.76%. Three funds managed by US-based Capital Group, along with Lombard Odier Asset Management, acquired the shares. The transaction follows Kae Capital's earlier share sale of 196.3 crore rupees through Zetwerk's IPO in October.",
+ "ticker": "ZETWERK.NS",
+ "updatedAt": "2026-12-02T12:18:06.218618+00:00"
+}

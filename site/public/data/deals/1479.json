@@ -1,0 +1,42 @@
+{
+ "advisers": [],
+ "amountCr": null,
+ "amountRaw": null,
+ "buyer": null,
+ "company": "Emcure Pharma",
+ "confidence": "medium",
+ "confirmed": false,
+ "createdAt": "2026-12-02T12:17:33.474410+00:00",
+ "dealType": "promoter sale",
+ "enrichmentState": null,
+ "id": 1479,
+ "individuals": [
+  "Satish R Mehta",
+  "Samit Satish Mehta",
+  "Sunil Rajanikant Mehta",
+  "Namita Vikas Thapar",
+  "Vikas M Thapar",
+  "Bhavana Satish Mehta",
+  "Pushpa Rajnikant Mehta",
+  "Surekha Umakant Shah",
+  "Smita Paresh Shah"
+ ],
+ "listed": false,
+ "oneLine": "Emcure Pharma promoters look to divest up to 2.87% stake to meet minimum public shareholding.",
+ "primaryUrl": "https://www.thehindubusinessline.com/markets/emcure-pharma-shares-down-460-as-promoters-to-divest-stake-to-meet-mps-requirement/article71768522.ece",
+ "seller": "promoter group members",
+ "sizeBand": null,
+ "sizeSource": "unknown",
+ "sources": [
+  {
+   "attachedAt": "2026-12-02T12:17:33.475395+00:00",
+   "outlet": "Business Line",
+   "resolvable": true,
+   "title": "Emcure Pharma shares down 4.60%, as promoters to divest stake to meet MPS requirement",
+   "url": "https://www.thehindubusinessline.com/markets/emcure-pharma-shares-down-460-as-promoters-to-divest-stake-to-meet-mps-requirement/article71768522.ece"
+  }
+ ],
+ "synopsis": "Promoter group members of Emcure Pharmaceuticals are looking to divest up to 2.87 percent of the total issued and paid-up equity share capital of the company, aggregating to 54.36 lakh equity shares, to meet the minimum public shareholding requirement. The proposed sale will be undertaken in one or more tranches during the period commencing from December 02, 2026, and ending on December 18, 2026. Following the divestment, the promoter and promoter group shareholding in the company will decrease from 77.82 per cent to 74.95 per cent. The stake sale exercise involves nine members, including Satish R Mehta, Samit Satish Mehta, Sunil Rajanikant Mehta, Namita Vikas Thapar, Vikas M Thapar, Bhavana Satish Mehta, Pushpa Rajnikant Mehta, Surekha Umakant Shah, and Smita Paresh Shah.",
+ "ticker": null,
+ "updatedAt": "2026-12-02T12:18:10.393960+00:00"
+}
