@@ -1,0 +1,39 @@
+{
+ "advisers": [],
+ "amountCr": null,
+ "amountRaw": null,
+ "buyer": null,
+ "company": "Encube Ethicals Limited",
+ "confidence": "medium",
+ "confirmed": false,
+ "createdAt": "2026-12-02T08:18:14.903002+00:00",
+ "dealType": "DRHP filing",
+ "enrichmentState": "failed",
+ "id": 1464,
+ "individuals": [],
+ "listed": false,
+ "oneLine": "Encube Ethicals filed its draft offer document with SEBI for an IPO.",
+ "primaryUrl": "https://www.sebi.gov.in/filings/public-issues/nov-2026/encube-ethicals-limited-rhp_103861.html",
+ "seller": null,
+ "sizeBand": null,
+ "sizeSource": "unknown",
+ "sources": [
+  {
+   "attachedAt": "2026-12-02T08:18:14.903795+00:00",
+   "outlet": "Abridged Prospectus",
+   "resolvable": true,
+   "title": "Encube Ethicals Limited - RHPEncube Ethicals Limited",
+   "url": "https://www.sebi.gov.in/filings/public-issues/nov-2026/encube-ethicals-limited-rhp_103861.html"
+  },
+  {
+   "attachedAt": "2026-12-02T08:18:14.907575+00:00",
+   "outlet": "Abridged Prospectus",
+   "resolvable": true,
+   "title": "Encube Ethicals Limited",
+   "url": "https://www.sebi.gov.in/sebi_data/commondocs/nov-2026/Encube%20Ethicals%20Limited-Abridged%20Prospec_p.pdf"
+  }
+ ],
+ "synopsis": null,
+ "ticker": null,
+ "updatedAt": "2026-12-02T08:18:14.903002+00:00"
+}

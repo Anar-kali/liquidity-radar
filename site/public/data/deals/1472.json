@@ -1,0 +1,32 @@
+{
+ "advisers": [],
+ "amountCr": null,
+ "amountRaw": null,
+ "buyer": "Devyani International",
+ "company": "QSR Brands",
+ "confidence": "medium",
+ "confirmed": false,
+ "createdAt": "2026-12-02T08:18:15.445727+00:00",
+ "dealType": "strategic buyout",
+ "enrichmentState": null,
+ "id": 1472,
+ "individuals": [],
+ "listed": false,
+ "oneLine": "Devyani in talks to buy stake in Malaysian KFC and Pizza Hut operator QSR Brands",
+ "primaryUrl": "https://economictimes.indiatimes.com/industry/cons-products/food/indias-devyani-in-talks-to-buy-stake-in-malaysian-kfc-pizza-hut-operator-qsr-brands/articleshow/136365441.cms",
+ "seller": "CVC Capital Partners",
+ "sizeBand": "OVER_2000",
+ "sizeSource": "band",
+ "sources": [
+  {
+   "attachedAt": "2026-12-02T08:18:15.446335+00:00",
+   "outlet": "ET Corporate",
+   "resolvable": true,
+   "title": "Devyani in talks to buy stake in Malaysian KFC, Pizza Hut operator QSR Brands",
+   "url": "https://economictimes.indiatimes.com/industry/cons-products/food/indias-devyani-in-talks-to-buy-stake-in-malaysian-kfc-pizza-hut-operator-qsr-brands/articleshow/136365441.cms"
+  }
+ ],
+ "synopsis": null,
+ "ticker": null,
+ "updatedAt": "2026-12-02T08:18:15.445727+00:00"
+}

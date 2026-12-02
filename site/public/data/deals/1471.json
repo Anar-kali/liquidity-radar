@@ -1,0 +1,39 @@
+{
+ "advisers": [],
+ "amountCr": 2090.0,
+ "amountRaw": "₹2,090 cr",
+ "buyer": "Zydus",
+ "company": "Sintetica",
+ "confidence": "medium",
+ "confirmed": false,
+ "createdAt": "2026-12-02T08:18:15.436993+00:00",
+ "dealType": "strategic buyout",
+ "enrichmentState": null,
+ "id": 1471,
+ "individuals": [],
+ "listed": false,
+ "oneLine": "Zydus buys 100% stake in Swiss drugmaker Sintetica for Rs 2,090 crore",
+ "primaryUrl": "https://www.thehindubusinessline.com/companies/zydus-buys-100-stake-in-swiss-drugmaker-sintetica-enterprise-value-pegged-at-2090-cr/article71760294.ece",
+ "seller": null,
+ "sizeBand": null,
+ "sizeSource": "stated",
+ "sources": [
+  {
+   "attachedAt": "2026-12-02T08:18:15.437734+00:00",
+   "outlet": "Business Line",
+   "resolvable": true,
+   "title": "Zydus buys 100% stake in Swiss drugmaker Sintetica; enterprise value pegged at ₹2,090 cr",
+   "url": "https://www.thehindubusinessline.com/companies/zydus-buys-100-stake-in-swiss-drugmaker-sintetica-enterprise-value-pegged-at-2090-cr/article71760294.ece"
+  },
+  {
+   "attachedAt": "2026-12-02T08:18:15.450103+00:00",
+   "outlet": "Business Line",
+   "resolvable": true,
+   "title": "Zydus Life to buy Swiss drugmaker Sintetica in a deal worth $227 million",
+   "url": "https://economictimes.indiatimes.com/industry/healthcare/biotech/pharmaceuticals/zydus-life-to-buy-swiss-drugmaker-sintetica-in-a-deal-worth-227-million/articleshow/136288472.cms"
+  }
+ ],
+ "synopsis": null,
+ "ticker": null,
+ "updatedAt": "2026-12-02T08:18:15.436993+00:00"
+}

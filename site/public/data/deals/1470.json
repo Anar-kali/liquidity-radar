@@ -1,0 +1,32 @@
+{
+ "advisers": [],
+ "amountCr": null,
+ "amountRaw": null,
+ "buyer": "Docterz",
+ "company": "Docon",
+ "confidence": "medium",
+ "confirmed": false,
+ "createdAt": "2026-12-02T08:18:15.429572+00:00",
+ "dealType": "strategic buyout",
+ "enrichmentState": null,
+ "id": 1470,
+ "individuals": [],
+ "listed": false,
+ "oneLine": "Docterz acquires Docon electronic medical records business from API Holdings.",
+ "primaryUrl": "https://www.thehindubusinessline.com/companies/doctor-backed-docterz-acquires-docon-electronic-medical-records-business-from-api-holdings/article71764663.ece",
+ "seller": "API Holdings",
+ "sizeBand": null,
+ "sizeSource": "unknown",
+ "sources": [
+  {
+   "attachedAt": "2026-12-02T08:18:15.430175+00:00",
+   "outlet": "Business Line",
+   "resolvable": true,
+   "title": "Doctor-backed Docterz acquires Docon electronic medical records business from API Holdings",
+   "url": "https://www.thehindubusinessline.com/companies/doctor-backed-docterz-acquires-docon-electronic-medical-records-business-from-api-holdings/article71764663.ece"
+  }
+ ],
+ "synopsis": null,
+ "ticker": null,
+ "updatedAt": "2026-12-02T08:18:15.429572+00:00"
+}

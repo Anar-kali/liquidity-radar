@@ -1,0 +1,32 @@
+{
+ "advisers": [],
+ "amountCr": null,
+ "amountRaw": null,
+ "buyer": null,
+ "company": "HGS (INDIA) LIMITED",
+ "confidence": "medium",
+ "confirmed": false,
+ "createdAt": "2026-12-02T08:18:14.890432+00:00",
+ "dealType": "DRHP filing",
+ "enrichmentState": "failed",
+ "id": 1463,
+ "individuals": [],
+ "listed": false,
+ "oneLine": "HGS (India) filed its draft offer document with SEBI for an IPO.",
+ "primaryUrl": "https://www.sebi.gov.in/filings/public-issues/nov-2026/hgs-india-limited-prospectus_102572.html",
+ "seller": null,
+ "sizeBand": null,
+ "sizeSource": "unknown",
+ "sources": [
+  {
+   "attachedAt": "2026-12-02T08:18:14.891171+00:00",
+   "outlet": "Prospectus",
+   "resolvable": true,
+   "title": "HGS (INDIA) LIMITED",
+   "url": "https://www.sebi.gov.in/filings/public-issues/nov-2026/hgs-india-limited-prospectus_102572.html"
+  }
+ ],
+ "synopsis": null,
+ "ticker": null,
+ "updatedAt": "2026-12-02T08:18:14.890432+00:00"
+}

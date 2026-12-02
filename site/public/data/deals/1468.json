@@ -1,0 +1,32 @@
+{
+ "advisers": [],
+ "amountCr": 1127.1,
+ "amountRaw": "2.23% x mcap ~Rs 50542cr = ~Rs 1127cr",
+ "buyer": null,
+ "company": "Swiggy",
+ "confidence": "medium",
+ "confirmed": false,
+ "createdAt": "2026-12-02T08:18:15.418998+00:00",
+ "dealType": "block deal",
+ "enrichmentState": null,
+ "id": 1468,
+ "individuals": [],
+ "listed": true,
+ "oneLine": "Accel sold 70 lakh Swiggy shares through open-market transactions.",
+ "primaryUrl": "https://inc42.com/buzz/accel-sells-70-lakh-swiggy-shares-cuts-stake-to-2-23/",
+ "seller": "Accel Leaders 3 Holdings (Mauritius)",
+ "sizeBand": null,
+ "sizeSource": "computed",
+ "sources": [
+  {
+   "attachedAt": "2026-12-02T08:18:15.419720+00:00",
+   "outlet": "Inc42",
+   "resolvable": true,
+   "title": "Accel Sells 70 Lakh Swiggy Shares, Cuts Stake To 2.23%",
+   "url": "https://inc42.com/buzz/accel-sells-70-lakh-swiggy-shares-cuts-stake-to-2-23/"
+  }
+ ],
+ "synopsis": "Venture capital firm Accel's investment entity, Accel Leaders 3 Holdings (Mauritius), sold 70 lakh shares of Swiggy through open-market transactions on November 30 and December 1. The share sale reduced the entity's holding in the food delivery company from 0.51% to 0.26%. Together with its affiliate, Accel India IV (Mauritius), the combined stake was reduced from 2.48% to 2.23%. The transactions accounted for 0.25% of Swiggy's share capital, triggering an exchange filing because the aggregate shareholding changed by more than 2 percentage points since the previous disclosure.",
+ "ticker": "SWIGGY.NS",
+ "updatedAt": "2026-12-02T08:18:44.011374+00:00"
+}

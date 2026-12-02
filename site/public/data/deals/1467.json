@@ -1,0 +1,41 @@
+{
+ "advisers": [],
+ "amountCr": 28000.0,
+ "amountRaw": "₹ 28,000 crore (from article)",
+ "buyer": "Tata Steel",
+ "company": "APL Apollo Tubes",
+ "confidence": "medium",
+ "confirmed": false,
+ "createdAt": "2026-12-02T08:18:15.196829+00:00",
+ "dealType": "strategic buyout",
+ "enrichmentState": null,
+ "id": 1467,
+ "individuals": [
+  "Sanjay Gupta"
+ ],
+ "listed": true,
+ "oneLine": "Tata Steel reduced its planned stake acquisition in APL Apollo.",
+ "primaryUrl": "https://www.livemint.com/companies/tata-steel-scraps-28-000-crore-asset-sale-to-apl-apollo-cuts-stake-purchase-11796127204778.html",
+ "seller": "Sanjay Gupta and his family",
+ "sizeBand": null,
+ "sizeSource": "stated",
+ "sources": [
+  {
+   "attachedAt": "2026-12-02T08:18:15.197487+00:00",
+   "outlet": "Mint",
+   "resolvable": true,
+   "title": "Tata Steel reworks APL Apollo deal after investor pushback",
+   "url": "https://www.livemint.com/companies/tata-steel-scraps-28-000-crore-asset-sale-to-apl-apollo-cuts-stake-purchase-11796127204778.html"
+  },
+  {
+   "attachedAt": "2026-12-02T08:18:15.440733+00:00",
+   "outlet": "Mint",
+   "resolvable": true,
+   "title": "Tata Steel board seen reviewing valuation, funding concerns in APL Apollo deal",
+   "url": "https://www.thehindubusinessline.com/companies/tata-steel-board-seen-reviewing-valuation-funding-concerns-in-apl-apollo-deal/article71762113.ece"
+  }
+ ],
+ "synopsis": "Tata Steel has reworked its planned transaction with APL Apollo Tubes after facing investor pushback. Tata Steel scrapped agreements to sell its tubes business and Tata Steel Colors to APL Apollo for a combined 28,000 crore rupees, and terminated a side deal with SG Tech Engineering. Instead, Tata Steel reduced its planned stake acquisition from APL Apollo's promoter group, led by founder Sanjay Gupta, to 16.47% from the original 26.6%. The revised deal will be completed in two tranches. Incumbent chairman Sanjay Gupta and his family will retain a 9.91% stake in APL Apollo for at least three years after the open offer concludes. The open offer for an additional 26% stake remains part of the transaction. Assuming full subscription, Tata Steel's maximum shareholding would be about 42.47%. Tata Steel has already completed a 9.91% stake acquisition from the Gupta family.",
+ "ticker": "APLAPOLLO.NS",
+ "updatedAt": "2026-12-02T08:18:40.143779+00:00"
+}

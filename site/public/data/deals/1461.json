@@ -1,0 +1,39 @@
+{
+ "advisers": [],
+ "amountCr": null,
+ "amountRaw": null,
+ "buyer": null,
+ "company": "TMC TRANSFORMERS (INDIA) LIMITED",
+ "confidence": "medium",
+ "confirmed": false,
+ "createdAt": "2026-12-02T08:18:14.870864+00:00",
+ "dealType": "DRHP filing",
+ "enrichmentState": "failed",
+ "id": 1461,
+ "individuals": [],
+ "listed": false,
+ "oneLine": "TMC Transformers filed its draft offer document with SEBI for an IPO.",
+ "primaryUrl": "https://www.sebi.gov.in/filings/public-issues/nov-2026/tmc-transformers-india-limited-rhp_103902.html",
+ "seller": null,
+ "sizeBand": null,
+ "sizeSource": "unknown",
+ "sources": [
+  {
+   "attachedAt": "2026-12-02T08:18:14.872302+00:00",
+   "outlet": "Abridged Prospectus",
+   "resolvable": true,
+   "title": "TMC TRANSFORMERS (INDIA) LIMITED - RHPTMC TRANSFORMERS (INDIA) LIMITED",
+   "url": "https://www.sebi.gov.in/filings/public-issues/nov-2026/tmc-transformers-india-limited-rhp_103902.html"
+  },
+  {
+   "attachedAt": "2026-12-02T08:18:14.875929+00:00",
+   "outlet": "Abridged Prospectus",
+   "resolvable": true,
+   "title": "TMC TRANSFORMERS (INDIA) LIMITED",
+   "url": "https://www.sebi.gov.in/sebi_data/commondocs/nov-2026/TMC%20TRANSFORMERS%20(INDIA)%20LIMITED-p_p.pdf"
+  }
+ ],
+ "synopsis": null,
+ "ticker": null,
+ "updatedAt": "2026-12-02T08:18:14.870864+00:00"
+}

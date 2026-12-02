@@ -1,7 +1,7 @@
 {
  "advisers": [],
- "amountCr": null,
- "amountRaw": null,
+ "amountCr": 29000.0,
+ "amountRaw": "₹29,000 crore",
  "buyer": null,
  "company": "Tata Sons",
  "confidence": "medium",
@@ -17,8 +17,8 @@
  "oneLine": "Tata Sons board meets to discuss IPO roadmap.",
  "primaryUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZkFTZk05ZEtEU0E0LUxDTGVvUXNxYmxJZnVBOWdmMnpCeWVvOWR0cHZxaVNtanc2b0FGLTUwRTRkc2lmUnBPSWd4TnA5SnR0cVlGbUp0QlVGUU9DUUp2RWlHNTVydDYtQnRLQVRqdnR6N29VSWVjNTUtNm5HQjd3UFZXZUl5eTFVVks2RHJTUkxCUlF4MjdDSzlZaUFIODFtb09teVpvQWFWM01pZWVmdGN0eVN5Sks4MVBZbEI4bFhuTWgtSXJfWUZ2b1U?oc=5",
  "seller": "Shapoorji Pallonji Group",
- "sizeBand": "OVER_2000",
- "sizeSource": "band",
+ "sizeBand": null,
+ "sizeSource": "stated",
  "sources": [
   {
    "attachedAt": "2026-11-29T14:16:21.445183+00:00",
@@ -54,9 +54,37 @@
    "resolvable": true,
    "title": "Tata Sons board meeting: Why Nov 30 matters for N Chandrasekaran, Noel Tata &amp; every shareholder",
    "url": "https://www.livemint.com/companies/news/tata-sons-board-meeting-why-nov-30-matters-for-n-chandrasekaran-noel-tata-and-every-shareholder-top-discussion-points-11795965431906.html"
+  },
+  {
+   "attachedAt": "2026-12-02T08:18:15.201280+00:00",
+   "outlet": "Google News",
+   "resolvable": true,
+   "title": "Inside Tata Sons’ ₹29,000 cr capital infusion plan: Air India to get ₹23,000 cr, Agratas and Tejas Networks also in line",
+   "url": "https://www.livemint.com/companies/news/inside-tata-sons-29-000-cr-capital-infusion-plan-air-india-to-get-23-000-cr-agratas-and-tejas-networks-also-in-line-11796122001906.html"
+  },
+  {
+   "attachedAt": "2026-12-02T08:18:15.435203+00:00",
+   "outlet": "Google News",
+   "resolvable": true,
+   "title": "Tata Sons board clears IPO plan, rejects Noel Tata’s merger proposal",
+   "url": "https://www.thehindubusinessline.com/companies/tata-sons-board-clears-ipo-plan-rejects-noel-tatas-merger-proposal/article71762361.ece"
+  },
+  {
+   "attachedAt": "2026-12-02T08:18:15.442698+00:00",
+   "outlet": "Google News",
+   "resolvable": true,
+   "title": "Tata Sons board clears IPO roadmap despite Noel Tata's dissent ahead of Dec 11 RBI deadline",
+   "url": "https://www.thehindubusinessline.com/companies/tata-sons-board-clears-ipo-roadmap-despite-noel-tatas-dissent-ahead-of-december-11-rbi-deadline/article71761525.ece"
+  },
+  {
+   "attachedAt": "2026-12-02T08:18:15.452134+00:00",
+   "outlet": "Google News",
+   "resolvable": true,
+   "title": "Tata board backs IPO plan for India’s biggest conglomerate",
+   "url": "https://www.ft.com/content/4059e1af-711a-4a9d-9519-3de250921f4e?syn-25a6b1a6=1"
   }
  ],
  "synopsis": null,
  "ticker": null,
- "updatedAt": "2026-11-30T02:46:09.229566+00:00"
+ "updatedAt": "2026-12-02T08:18:15.202137+00:00"
 }

@@ -1,6 +1,301 @@
 {
- "dealCount": 667,
+ "dealCount": 666,
  "deals": [
+  {
+   "amountCr": null,
+   "amountRaw": null,
+   "company": "QSR Brands",
+   "confidence": "medium",
+   "confirmed": false,
+   "createdAt": "2026-12-02T08:18:15.445727+00:00",
+   "dealType": "strategic buyout",
+   "enrichmentState": null,
+   "id": 1472,
+   "individuals": [],
+   "listed": false,
+   "oneLine": "Devyani in talks to buy stake in Malaysian KFC and Pizza Hut operator QSR Brands",
+   "primaryOutlet": "ET Corporate",
+   "seller": "CVC Capital Partners",
+   "sizeBand": "OVER_2000",
+   "sizeSource": "band",
+   "sourceCount": 1,
+   "ticker": null,
+   "updatedAt": "2026-12-02T08:18:15.445727+00:00",
+   "updates": []
+  },
+  {
+   "amountCr": 2090.0,
+   "amountRaw": "₹2,090 cr",
+   "company": "Sintetica",
+   "confidence": "medium",
+   "confirmed": false,
+   "createdAt": "2026-12-02T08:18:15.436993+00:00",
+   "dealType": "strategic buyout",
+   "enrichmentState": null,
+   "id": 1471,
+   "individuals": [],
+   "listed": false,
+   "oneLine": "Zydus buys 100% stake in Swiss drugmaker Sintetica for Rs 2,090 crore",
+   "primaryOutlet": "Business Line",
+   "seller": null,
+   "sizeBand": null,
+   "sizeSource": "stated",
+   "sourceCount": 2,
+   "ticker": null,
+   "updatedAt": "2026-12-02T08:18:15.436993+00:00",
+   "updates": [
+    {
+     "attachedAt": "2026-12-02T08:18:15.450103+00:00",
+     "title": "Zydus Life to buy Swiss drugmaker Sintetica in a deal worth $227 million"
+    }
+   ]
+  },
+  {
+   "amountCr": null,
+   "amountRaw": null,
+   "company": "Docon",
+   "confidence": "medium",
+   "confirmed": false,
+   "createdAt": "2026-12-02T08:18:15.429572+00:00",
+   "dealType": "strategic buyout",
+   "enrichmentState": null,
+   "id": 1470,
+   "individuals": [],
+   "listed": false,
+   "oneLine": "Docterz acquires Docon electronic medical records business from API Holdings.",
+   "primaryOutlet": "Business Line",
+   "seller": "API Holdings",
+   "sizeBand": null,
+   "sizeSource": "unknown",
+   "sourceCount": 1,
+   "ticker": null,
+   "updatedAt": "2026-12-02T08:18:15.429572+00:00",
+   "updates": []
+  },
+  {
+   "amountCr": null,
+   "amountRaw": null,
+   "company": "BluPine",
+   "confidence": "medium",
+   "confirmed": false,
+   "createdAt": "2026-12-02T08:18:15.426120+00:00",
+   "dealType": "strategic buyout",
+   "enrichmentState": null,
+   "id": 1469,
+   "individuals": [],
+   "listed": false,
+   "oneLine": "Coal India and SECI weigh joint bid for Actis's green venture BluPine.",
+   "primaryOutlet": "Business Line",
+   "seller": "Actis",
+   "sizeBand": null,
+   "sizeSource": "unknown",
+   "sourceCount": 1,
+   "ticker": null,
+   "updatedAt": "2026-12-02T08:18:15.426120+00:00",
+   "updates": []
+  },
+  {
+   "amountCr": 1127.1,
+   "amountRaw": "2.23% x mcap ~Rs 50542cr = ~Rs 1127cr",
+   "company": "Swiggy",
+   "confidence": "medium",
+   "confirmed": false,
+   "createdAt": "2026-12-02T08:18:15.418998+00:00",
+   "dealType": "block deal",
+   "enrichmentState": null,
+   "id": 1468,
+   "individuals": [],
+   "listed": true,
+   "oneLine": "Accel sold 70 lakh Swiggy shares through open-market transactions.",
+   "primaryOutlet": "Inc42",
+   "seller": "Accel Leaders 3 Holdings (Mauritius)",
+   "sizeBand": null,
+   "sizeSource": "computed",
+   "sourceCount": 1,
+   "ticker": "SWIGGY.NS",
+   "updatedAt": "2026-12-02T08:18:44.011374+00:00",
+   "updates": []
+  },
+  {
+   "amountCr": 28000.0,
+   "amountRaw": "₹ 28,000 crore (from article)",
+   "company": "APL Apollo Tubes",
+   "confidence": "medium",
+   "confirmed": false,
+   "createdAt": "2026-12-02T08:18:15.196829+00:00",
+   "dealType": "strategic buyout",
+   "enrichmentState": null,
+   "id": 1467,
+   "individuals": [
+    "Sanjay Gupta"
+   ],
+   "listed": true,
+   "oneLine": "Tata Steel reduced its planned stake acquisition in APL Apollo.",
+   "primaryOutlet": "Mint",
+   "seller": "Sanjay Gupta and his family",
+   "sizeBand": null,
+   "sizeSource": "stated",
+   "sourceCount": 2,
+   "ticker": "APLAPOLLO.NS",
+   "updatedAt": "2026-12-02T08:18:40.143779+00:00",
+   "updates": [
+    {
+     "attachedAt": "2026-12-02T08:18:15.440733+00:00",
+     "title": "Tata Steel board seen reviewing valuation, funding concerns in APL Apollo deal"
+    }
+   ]
+  },
+  {
+   "amountCr": 650.0,
+   "amountRaw": "₹650 crore",
+   "company": "DP Chocolates Group",
+   "confidence": "high",
+   "confirmed": false,
+   "createdAt": "2026-12-02T08:18:14.920580+00:00",
+   "dealType": "strategic buyout",
+   "enrichmentState": null,
+   "id": 1466,
+   "individuals": [
+    "Durga Prasad"
+   ],
+   "listed": false,
+   "oneLine": "Samara Capital and Norwest invested Rs 650 crore in DP Chocolates Group for a majority stake.",
+   "primaryOutlet": "Mint",
+   "seller": "Durga Prasad",
+   "sizeBand": null,
+   "sizeSource": "stated",
+   "sourceCount": 1,
+   "ticker": null,
+   "updatedAt": "2026-12-02T08:18:36.518516+00:00",
+   "updates": []
+  },
+  {
+   "amountCr": 1936.0,
+   "amountRaw": "$200-250 mn",
+   "company": "Cronus Pharma",
+   "confidence": "medium",
+   "confirmed": false,
+   "createdAt": "2026-12-02T08:18:14.918282+00:00",
+   "dealType": "PE secondary",
+   "enrichmentState": null,
+   "id": 1465,
+   "individuals": [
+    "Vimal Kumar Kavuru"
+   ],
+   "listed": false,
+   "oneLine": "CVC and Temasek are in talks to acquire a stake in Cronus Pharma, allowing promoters to monetize.",
+   "primaryOutlet": "Mint",
+   "seller": "Cronus Pharma promoter",
+   "sizeBand": null,
+   "sizeSource": "stated",
+   "sourceCount": 1,
+   "ticker": null,
+   "updatedAt": "2026-12-02T08:18:31.975311+00:00",
+   "updates": []
+  },
+  {
+   "amountCr": null,
+   "amountRaw": null,
+   "company": "Encube Ethicals Limited",
+   "confidence": "medium",
+   "confirmed": false,
+   "createdAt": "2026-12-02T08:18:14.903002+00:00",
+   "dealType": "DRHP filing",
+   "enrichmentState": "failed",
+   "id": 1464,
+   "individuals": [],
+   "listed": false,
+   "oneLine": "Encube Ethicals filed its draft offer document with SEBI for an IPO.",
+   "primaryOutlet": "Abridged Prospectus",
+   "seller": null,
+   "sizeBand": null,
+   "sizeSource": "unknown",
+   "sourceCount": 2,
+   "ticker": null,
+   "updatedAt": "2026-12-02T08:18:14.903002+00:00",
+   "updates": [
+    {
+     "attachedAt": "2026-12-02T08:18:14.907575+00:00",
+     "title": "Encube Ethicals Limited"
+    }
+   ]
+  },
+  {
+   "amountCr": null,
+   "amountRaw": null,
+   "company": "HGS (INDIA) LIMITED",
+   "confidence": "medium",
+   "confirmed": false,
+   "createdAt": "2026-12-02T08:18:14.890432+00:00",
+   "dealType": "DRHP filing",
+   "enrichmentState": "failed",
+   "id": 1463,
+   "individuals": [],
+   "listed": false,
+   "oneLine": "HGS (India) filed its draft offer document with SEBI for an IPO.",
+   "primaryOutlet": "Prospectus",
+   "seller": null,
+   "sizeBand": null,
+   "sizeSource": "unknown",
+   "sourceCount": 1,
+   "ticker": null,
+   "updatedAt": "2026-12-02T08:18:14.890432+00:00",
+   "updates": []
+  },
+  {
+   "amountCr": null,
+   "amountRaw": null,
+   "company": "Travelstack Tech Limited",
+   "confidence": "medium",
+   "confirmed": false,
+   "createdAt": "2026-12-02T08:18:14.881156+00:00",
+   "dealType": "DRHP filing",
+   "enrichmentState": "failed",
+   "id": 1462,
+   "individuals": [],
+   "listed": false,
+   "oneLine": "Travelstack Tech filed its draft offer document with SEBI for an IPO.",
+   "primaryOutlet": "Abridged Prospectus",
+   "seller": null,
+   "sizeBand": null,
+   "sizeSource": "unknown",
+   "sourceCount": 2,
+   "ticker": null,
+   "updatedAt": "2026-12-02T08:18:14.881156+00:00",
+   "updates": [
+    {
+     "attachedAt": "2026-12-02T08:18:14.885151+00:00",
+     "title": "Travelstack Tech Limited"
+    }
+   ]
+  },
+  {
+   "amountCr": null,
+   "amountRaw": null,
+   "company": "TMC TRANSFORMERS (INDIA) LIMITED",
+   "confidence": "medium",
+   "confirmed": false,
+   "createdAt": "2026-12-02T08:18:14.870864+00:00",
+   "dealType": "DRHP filing",
+   "enrichmentState": "failed",
+   "id": 1461,
+   "individuals": [],
+   "listed": false,
+   "oneLine": "TMC Transformers filed its draft offer document with SEBI for an IPO.",
+   "primaryOutlet": "Abridged Prospectus",
+   "seller": null,
+   "sizeBand": null,
+   "sizeSource": "unknown",
+   "sourceCount": 2,
+   "ticker": null,
+   "updatedAt": "2026-12-02T08:18:14.870864+00:00",
+   "updates": [
+    {
+     "attachedAt": "2026-12-02T08:18:14.875929+00:00",
+     "title": "TMC TRANSFORMERS (INDIA) LIMITED"
+    }
+   ]
+  },
   {
    "amountCr": 806.22,
    "amountRaw": "806.22cr confirmed via NSE bulk deal",
@@ -80,8 +375,8 @@
    "updates": []
   },
   {
-   "amountCr": null,
-   "amountRaw": null,
+   "amountCr": 29000.0,
+   "amountRaw": "₹29,000 crore",
    "company": "Tata Sons",
    "confidence": "medium",
    "confirmed": false,
@@ -96,11 +391,11 @@
    "oneLine": "Tata Sons board meets to discuss IPO roadmap.",
    "primaryOutlet": "Zee Business",
    "seller": "Shapoorji Pallonji Group",
-   "sizeBand": "OVER_2000",
-   "sizeSource": "band",
-   "sourceCount": 5,
+   "sizeBand": null,
+   "sizeSource": "stated",
+   "sourceCount": 9,
    "ticker": null,
-   "updatedAt": "2026-11-30T02:46:09.229566+00:00",
+   "updatedAt": "2026-12-02T08:18:15.202137+00:00",
    "updates": [
     {
      "attachedAt": "2026-11-29T14:16:21.452006+00:00",
@@ -117,6 +412,22 @@
     {
      "attachedAt": "2026-11-30T02:46:09.235401+00:00",
      "title": "Tata Sons board meeting: Why Nov 30 matters for N Chandrasekaran, Noel Tata &amp; every shareholder"
+    },
+    {
+     "attachedAt": "2026-12-02T08:18:15.201280+00:00",
+     "title": "Inside Tata Sons’ ₹29,000 cr capital infusion plan: Air India to get ₹23,000 cr, Agratas and Tejas Networks also in line"
+    },
+    {
+     "attachedAt": "2026-12-02T08:18:15.435203+00:00",
+     "title": "Tata Sons board clears IPO plan, rejects Noel Tata’s merger proposal"
+    },
+    {
+     "attachedAt": "2026-12-02T08:18:15.442698+00:00",
+     "title": "Tata Sons board clears IPO roadmap despite Noel Tata's dissent ahead of Dec 11 RBI deadline"
+    },
+    {
+     "attachedAt": "2026-12-02T08:18:15.452134+00:00",
+     "title": "Tata board backs IPO plan for India’s biggest conglomerate"
     }
    ]
   },
@@ -720,7 +1031,7 @@
    "seller": "FirstCry",
    "sizeBand": null,
    "sizeSource": "stated",
-   "sourceCount": 9,
+   "sourceCount": 11,
    "ticker": null,
    "updatedAt": "2026-11-29T14:16:21.422049+00:00",
    "updates": [
@@ -755,6 +1066,14 @@
     {
      "attachedAt": "2026-11-30T02:46:09.222814+00:00",
      "title": "Swara Baby Products issued 10.94 million acquisition shares"
+    },
+    {
+     "attachedAt": "2026-12-02T08:18:14.894699+00:00",
+     "title": "Swara Baby Products Limited - RHPSwara Baby Products Limited"
+    },
+    {
+     "attachedAt": "2026-12-02T08:18:14.898189+00:00",
+     "title": "Swara Baby Products Limited"
     }
    ]
   },
@@ -5556,7 +5875,7 @@
    "seller": "Promoters / Existing Shareholders",
    "sizeBand": null,
    "sizeSource": "stated",
-   "sourceCount": 8,
+   "sourceCount": 10,
    "ticker": null,
    "updatedAt": "2026-10-23T07:16:09.614053+00:00",
    "updates": [
@@ -5587,6 +5906,14 @@
     {
      "attachedAt": "2026-11-29T14:16:21.416028+00:00",
      "title": "Medical technology platform Integris Medtech IPO to hit Dalal Street on December 4 with Rs 600 crore fresh issue"
+    },
+    {
+     "attachedAt": "2026-12-02T08:18:14.911794+00:00",
+     "title": "Integris Medtech Limited - RHPIntegris Medtech Limited"
+    },
+    {
+     "attachedAt": "2026-12-02T08:18:14.916344+00:00",
+     "title": "Integris Medtech Limited"
     }
    ]
   },
@@ -19771,385 +20098,9 @@
      "title": "Gland Pharma share price falls after 24.89 lakh shares worth ₹716 crore change hands in block deal"
     }
    ]
-  },
-  {
-   "amountCr": null,
-   "amountRaw": null,
-   "company": "NIACL, IFCI shares jump 12% on NSE IPO buzz",
-   "confidence": "medium",
-   "confirmed": false,
-   "createdAt": "2026-09-03T06:32:00.432870+00:00",
-   "dealType": "other",
-   "enrichmentState": null,
-   "id": 711,
-   "individuals": [],
-   "listed": false,
-   "oneLine": "NIACL and IFCI IPO buzz; government divestment exploration.",
-   "primaryOutlet": "NewsBytes",
-   "seller": null,
-   "sizeBand": null,
-   "sizeSource": "unknown",
-   "sourceCount": 1,
-   "ticker": null,
-   "updatedAt": "2026-09-03T06:32:00.432870+00:00",
-   "updates": []
-  },
-  {
-   "amountCr": 428.0,
-   "amountRaw": "₹428 crore (from article)",
-   "company": "Glass Wall Systems (India) Limited",
-   "confidence": "medium",
-   "confirmed": false,
-   "createdAt": "2026-09-03T06:32:00.211671+00:00",
-   "dealType": "DRHP filing",
-   "enrichmentState": null,
-   "id": 710,
-   "individuals": [],
-   "listed": true,
-   "oneLine": "Glass Wall Systems files RHP for IPO; promoters likely to cash out.",
-   "primaryOutlet": "Abridged Prospectus",
-   "seller": "Glass Wall Systems (India)",
-   "sizeBand": null,
-   "sizeSource": "unknown",
-   "sourceCount": 4,
-   "ticker": "GLASSWALL.NS",
-   "updatedAt": "2026-09-22T05:25:45.675165+00:00",
-   "updates": [
-    {
-     "attachedAt": "2026-09-03T06:32:00.415262+00:00",
-     "title": "GLASS WALL SYSTEMS (INDIA) LIMITED"
-    },
-    {
-     "attachedAt": "2026-09-09T09:31:35.808637+00:00",
-     "title": "Glass Wall Systems IPO: Growth, Margins, Expansion & IPO Plans | Management Interview"
-    },
-    {
-     "attachedAt": "2026-09-11T04:31:21.765052+00:00",
-     "title": "GLASS WALL SYSTEMS (INDIA) LIMITED"
-    }
-   ]
-  },
-  {
-   "amountCr": 500.0,
-   "amountRaw": "₹500 crore",
-   "company": "Prasol Chemicals Limited",
-   "confidence": "medium",
-   "confirmed": false,
-   "createdAt": "2026-09-03T05:32:03.169563+00:00",
-   "dealType": "DRHP filing",
-   "enrichmentState": null,
-   "id": 709,
-   "individuals": [],
-   "listed": true,
-   "oneLine": "Prasol Chemicals files RHP for IPO; promoters likely to have liquidity event.",
-   "primaryOutlet": "Abridged Prospectus",
-   "seller": "existing shareholders",
-   "sizeBand": null,
-   "sizeSource": "unknown",
-   "sourceCount": 5,
-   "ticker": "PRASOLCHEM.NS",
-   "updatedAt": "2026-09-22T05:25:45.662236+00:00",
-   "updates": [
-    {
-     "attachedAt": "2026-09-03T05:32:03.172474+00:00",
-     "title": "PRASOL CHEMICALS LIMITED"
-    },
-    {
-     "attachedAt": "2026-09-04T07:31:29.846705+00:00",
-     "title": "Prasol Chemicals sets IPO schedule"
-    },
-    {
-     "attachedAt": "2026-09-10T01:32:19.926506+00:00",
-     "title": "Prasol Chemicals IPO September 2026: Inside the Specialty Chemical Maker’s ₹500 Crore Issue — Dates, Price Band, Business Model and Financials"
-    },
-    {
-     "attachedAt": "2026-09-15T05:31:36.240806+00:00",
-     "title": "PRASOL CHEMICALS LIMITED"
-    }
-   ]
-  },
-  {
-   "amountCr": null,
-   "amountRaw": null,
-   "company": "Kanohar Electricals Limited",
-   "confidence": "medium",
-   "confirmed": false,
-   "createdAt": "2026-09-03T05:32:03.163190+00:00",
-   "dealType": "DRHP filing",
-   "enrichmentState": null,
-   "id": 708,
-   "individuals": [],
-   "listed": true,
-   "oneLine": "Kanohar Electricals files RHP for IPO; promoters likely to have liquidity event.",
-   "primaryOutlet": "Abridged Prospectus",
-   "seller": null,
-   "sizeBand": null,
-   "sizeSource": "unknown",
-   "sourceCount": 3,
-   "ticker": "KANOHAR.NS",
-   "updatedAt": "2026-09-22T05:25:45.651068+00:00",
-   "updates": [
-    {
-     "attachedAt": "2026-09-03T05:32:03.166955+00:00",
-     "title": "KANOHAR ELECTRICALS LIMITED"
-    },
-    {
-     "attachedAt": "2026-09-15T06:31:15.705218+00:00",
-     "title": "KANOHAR ELECTRICALS LIMITED"
-    }
-   ]
-  },
-  {
-   "amountCr": 350.0,
-   "amountRaw": "ரூ.350 கோடிக்கு (Rs 350 crore)",
-   "company": "Aster DM Quality Care",
-   "confidence": "high",
-   "confirmed": false,
-   "createdAt": "2026-09-03T04:31:09.267191+00:00",
-   "dealType": "block deal",
-   "enrichmentState": null,
-   "id": 707,
-   "individuals": [
-    "Moopen family"
-   ],
-   "listed": true,
-   "oneLine": "Aster DM promoters sell Rs 350 cr stake in block deal",
-   "primaryOutlet": "Whalesbook",
-   "seller": "promoters",
-   "sizeBand": null,
-   "sizeSource": "stated",
-   "sourceCount": 2,
-   "ticker": "ASTERDM.NS",
-   "updatedAt": "2026-09-04T07:31:29.843034+00:00",
-   "updates": [
-    {
-     "attachedAt": "2026-09-04T07:31:29.842156+00:00",
-     "title": "Moopen family adds 0.57% stake in Aster DM Quality Care for ₹350 crore"
-    }
-   ]
-  },
-  {
-   "amountCr": 640.0,
-   "amountRaw": "Rs 640-crore IPO",
-   "company": "Cosmic PV Power",
-   "confidence": "medium",
-   "confirmed": false,
-   "createdAt": "2026-09-03T02:31:06.546016+00:00",
-   "dealType": "DRHP filing",
-   "enrichmentState": null,
-   "id": 706,
-   "individuals": [],
-   "listed": false,
-   "oneLine": "Cosmic PV Power files DRHP for Rs 640 crore IPO; promoters to cash out.",
-   "primaryOutlet": "Moneycontrol.com",
-   "seller": null,
-   "sizeBand": null,
-   "sizeSource": "stated",
-   "sourceCount": 2,
-   "ticker": null,
-   "updatedAt": "2026-09-03T02:31:06.546016+00:00",
-   "updates": [
-    {
-     "attachedAt": "2026-09-04T01:33:11.149695+00:00",
-     "title": "Cosmic PV Power Receives SEBI Observations for Proposed INR 640 Crore IPO"
-    }
-   ]
-  },
-  {
-   "amountCr": null,
-   "amountRaw": null,
-   "company": "BluPine Energy",
-   "confidence": "medium",
-   "confirmed": false,
-   "createdAt": "2026-09-03T01:31:53.023954+00:00",
-   "dealType": "strategic buyout",
-   "enrichmentState": null,
-   "id": 705,
-   "individuals": [],
-   "listed": false,
-   "oneLine": "Actis-owned BluPine Energy 4GW renewable platform in major M&A auction.",
-   "primaryOutlet": "ET Corporate",
-   "seller": "Actis",
-   "sizeBand": "OVER_2000",
-   "sizeSource": "band",
-   "sourceCount": 1,
-   "ticker": null,
-   "updatedAt": "2026-09-22T05:25:44.890973+00:00",
-   "updates": []
-  },
-  {
-   "amountCr": 1760.0,
-   "amountRaw": "$2 billion-plus = ~₹1,760 crore+",
-   "company": "Foundation Software",
-   "confidence": "medium",
-   "confirmed": false,
-   "createdAt": "2026-09-03T01:31:53.003409+00:00",
-   "dealType": "PE secondary",
-   "enrichmentState": null,
-   "id": 704,
-   "individuals": [],
-   "listed": false,
-   "oneLine": "Thoma Bravo explores $2 billion-plus sale of Foundation Software.",
-   "primaryOutlet": "Mint",
-   "seller": "Thoma Bravo",
-   "sizeBand": null,
-   "sizeSource": "stated",
-   "sourceCount": 1,
-   "ticker": null,
-   "updatedAt": "2026-09-22T05:25:44.888568+00:00",
-   "updates": []
-  },
-  {
-   "amountCr": null,
-   "amountRaw": null,
-   "company": "PlanetSpark",
-   "confidence": "medium",
-   "confirmed": false,
-   "createdAt": "2026-09-03T01:31:52.980938+00:00",
-   "dealType": "DRHP filing",
-   "enrichmentState": null,
-   "id": 703,
-   "individuals": [],
-   "listed": false,
-   "oneLine": "PlanetSpark accelerates IPO preparations, targets ₹800 crore revenue.",
-   "primaryOutlet": "Entrepreneur India",
-   "seller": null,
-   "sizeBand": null,
-   "sizeSource": "unknown",
-   "sourceCount": 1,
-   "ticker": null,
-   "updatedAt": "2026-09-03T01:31:52.980938+00:00",
-   "updates": []
-  },
-  {
-   "amountCr": null,
-   "amountRaw": null,
-   "company": "Ravin Cables",
-   "confidence": "medium",
-   "confirmed": false,
-   "createdAt": "2026-09-03T01:31:52.699675+00:00",
-   "dealType": "strategic buyout",
-   "enrichmentState": null,
-   "id": 702,
-   "individuals": [],
-   "listed": false,
-   "oneLine": "Ravin Infraproject acquires majority control in Ravin Cables from Prysmian JV partner.",
-   "primaryOutlet": "Bar and Bench",
-   "seller": "Prysmian",
-   "sizeBand": null,
-   "sizeSource": "unknown",
-   "sourceCount": 1,
-   "ticker": null,
-   "updatedAt": "2026-09-22T05:25:44.456693+00:00",
-   "updates": []
-  },
-  {
-   "amountCr": 550.0,
-   "amountRaw": "Rs 550 Crore",
-   "company": "Pine Labs",
-   "confidence": "high",
-   "confirmed": false,
-   "createdAt": "2026-09-03T01:31:52.695973+00:00",
-   "dealType": "PE secondary",
-   "enrichmentState": null,
-   "id": 701,
-   "individuals": [],
-   "listed": true,
-   "oneLine": "Alpha Wave Ventures sells 3% stake in Pine Labs for Rs 550 crore.",
-   "primaryOutlet": "Whalesbook",
-   "seller": "Alpha Wave Ventures",
-   "sizeBand": null,
-   "sizeSource": "stated",
-   "sourceCount": 1,
-   "ticker": "PINELABS.NS",
-   "updatedAt": "2026-09-22T05:25:44.886006+00:00",
-   "updates": []
-  },
-  {
-   "amountCr": 12000.0,
-   "amountRaw": "INR 12,000 crore",
-   "company": "Knowledge Realty Trust",
-   "confidence": "high",
-   "confirmed": false,
-   "createdAt": "2026-09-03T01:31:52.681588+00:00",
-   "dealType": "PE secondary",
-   "enrichmentState": null,
-   "id": 700,
-   "individuals": [],
-   "listed": false,
-   "oneLine": "Blackstone entities plan ₹12,000 crore stake sale in Knowledge Realty Trust.",
-   "primaryOutlet": "Prop News Time",
-   "seller": "Blackstone entities",
-   "sizeBand": null,
-   "sizeSource": "stated",
-   "sourceCount": 1,
-   "ticker": null,
-   "updatedAt": "2026-09-22T05:25:44.883561+00:00",
-   "updates": []
-  },
-  {
-   "amountCr": 728.6,
-   "amountRaw": "728.6cr confirmed via NSE block deal",
-   "company": "Meesho",
-   "confidence": "medium",
-   "confirmed": true,
-   "createdAt": "2026-09-03T01:31:52.677895+00:00",
-   "dealType": "block deal",
-   "enrichmentState": null,
-   "id": 699,
-   "individuals": [
-    "SVF II MEERKAT (DE) LLC"
-   ],
-   "listed": true,
-   "oneLine": "SoftBank offloads 1.5% stake in Meesho via block deal.",
-   "primaryOutlet": "Livemint",
-   "seller": "SoftBank",
-   "sizeBand": null,
-   "sizeSource": "stated",
-   "sourceCount": 10,
-   "ticker": "MEESHO.NS",
-   "updatedAt": "2026-09-04T14:18:23.160879+00:00",
-   "updates": [
-    {
-     "attachedAt": "2026-09-03T04:31:09.270736+00:00",
-     "title": "Meesho block deal: 1.7% stake worth Rs 1,650 crore changes hands; SoftBank likely seller"
-    },
-    {
-     "attachedAt": "2026-09-03T11:31:30.094466+00:00",
-     "title": "Block deals, Sept 3: Meesho sees ₹1,650 crore block deal; Clean Max witnesses ₹199 crore transaction"
-    },
-    {
-     "attachedAt": "2026-09-04T01:33:10.115157+00:00",
-     "title": "Meesho shares slip over 2% amid ₹1,650 crore block deals; SoftBank likely seller"
-    },
-    {
-     "attachedAt": "2026-09-04T01:33:11.178188+00:00",
-     "title": "SoftBank trims Meesho stake through Rs 1,650 Cr block deal"
-    },
-    {
-     "attachedAt": "2026-09-04T01:33:11.181003+00:00",
-     "title": "SoftBank Offloads Meesho Stake Worth ₹1,650 Cr"
-    },
-    {
-     "attachedAt": "2026-09-04T14:18:23.134174+00:00",
-     "title": "Meesho Limited: bulk deal"
-    },
-    {
-     "attachedAt": "2026-09-04T14:18:23.138748+00:00",
-     "title": "Meesho Limited: bulk deal"
-    },
-    {
-     "attachedAt": "2026-09-04T14:18:23.155404+00:00",
-     "title": "Meesho Limited: block deal"
-    },
-    {
-     "attachedAt": "2026-09-04T14:18:23.159886+00:00",
-     "title": "Meesho Limited: block deal"
-    }
-   ]
   }
  ],
  "feedWindowDays": 90,
- "generatedAt": "2026-12-01T04:36:28.620068+00:00",
- "totalDeals": 1107
+ "generatedAt": "2026-12-02T08:18:44.011374+00:00",
+ "totalDeals": 1119
 }

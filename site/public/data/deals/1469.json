@@ -1,0 +1,32 @@
+{
+ "advisers": [],
+ "amountCr": null,
+ "amountRaw": null,
+ "buyer": "Coal India and SECI",
+ "company": "BluPine",
+ "confidence": "medium",
+ "confirmed": false,
+ "createdAt": "2026-12-02T08:18:15.426120+00:00",
+ "dealType": "strategic buyout",
+ "enrichmentState": null,
+ "id": 1469,
+ "individuals": [],
+ "listed": false,
+ "oneLine": "Coal India and SECI weigh joint bid for Actis's green venture BluPine.",
+ "primaryUrl": "https://www.thehindubusinessline.com/companies/coal-india-and-seci-weigh-joint-bid-for-actis-green-venture/article71764699.ece",
+ "seller": "Actis",
+ "sizeBand": null,
+ "sizeSource": "unknown",
+ "sources": [
+  {
+   "attachedAt": "2026-12-02T08:18:15.426717+00:00",
+   "outlet": "Business Line",
+   "resolvable": true,
+   "title": "Coal India and SECI weigh joint bid for Actis’ Green venture",
+   "url": "https://www.thehindubusinessline.com/companies/coal-india-and-seci-weigh-joint-bid-for-actis-green-venture/article71764699.ece"
+  }
+ ],
+ "synopsis": null,
+ "ticker": null,
+ "updatedAt": "2026-12-02T08:18:15.426120+00:00"
+}

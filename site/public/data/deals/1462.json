@@ -1,0 +1,39 @@
+{
+ "advisers": [],
+ "amountCr": null,
+ "amountRaw": null,
+ "buyer": null,
+ "company": "Travelstack Tech Limited",
+ "confidence": "medium",
+ "confirmed": false,
+ "createdAt": "2026-12-02T08:18:14.881156+00:00",
+ "dealType": "DRHP filing",
+ "enrichmentState": "failed",
+ "id": 1462,
+ "individuals": [],
+ "listed": false,
+ "oneLine": "Travelstack Tech filed its draft offer document with SEBI for an IPO.",
+ "primaryUrl": "https://www.sebi.gov.in/filings/public-issues/nov-2026/travelstack-tech-limited-rhp_103325.html",
+ "seller": null,
+ "sizeBand": null,
+ "sizeSource": "unknown",
+ "sources": [
+  {
+   "attachedAt": "2026-12-02T08:18:14.881793+00:00",
+   "outlet": "Abridged Prospectus",
+   "resolvable": true,
+   "title": "Travelstack Tech Limited - RHPTravelstack Tech Limited",
+   "url": "https://www.sebi.gov.in/filings/public-issues/nov-2026/travelstack-tech-limited-rhp_103325.html"
+  },
+  {
+   "attachedAt": "2026-12-02T08:18:14.885151+00:00",
+   "outlet": "Abridged Prospectus",
+   "resolvable": true,
+   "title": "Travelstack Tech Limited",
+   "url": "https://www.sebi.gov.in/sebi_data/commondocs/nov-2026/Travelstack%20Tech%20Limited-p_p.pdf"
+  }
+ ],
+ "synopsis": null,
+ "ticker": null,
+ "updatedAt": "2026-12-02T08:18:14.881156+00:00"
+}

@@ -1,0 +1,34 @@
+{
+ "advisers": [],
+ "amountCr": 650.0,
+ "amountRaw": "₹650 crore",
+ "buyer": "Samara Capital and Norwest",
+ "company": "DP Chocolates Group",
+ "confidence": "high",
+ "confirmed": false,
+ "createdAt": "2026-12-02T08:18:14.920580+00:00",
+ "dealType": "strategic buyout",
+ "enrichmentState": null,
+ "id": 1466,
+ "individuals": [
+  "Durga Prasad"
+ ],
+ "listed": false,
+ "oneLine": "Samara Capital and Norwest invested Rs 650 crore in DP Chocolates Group for a majority stake.",
+ "primaryUrl": "https://www.livemint.com/companies/samara-capital-norwest-acquire-majority-stake-dp-chocolates-11796179579757.html",
+ "seller": "Durga Prasad",
+ "sizeBand": null,
+ "sizeSource": "stated",
+ "sources": [
+  {
+   "attachedAt": "2026-12-02T08:18:14.921362+00:00",
+   "outlet": "Mint",
+   "resolvable": true,
+   "title": "Samara Capital and Norwest invest ₹650 crore in DP Chocolates Group for majority stake",
+   "url": "https://www.livemint.com/companies/samara-capital-norwest-acquire-majority-stake-dp-chocolates-11796179579757.html"
+  }
+ ],
+ "synopsis": "Samara Capital and Norwest have acquired a majority stake in DP Chocolates Group for approximately 650 crore rupees. This transaction represents the business’s first round of institutional capital. Founder Durga Prasad will retain a significant shareholding and remain involved in the company. The fresh capital is intended to scale the gourmet business across distribution and export channels, and to deepen relationships with global and Indian food companies. KPMG India acted as the exclusive investment banker for the transaction, while Samara and Norwest were advised by PwC India.",
+ "ticker": null,
+ "updatedAt": "2026-12-02T08:18:36.518516+00:00"
+}

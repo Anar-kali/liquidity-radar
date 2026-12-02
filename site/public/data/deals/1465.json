@@ -1,0 +1,34 @@
+{
+ "advisers": [],
+ "amountCr": 1936.0,
+ "amountRaw": "$200-250 mn",
+ "buyer": "CVC, Temasek",
+ "company": "Cronus Pharma",
+ "confidence": "medium",
+ "confirmed": false,
+ "createdAt": "2026-12-02T08:18:14.918282+00:00",
+ "dealType": "PE secondary",
+ "enrichmentState": null,
+ "id": 1465,
+ "individuals": [
+  "Vimal Kumar Kavuru"
+ ],
+ "listed": false,
+ "oneLine": "CVC and Temasek are in talks to acquire a stake in Cronus Pharma, allowing promoters to monetize.",
+ "primaryUrl": "https://www.livemint.com/companies/news/cronus-pharma-stake-sale-temasek-cvc-capital-11796179827577.html",
+ "seller": "Cronus Pharma promoter",
+ "sizeBand": null,
+ "sizeSource": "stated",
+ "sources": [
+  {
+   "attachedAt": "2026-12-02T08:18:14.918872+00:00",
+   "outlet": "Mint",
+   "resolvable": true,
+   "title": "CVC, Temasek circle Cronus Pharma in $200-250 mn deal",
+   "url": "https://www.livemint.com/companies/news/cronus-pharma-stake-sale-temasek-cvc-capital-11796179827577.html"
+  }
+ ],
+ "synopsis": "CVC Capital Partners and Temasek are in advanced talks to acquire a minority stake in Cronus Pharma Specialities India in a deal valued between $200 million and $250 million. The proposed transaction involves a mix of a secondary share sale by the promoter, Vimal Kumar Kavuru, and a primary component to raise capital for growth. Citadel Management Consulting is advising Cronus on the process. The development follows an earlier aborted attempt in August 2021 when Aurobindo Pharma called off an agreement to acquire a 51% stake in the company.",
+ "ticker": null,
+ "updatedAt": "2026-12-02T08:18:31.975311+00:00"
+}
