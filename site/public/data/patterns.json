@@ -1,6 +1,154 @@
 {
  "alerts": [
   {
+   "alertedAt": "2026-12-02T12:23:56.516840+00:00",
+   "company": "Happy Forgings Limited",
+   "firstTrade": "17-Nov-2026",
+   "id": 40,
+   "lastTrade": "17-Nov-2026",
+   "person": "PARITOSH KUMAR GARG (HUF)",
+   "saleCount": 2,
+   "sales": [
+    {
+     "date": "17-Nov-2026",
+     "sources": [
+      "bulk",
+      "block"
+     ],
+     "valueCr": 101.43
+    },
+    {
+     "date": "17-Nov-2026",
+     "sources": [
+      "bulk",
+      "block"
+     ],
+     "valueCr": 102.94
+    }
+   ],
+   "storedTotalCr": 204.37,
+   "totalCr": 204.37,
+   "weeks": 1
+  },
+  {
+   "alertedAt": "2026-12-02T12:23:56.017302+00:00",
+   "company": "Cohance Lifesciences Ltd",
+   "firstTrade": "09-Nov-2026",
+   "id": 39,
+   "lastTrade": "11-Nov-2026",
+   "person": "JASTI FAMILY TRUST",
+   "saleCount": 2,
+   "sales": [
+    {
+     "date": "09-Nov-2026",
+     "sources": [
+      "bulk",
+      "block"
+     ],
+     "valueCr": 129.0
+    },
+    {
+     "date": "11-Nov-2026",
+     "sources": [
+      "bulk",
+      "block"
+     ],
+     "valueCr": 94.39
+    }
+   ],
+   "storedTotalCr": 223.39,
+   "totalCr": 223.39,
+   "weeks": 1
+  },
+  {
+   "alertedAt": "2026-12-02T12:23:55.550738+00:00",
+   "company": "V2 Retail Limited",
+   "firstTrade": "06-Nov-2026",
+   "id": 38,
+   "lastTrade": "20-Nov-2026",
+   "person": "MICROCURVES TRADING PRIVATE LIMITED",
+   "saleCount": 4,
+   "sales": [
+    {
+     "date": "06-Nov-2026",
+     "sources": [
+      "bulk"
+     ],
+     "valueCr": 44.47
+    },
+    {
+     "date": "18-Nov-2026",
+     "sources": [
+      "bulk"
+     ],
+     "valueCr": 36.68
+    },
+    {
+     "date": "19-Nov-2026",
+     "sources": [
+      "bulk"
+     ],
+     "valueCr": 32.78
+    },
+    {
+     "date": "20-Nov-2026",
+     "sources": [
+      "bulk"
+     ],
+     "valueCr": 65.24
+    }
+   ],
+   "storedTotalCr": 179.17,
+   "totalCr": 179.17,
+   "weeks": 2
+  },
+  {
+   "alertedAt": "2026-12-02T12:23:54.901418+00:00",
+   "company": "Gallantt Ispat Limited",
+   "firstTrade": "03-Nov-2026",
+   "id": 37,
+   "lastTrade": "20-Nov-2026",
+   "person": "DINESH R AGARWAL",
+   "saleCount": 4,
+   "sales": [
+    {
+     "date": "03-Nov-2026",
+     "sources": [
+      "bulk",
+      "block"
+     ],
+     "valueCr": 250.5
+    },
+    {
+     "date": "12-Nov-2026",
+     "sources": [
+      "bulk",
+      "block"
+     ],
+     "valueCr": 201.2
+    },
+    {
+     "date": "17-Nov-2026",
+     "sources": [
+      "bulk",
+      "block"
+     ],
+     "valueCr": 158.1
+    },
+    {
+     "date": "20-Nov-2026",
+     "sources": [
+      "bulk",
+      "block"
+     ],
+     "valueCr": 84.37
+    }
+   ],
+   "storedTotalCr": 694.17,
+   "totalCr": 694.17,
+   "weeks": 2
+  },
+  {
    "alertedAt": "2026-12-01T04:36:51.831629+00:00",
    "company": "BLS Polymers Limited",
    "firstTrade": "03-Nov-2026",
@@ -623,9 +771,9 @@
    "company": "Ratnaveer Precision Eng L",
    "firstTrade": "11-Sep-2026",
    "id": 22,
-   "lastTrade": "27-Nov-2026",
+   "lastTrade": "01-Dec-2026",
    "person": "THAKKAR NILESHKUMAR FARSHURAM HUF",
-   "saleCount": 9,
+   "saleCount": 10,
    "sales": [
     {
      "date": "11-Sep-2026",
@@ -689,11 +837,18 @@
       "bulk"
      ],
      "valueCr": 25.41
+    },
+    {
+     "date": "01-Dec-2026",
+     "sources": [
+      "bulk"
+     ],
+     "valueCr": 13.12
     }
    ],
    "storedTotalCr": 173.09,
-   "totalCr": 173.09,
-   "weeks": 11
+   "totalCr": 186.21,
+   "weeks": 12
   },
   {
    "alertedAt": "2026-12-01T04:36:32.137042+00:00",
@@ -1352,6 +1507,6 @@
    "weeks": 15
   }
  ],
- "count": 29,
- "generatedAt": "2026-12-02T12:18:10.393960+00:00"
+ "count": 33,
+ "generatedAt": "2026-12-02T12:23:52.307510+00:00"
 }

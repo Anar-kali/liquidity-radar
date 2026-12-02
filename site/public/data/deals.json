@@ -1,6 +1,35 @@
 {
- "dealCount": 673,
+ "dealCount": 674,
  "deals": [
+  {
+   "amountCr": 512.41,
+   "amountRaw": "512.41cr confirmed via NSE block deal",
+   "company": "CORONA Remedies Limited",
+   "confidence": "high",
+   "confirmed": true,
+   "createdAt": "2026-12-02T12:23:51.780454+00:00",
+   "dealType": "bulk deal",
+   "enrichmentState": null,
+   "id": 1480,
+   "individuals": [
+    "SEPIA INVESTMENTS LIMITED"
+   ],
+   "listed": true,
+   "oneLine": "SEPIA INVESTMENTS LIMITED sold shares in CORONA Remedies Limited (confirmed, NSE bulk deal)",
+   "primaryOutlet": "NSE",
+   "seller": "SEPIA INVESTMENTS LIMITED",
+   "sizeBand": null,
+   "sizeSource": "stated",
+   "sourceCount": 2,
+   "ticker": "CORONA.NS",
+   "updatedAt": "2026-12-02T12:23:52.307510+00:00",
+   "updates": [
+    {
+     "attachedAt": "2026-12-02T12:23:52.306130+00:00",
+     "title": "CORONA Remedies Limited: block deal"
+    }
+   ]
+  },
   {
    "amountCr": null,
    "amountRaw": null,
@@ -20284,6 +20313,6 @@
   }
  ],
  "feedWindowDays": 90,
- "generatedAt": "2026-12-02T12:18:10.393960+00:00",
- "totalDeals": 1126
+ "generatedAt": "2026-12-02T12:23:52.307510+00:00",
+ "totalDeals": 1127
 }
