@@ -1,9 +1,33 @@
 {
- "dealCount": 658,
+ "dealCount": 659,
  "deals": [
   {
-   "amountCr": 512.41,
-   "amountRaw": "512.41cr confirmed via NSE block deal",
+   "amountCr": 151.36,
+   "amountRaw": "151.36cr confirmed via NSE bulk deal",
+   "company": "Paras Def and Spce Tech L",
+   "confidence": "high",
+   "confirmed": true,
+   "createdAt": "2026-12-04T21:56:54.730387+00:00",
+   "dealType": "bulk deal",
+   "enrichmentState": null,
+   "id": 1481,
+   "individuals": [
+    "MICROCURVES TRADING PRIVATE LIMITED"
+   ],
+   "listed": false,
+   "oneLine": "MICROCURVES TRADING PRIVATE LIMITED sold shares in Paras Def and Spce Tech L (confirmed, NSE bulk deal)",
+   "primaryOutlet": "NSE",
+   "seller": "MICROCURVES TRADING PRIVATE LIMITED",
+   "sizeBand": null,
+   "sizeSource": "stated",
+   "sourceCount": 1,
+   "ticker": null,
+   "updatedAt": "2026-12-04T21:56:54.730387+00:00",
+   "updates": []
+  },
+  {
+   "amountCr": 256.21,
+   "amountRaw": "256.21cr confirmed via NSE block deal",
    "company": "CORONA Remedies Limited",
    "confidence": "high",
    "confirmed": true,
@@ -20,12 +44,20 @@
    "seller": "SEPIA INVESTMENTS LIMITED",
    "sizeBand": null,
    "sizeSource": "stated",
-   "sourceCount": 2,
+   "sourceCount": 4,
    "ticker": "CORONA.NS",
-   "updatedAt": "2026-12-02T12:23:52.307510+00:00",
+   "updatedAt": "2026-12-04T21:56:54.747485+00:00",
    "updates": [
     {
      "attachedAt": "2026-12-02T12:23:52.306130+00:00",
+     "title": "CORONA Remedies Limited: block deal"
+    },
+    {
+     "attachedAt": "2026-12-04T21:56:54.710029+00:00",
+     "title": "CORONA Remedies Limited: bulk deal"
+    },
+    {
+     "attachedAt": "2026-12-04T21:56:54.746931+00:00",
      "title": "CORONA Remedies Limited: block deal"
     }
    ]
@@ -19886,6 +19918,6 @@
   }
  ],
  "feedWindowDays": 90,
- "generatedAt": "2026-12-02T12:23:52.307510+00:00",
- "totalDeals": 1127
+ "generatedAt": "2026-12-04T21:56:54.747485+00:00",
+ "totalDeals": 1128
 }
