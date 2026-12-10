@@ -1,5 +1,5 @@
 {
- "dealCount": 601,
+ "dealCount": 599,
  "deals": [
   {
    "amountCr": 151.36,
@@ -18064,50 +18064,6 @@
      "title": "Bengaluru-based A-One Steels India to raise ₹405 crore in an IPO"
     }
    ]
-  },
-  {
-   "amountCr": 310.17,
-   "amountRaw": "INR 310.17 crore",
-   "company": "SPV Global Trading",
-   "confidence": "medium",
-   "confirmed": false,
-   "createdAt": "2026-09-11T10:31:34.973722+00:00",
-   "dealType": "strategic buyout",
-   "enrichmentState": "failed",
-   "id": 812,
-   "individuals": [],
-   "listed": true,
-   "oneLine": "Gravita India to acquire a stake in SPV Global Trading for INR 310.17 crore.",
-   "primaryOutlet": "scanx.trade",
-   "seller": null,
-   "sizeBand": null,
-   "sizeSource": "stated",
-   "sourceCount": 1,
-   "ticker": "512221.BO",
-   "updatedAt": "2026-09-11T10:31:34.973722+00:00",
-   "updates": []
-  },
-  {
-   "amountCr": 234.0,
-   "amountRaw": "Rs 234 crore (from article)",
-   "company": "Cloud Wave",
-   "confidence": "medium",
-   "confirmed": false,
-   "createdAt": "2026-09-11T09:31:46.207060+00:00",
-   "dealType": "strategic buyout",
-   "enrichmentState": null,
-   "id": 811,
-   "individuals": [],
-   "listed": false,
-   "oneLine": "AXISCADES acquired a majority stake in Cloud Wave.",
-   "primaryOutlet": "Business Standard",
-   "seller": null,
-   "sizeBand": null,
-   "sizeSource": "stated",
-   "sourceCount": 1,
-   "ticker": null,
-   "updatedAt": "2026-09-22T05:25:44.815786+00:00",
-   "updates": []
   }
  ],
  "feedWindowDays": 90,
