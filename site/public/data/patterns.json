@@ -1,6 +1,64 @@
 {
  "alerts": [
   {
+   "alertedAt": "2026-12-10T04:59:47.531893+00:00",
+   "company": "Ola Electric Mobility Ltd",
+   "firstTrade": "04-Dec-2026",
+   "id": 42,
+   "lastTrade": "09-Dec-2026",
+   "person": "JUMP TRADING FINANCIAL INDIA PRIVATE LIMITED",
+   "saleCount": 2,
+   "sales": [
+    {
+     "date": "04-Dec-2026",
+     "sources": [
+      "bulk"
+     ],
+     "valueCr": 122.88
+    },
+    {
+     "date": "09-Dec-2026",
+     "sources": [
+      "bulk"
+     ],
+     "valueCr": 92.72
+    }
+   ],
+   "storedTotalCr": 215.6,
+   "totalCr": 215.6,
+   "weeks": 1
+  },
+  {
+   "alertedAt": "2026-12-10T04:59:46.791195+00:00",
+   "company": "CORONA Remedies Limited",
+   "firstTrade": "01-Dec-2026",
+   "id": 41,
+   "lastTrade": "04-Dec-2026",
+   "person": "SEPIA INVESTMENTS LIMITED",
+   "saleCount": 2,
+   "sales": [
+    {
+     "date": "01-Dec-2026",
+     "sources": [
+      "bulk",
+      "block"
+     ],
+     "valueCr": 512.41
+    },
+    {
+     "date": "04-Dec-2026",
+     "sources": [
+      "bulk",
+      "block"
+     ],
+     "valueCr": 256.21
+    }
+   ],
+   "storedTotalCr": 768.62,
+   "totalCr": 768.62,
+   "weeks": 1
+  },
+  {
    "alertedAt": "2026-12-02T12:23:56.516840+00:00",
    "company": "Happy Forgings Limited",
    "firstTrade": "17-Nov-2026",
@@ -1507,6 +1565,6 @@
    "weeks": 15
   }
  ],
- "count": 33,
+ "count": 35,
  "generatedAt": "2026-12-04T21:56:54.747485+00:00"
 }
