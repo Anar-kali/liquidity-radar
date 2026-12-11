@@ -1,6 +1,48 @@
 {
  "alerts": [
   {
+   "alertedAt": "2026-12-11T07:08:20.509399+00:00",
+   "company": "Quick Heal Tech Ltd",
+   "firstTrade": "30-Oct-2026",
+   "id": 43,
+   "lastTrade": "10-Dec-2026",
+   "person": "MICROCURVES TRADING PRIVATE LIMITED",
+   "saleCount": 4,
+   "sales": [
+    {
+     "date": "30-Oct-2026",
+     "sources": [
+      "bulk"
+     ],
+     "valueCr": 11.64
+    },
+    {
+     "date": "04-Dec-2026",
+     "sources": [
+      "bulk"
+     ],
+     "valueCr": 5.69
+    },
+    {
+     "date": "09-Dec-2026",
+     "sources": [
+      "bulk"
+     ],
+     "valueCr": 86.84
+    },
+    {
+     "date": "10-Dec-2026",
+     "sources": [
+      "bulk"
+     ],
+     "valueCr": 55.95
+    }
+   ],
+   "storedTotalCr": 160.12,
+   "totalCr": 160.12,
+   "weeks": 6
+  },
+  {
    "alertedAt": "2026-12-10T04:59:47.531893+00:00",
    "company": "Ola Electric Mobility Ltd",
    "firstTrade": "04-Dec-2026",
@@ -738,9 +780,9 @@
    "company": "Glass Wall System (I) Ltd",
    "firstTrade": "16-Sep-2026",
    "id": 24,
-   "lastTrade": "23-Sep-2026",
+   "lastTrade": "10-Dec-2026",
    "person": "MICROCURVES TRADING PRIVATE LIMITED",
-   "saleCount": 6,
+   "saleCount": 7,
    "sales": [
     {
      "date": "16-Sep-2026",
@@ -783,11 +825,18 @@
       "bulk"
      ],
      "valueCr": 18.37
+    },
+    {
+     "date": "10-Dec-2026",
+     "sources": [
+      "bulk"
+     ],
+     "valueCr": 42.58
     }
    ],
    "storedTotalCr": 289.82,
-   "totalCr": 289.82,
-   "weeks": 1
+   "totalCr": 332.4,
+   "weeks": 12
   },
   {
    "alertedAt": "2026-12-01T04:36:36.682512+00:00",
@@ -1130,9 +1179,9 @@
    "company": "Glass Wall System (I) Ltd",
    "firstTrade": "16-Sep-2026",
    "id": 17,
-   "lastTrade": "25-Sep-2026",
+   "lastTrade": "10-Dec-2026",
    "person": "JUNOMONETA FINSOL PRIVATE LIMITED",
-   "saleCount": 7,
+   "saleCount": 8,
    "sales": [
     {
      "date": "16-Sep-2026",
@@ -1182,11 +1231,18 @@
       "bulk"
      ],
      "valueCr": 15.45
+    },
+    {
+     "date": "10-Dec-2026",
+     "sources": [
+      "bulk"
+     ],
+     "valueCr": 23.18
     }
    ],
    "storedTotalCr": 268.68,
-   "totalCr": 401.4,
-   "weeks": 1
+   "totalCr": 424.58,
+   "weeks": 12
   },
   {
    "alertedAt": "2026-09-16T18:08:20.629326+00:00",
@@ -1565,6 +1621,6 @@
    "weeks": 15
   }
  ],
- "count": 35,
+ "count": 36,
  "generatedAt": "2026-12-04T21:56:54.747485+00:00"
 }
