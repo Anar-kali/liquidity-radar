@@ -1,6 +1,35 @@
 {
- "dealCount": 568,
+ "dealCount": 556,
  "deals": [
+  {
+   "amountCr": 252.5,
+   "amountRaw": "252.5cr confirmed via NSE block deal",
+   "company": "Poonawalla Fincorp Ltd",
+   "confidence": "high",
+   "confirmed": true,
+   "createdAt": "2026-12-15T11:22:43.080438+00:00",
+   "dealType": "bulk deal",
+   "enrichmentState": null,
+   "id": 1482,
+   "individuals": [
+    "MAYANK PODDAR"
+   ],
+   "listed": true,
+   "oneLine": "MAYANK PODDAR sold shares in Poonawalla Fincorp Ltd (confirmed, NSE bulk deal)",
+   "primaryOutlet": "NSE",
+   "seller": "MAYANK PODDAR",
+   "sizeBand": null,
+   "sizeSource": "stated",
+   "sourceCount": 2,
+   "ticker": "POONAWALLA.NS",
+   "updatedAt": "2026-12-15T11:22:43.995480+00:00",
+   "updates": [
+    {
+     "attachedAt": "2026-12-15T11:22:43.994541+00:00",
+     "title": "Poonawalla Fincorp Ltd: block deal"
+    }
+   ]
+  },
   {
    "amountCr": 151.36,
    "amountRaw": "151.36cr confirmed via NSE bulk deal",
@@ -16731,417 +16760,9 @@
    "ticker": null,
    "updatedAt": "2026-09-22T05:25:44.608999+00:00",
    "updates": []
-  },
-  {
-   "amountCr": 458.0,
-   "amountRaw": "₹458 crore",
-   "company": "Locon",
-   "confidence": "medium",
-   "confirmed": false,
-   "createdAt": "2026-09-16T10:31:34.474437+00:00",
-   "dealType": "strategic buyout",
-   "enrichmentState": "failed",
-   "id": 873,
-   "individuals": [],
-   "listed": false,
-   "oneLine": "Aurum PropTech to acquire Housing.com owner Locon for Rs 458 crore.",
-   "primaryOutlet": "scanx.trade",
-   "seller": null,
-   "sizeBand": null,
-   "sizeSource": "stated",
-   "sourceCount": 1,
-   "ticker": null,
-   "updatedAt": "2026-09-16T10:31:34.474437+00:00",
-   "updates": []
-  },
-  {
-   "amountCr": 1918.0,
-   "amountRaw": "₹1,918 Cr",
-   "company": "Billionbrains Garage",
-   "confidence": "medium",
-   "confirmed": false,
-   "createdAt": "2026-09-16T10:31:34.468448+00:00",
-   "dealType": "block deal",
-   "enrichmentState": null,
-   "id": 872,
-   "individuals": [],
-   "listed": true,
-   "oneLine": "Billionbrains Garage saw a block deal worth Rs 1,918 crore.",
-   "primaryOutlet": "Whalesbook",
-   "seller": "Peak XV Partners Investments VI-1 and Sequoia Capital Global Fund III",
-   "sizeBand": null,
-   "sizeSource": "stated",
-   "sourceCount": 3,
-   "ticker": "GROWW.NS",
-   "updatedAt": "2026-09-22T05:25:44.928437+00:00",
-   "updates": [
-    {
-     "attachedAt": "2026-09-17T01:31:25.641874+00:00",
-     "title": "Groww Parent Billionbrains Shares Fall 3% After Rs 1,999 Cr Block Deal"
-    },
-    {
-     "attachedAt": "2026-09-17T01:31:25.688318+00:00",
-     "title": "Peak XV sells 1.47% stake in Groww for Rs 1,756 Cr via bulk deal"
-    }
-   ]
-  },
-  {
-   "amountCr": null,
-   "amountRaw": null,
-   "company": "Cubical Financial Services Ltd",
-   "confidence": "medium",
-   "confirmed": false,
-   "createdAt": "2026-09-16T09:31:08.348674+00:00",
-   "dealType": "open offer",
-   "enrichmentState": "failed",
-   "id": 871,
-   "individuals": [],
-   "listed": true,
-   "oneLine": "Cubical Financial Services Ltd submitted pre-offer advertisement details for an open offer.",
-   "primaryOutlet": "BSE",
-   "seller": null,
-   "sizeBand": null,
-   "sizeSource": "unknown",
-   "sourceCount": 1,
-   "ticker": "511710.BO",
-   "updatedAt": "2026-09-16T09:31:08.348674+00:00",
-   "updates": []
-  },
-  {
-   "amountCr": null,
-   "amountRaw": null,
-   "company": "Sterlite Electric Limited",
-   "confidence": "medium",
-   "confirmed": false,
-   "createdAt": "2026-09-16T09:31:08.250268+00:00",
-   "dealType": "DRHP filing",
-   "enrichmentState": "failed",
-   "id": 870,
-   "individuals": [],
-   "listed": false,
-   "oneLine": "Sterlite Electric Limited filed a second addendum to its DRHP for an IPO.",
-   "primaryOutlet": "SEBI",
-   "seller": null,
-   "sizeBand": null,
-   "sizeSource": "unknown",
-   "sourceCount": 1,
-   "ticker": null,
-   "updatedAt": "2026-09-16T09:31:08.250268+00:00",
-   "updates": []
-  },
-  {
-   "amountCr": null,
-   "amountRaw": null,
-   "company": "Niks Technology Ltd",
-   "confidence": "medium",
-   "confirmed": false,
-   "createdAt": "2026-09-16T06:31:19.525018+00:00",
-   "dealType": "open offer",
-   "enrichmentState": "failed",
-   "id": 869,
-   "individuals": [],
-   "listed": true,
-   "oneLine": "Detailed Public Statement submitted for an open offer to Niks Technology Ltd shareholders.",
-   "primaryOutlet": "BSE",
-   "seller": null,
-   "sizeBand": null,
-   "sizeSource": "unknown",
-   "sourceCount": 1,
-   "ticker": "543282.BO",
-   "updatedAt": "2026-09-16T06:31:19.525018+00:00",
-   "updates": []
-  },
-  {
-   "amountCr": null,
-   "amountRaw": null,
-   "company": "Anchor Offshore Services",
-   "confidence": "medium",
-   "confirmed": false,
-   "createdAt": "2026-09-16T04:31:11.103243+00:00",
-   "dealType": "DRHP filing",
-   "enrichmentState": null,
-   "id": 868,
-   "individuals": [
-    "Narothamdas Chanillo"
-   ],
-   "listed": false,
-   "oneLine": "Anchor Offshore Services files IPO papers",
-   "primaryOutlet": "Moneycontrol.com",
-   "seller": "Promoters",
-   "sizeBand": null,
-   "sizeSource": "unknown",
-   "sourceCount": 3,
-   "ticker": null,
-   "updatedAt": "2026-09-22T05:25:45.828883+00:00",
-   "updates": [
-    {
-     "attachedAt": "2026-09-21T07:31:19.202336+00:00",
-     "title": "ANCHOR OFFSHORE SERVICES LIMITED - DRHPANCHOR OFFSHORE SERVICES LIMITED- Draft Abridged Prospectus"
-    },
-    {
-     "attachedAt": "2026-09-21T07:31:19.204582+00:00",
-     "title": "ANCHOR OFFSHORE SERVICES LIMITED- Draft Abridged Prospectus"
-    }
-   ]
-  },
-  {
-   "amountCr": null,
-   "amountRaw": null,
-   "company": "Prime Industries",
-   "confidence": "medium",
-   "confirmed": false,
-   "createdAt": "2026-09-16T02:31:36.253001+00:00",
-   "dealType": "promoter sale",
-   "enrichmentState": null,
-   "id": 865,
-   "individuals": [
-    "Rajinder Kumar Singhania",
-    "Puneet Singhania"
-   ],
-   "listed": true,
-   "oneLine": "Prime Industries promoters cut their stake by 19.95% via open market sale.",
-   "primaryOutlet": "Whalesbook",
-   "seller": "Promoters",
-   "sizeBand": null,
-   "sizeSource": "unknown",
-   "sourceCount": 1,
-   "ticker": "519299.BO",
-   "updatedAt": "2026-09-16T02:31:39.385021+00:00",
-   "updates": []
-  },
-  {
-   "amountCr": 30000.0,
-   "amountRaw": "₹30,000 crore",
-   "company": "PhonePe",
-   "confidence": "medium",
-   "confirmed": false,
-   "createdAt": "2026-09-16T01:31:30.149402+00:00",
-   "dealType": "IPO-OFS",
-   "enrichmentState": null,
-   "id": 864,
-   "individuals": [
-    "Sameer Nigam"
-   ],
-   "listed": false,
-   "oneLine": "PhonePe is rekindling its IPO plans following regulatory clarity on UPI fees.",
-   "primaryOutlet": "Mint",
-   "seller": null,
-   "sizeBand": null,
-   "sizeSource": "stated",
-   "sourceCount": 8,
-   "ticker": null,
-   "updatedAt": "2026-10-01T10:01:14.824442+00:00",
-   "updates": [
-    {
-     "attachedAt": "2026-09-16T06:31:19.414697+00:00",
-     "title": "UPI fee rules change the game for PhonePe as IPO plans return to focus"
-    },
-    {
-     "attachedAt": "2026-09-16T12:31:36.240266+00:00",
-     "title": "PhonePe's Sameer Nigam Says UPI MDR Move Brings IPO Filing Closer"
-    },
-    {
-     "attachedAt": "2026-09-16T13:31:32.176414+00:00",
-     "title": "With UPI MDR Clarity, PhonePe Eyes IPO By March 2027"
-    },
-    {
-     "attachedAt": "2026-09-17T03:31:10.216774+00:00",
-     "title": "Clean Label Brands Vs FSSAI, PhonePe Eyes 2027 IPO & More"
-    },
-    {
-     "attachedAt": "2026-09-18T12:31:14.959182+00:00",
-     "title": "UPI MDR Could Accelerate PhonePe’s IPO Plans, Says CEO Sameer Nigam"
-    },
-    {
-     "attachedAt": "2026-10-01T10:01:14.823147+00:00",
-     "title": "Fintech IPO pipeline crosses ₹30,000 crore as PhonePe, Razorpay, Navi line up for public markets"
-    },
-    {
-     "attachedAt": "2026-10-14T10:16:22.275504+00:00",
-     "title": "'Govern yourself like HDFC or SBI, build like Google or Amazon': PhonePe's Sameer Nigam"
-    }
-   ]
-  },
-  {
-   "amountCr": 750.0,
-   "amountRaw": "₹750 Cr",
-   "company": "Social Worth Technologies",
-   "confidence": "medium",
-   "confirmed": false,
-   "createdAt": "2026-09-16T01:31:30.145542+00:00",
-   "dealType": "IPO-OFS",
-   "enrichmentState": null,
-   "id": 863,
-   "individuals": [],
-   "listed": false,
-   "oneLine": "Social Worth Technologies received SEBI approval for its Rs 750 crore IPO.",
-   "primaryOutlet": "Whalesbook",
-   "seller": "Social Worth Technologies",
-   "sizeBand": null,
-   "sizeSource": "stated",
-   "sourceCount": 2,
-   "ticker": null,
-   "updatedAt": "2026-09-22T05:25:44.602658+00:00",
-   "updates": [
-    {
-     "attachedAt": "2026-09-16T01:31:30.152624+00:00",
-     "title": "Fibe gets SEBI nod for Rs 750 Cr IPO"
-    }
-   ]
-  },
-  {
-   "amountCr": 3000.0,
-   "amountRaw": "₹3,000 Crore",
-   "company": "Valmiki Leela Capital",
-   "confidence": "medium",
-   "confirmed": false,
-   "createdAt": "2026-09-16T01:31:30.141929+00:00",
-   "dealType": "IPO-OFS",
-   "enrichmentState": null,
-   "id": 862,
-   "individuals": [],
-   "listed": false,
-   "oneLine": "Valmiki Leela Capital targets ₹3,000 crore IPO pipeline.",
-   "primaryOutlet": "Whalesbook",
-   "seller": "Deepa Jewellers",
-   "sizeBand": null,
-   "sizeSource": "stated",
-   "sourceCount": 1,
-   "ticker": null,
-   "updatedAt": "2026-09-22T05:25:44.600687+00:00",
-   "updates": []
-  },
-  {
-   "amountCr": null,
-   "amountRaw": null,
-   "company": "Madhur Iron & Steel",
-   "confidence": "medium",
-   "confirmed": false,
-   "createdAt": "2026-09-16T01:31:30.133171+00:00",
-   "dealType": "DRHP filing",
-   "enrichmentState": null,
-   "id": 861,
-   "individuals": [],
-   "listed": false,
-   "oneLine": "Madhur Iron & Steel refiles IPO papers for fresh issue.",
-   "primaryOutlet": "Moneycontrol.com",
-   "seller": null,
-   "sizeBand": null,
-   "sizeSource": "unknown",
-   "sourceCount": 4,
-   "ticker": null,
-   "updatedAt": "2026-09-16T01:31:44.368345+00:00",
-   "updates": [
-    {
-     "attachedAt": "2026-09-16T01:31:30.139213+00:00",
-     "title": "Madhur Iron & Steel Refiles IPO for 1.1 Crore Shares"
-    },
-    {
-     "attachedAt": "2026-09-18T09:31:14.005034+00:00",
-     "title": "Madhur Iron & Steel India Limited - DRHPMadhur Iron & Steel India Limited- Abridged Prospectus"
-    },
-    {
-     "attachedAt": "2026-09-18T09:31:14.009790+00:00",
-     "title": "Madhur Iron & Steel India Limited- Abridged Prospectus"
-    }
-   ]
-  },
-  {
-   "amountCr": null,
-   "amountRaw": null,
-   "company": "India Cements Capital",
-   "confidence": "medium",
-   "confirmed": false,
-   "createdAt": "2026-09-16T01:31:30.057721+00:00",
-   "dealType": "open offer",
-   "enrichmentState": null,
-   "id": 859,
-   "individuals": [],
-   "listed": true,
-   "oneLine": "India Cements Capital promoter exits as new owners launch open offer.",
-   "primaryOutlet": "Whalesbook",
-   "seller": "Promoter",
-   "sizeBand": null,
-   "sizeSource": "unknown",
-   "sourceCount": 6,
-   "ticker": "511355.BO",
-   "updatedAt": "2026-09-22T05:25:44.598570+00:00",
-   "updates": [
-    {
-     "attachedAt": "2026-09-16T01:31:30.079214+00:00",
-     "title": "India Cements Capital: प्रमोटर ने बेची हिस्सेदारी, नए मालिक लाएंगे **₹12** के भाव पर ओपन ऑफर"
-    },
-    {
-     "attachedAt": "2026-09-16T01:31:30.104312+00:00",
-     "title": "India Cements Capital: ప్రమోటర్ల నిష్క్రమణ.. షేర్ హోల్డర్లకు **₹12** ధరతో ఓపెన్ ఆఫర్"
-    },
-    {
-     "attachedAt": "2026-09-16T02:31:35.698590+00:00",
-     "title": "India Cements Capital: प्रमोटर्सचा एक्झिट, नवीन मालकांकडून ₹12 च्या भावात ओपन ऑफर!"
-    },
-    {
-     "attachedAt": "2026-09-16T02:31:35.809827+00:00",
-     "title": "India Cements Capital ਵਿੱਚ ਵੱਡੀ ਉਥਲ-ਪੁਥਲ: ਪ੍ਰਮੋਟਰ ਨੇ ਵੇਚਿਆ ਹਿੱਸਾ, ਨਵੇਂ ਮਾਲਕਾਂ ਵੱਲੋਂ **₹12** ਪ੍ਰਤੀ ਸ਼ੇਅਰ ਦਾ ਓਪਨ ਆਫਰ"
-    },
-    {
-     "attachedAt": "2026-09-16T04:31:11.090072+00:00",
-     "title": "India Cements Capital: પ્રમોટર એક્ઝિટ! નવા માલિકો દ્વારા **₹12** ના ભાવે ઓપન ઓફરની જાહેરાત"
-    }
-   ]
-  },
-  {
-   "amountCr": 2000.0,
-   "amountRaw": "₹2,000 crore",
-   "company": "Groww",
-   "confidence": "medium",
-   "confirmed": false,
-   "createdAt": "2026-09-16T01:31:29.740857+00:00",
-   "dealType": "block deal",
-   "enrichmentState": null,
-   "id": 858,
-   "individuals": [],
-   "listed": true,
-   "oneLine": "Peak XV Partners and Sequoia Capital likely to sell shares in Groww via block deal.",
-   "primaryOutlet": "cnbctv18.com",
-   "seller": "Peak XV Partners, Sequoia Capital",
-   "sizeBand": null,
-   "sizeSource": "stated",
-   "sourceCount": 8,
-   "ticker": "GROWW.NS",
-   "updatedAt": "2026-09-22T05:25:44.926008+00:00",
-   "updates": [
-    {
-     "attachedAt": "2026-09-16T04:31:10.841281+00:00",
-     "title": "Groww shares fall over 3% after block deal worth nearly ₹2,000 crore"
-    },
-    {
-     "attachedAt": "2026-09-16T04:31:11.092575+00:00",
-     "title": "Groww shares fall 2.5% after 1.69% equity sold in Rs 1,999-crore block deal; Peak XV, Sequoia likely sellers"
-    },
-    {
-     "attachedAt": "2026-09-16T04:31:11.096519+00:00",
-     "title": "Groww block deal alert: Peak XV, Sequoia Capital likely to sell stake. Here’s what you should know"
-    },
-    {
-     "attachedAt": "2026-09-16T06:31:19.406313+00:00",
-     "title": "Groww Shares Fall 3% As Rs 1,999 Cr Block Deal Changes Hands"
-    },
-    {
-     "attachedAt": "2026-09-16T07:31:17.726870+00:00",
-     "title": "Groww Stock Falls 4% After Peak XV and Sequoia Offload 1.69% Stake Worth ₹1,999 Cr"
-    },
-    {
-     "attachedAt": "2026-09-16T08:31:17.521338+00:00",
-     "title": "Groww shares crash 4.5% after 1.69% equity sold in Rs 1,999-crore block deal; Peak XV, Sequoia likely..."
-    },
-    {
-     "attachedAt": "2026-09-17T01:31:25.690619+00:00",
-     "title": "Peak XV Partners Sells Groww Shares Worth ₹1,756.2 Cr"
-    }
-   ]
   }
  ],
  "feedWindowDays": 90,
- "generatedAt": "2026-12-04T21:56:54.747485+00:00",
- "totalDeals": 1128
+ "generatedAt": "2026-12-15T11:22:43.995480+00:00",
+ "totalDeals": 1129
 }

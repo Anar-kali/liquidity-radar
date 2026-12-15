@@ -1,0 +1,41 @@
+{
+ "advisers": [],
+ "amountCr": 252.5,
+ "amountRaw": "252.5cr confirmed via NSE block deal",
+ "buyer": null,
+ "company": "Poonawalla Fincorp Ltd",
+ "confidence": "high",
+ "confirmed": true,
+ "createdAt": "2026-12-15T11:22:43.080438+00:00",
+ "dealType": "bulk deal",
+ "enrichmentState": null,
+ "id": 1482,
+ "individuals": [
+  "MAYANK PODDAR"
+ ],
+ "listed": true,
+ "oneLine": "MAYANK PODDAR sold shares in Poonawalla Fincorp Ltd (confirmed, NSE bulk deal)",
+ "primaryUrl": "",
+ "seller": "MAYANK PODDAR",
+ "sizeBand": null,
+ "sizeSource": "stated",
+ "sources": [
+  {
+   "attachedAt": "2026-12-15T11:22:43.081843+00:00",
+   "outlet": "NSE",
+   "resolvable": true,
+   "title": "Poonawalla Fincorp Ltd: bulk deal",
+   "url": ""
+  },
+  {
+   "attachedAt": "2026-12-15T11:22:43.994541+00:00",
+   "outlet": "NSE",
+   "resolvable": true,
+   "title": "Poonawalla Fincorp Ltd: block deal",
+   "url": ""
+  }
+ ],
+ "synopsis": null,
+ "ticker": "POONAWALLA.NS",
+ "updatedAt": "2026-12-15T11:22:43.995480+00:00"
+}

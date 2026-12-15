@@ -5,9 +5,9 @@
    "company": "Quick Heal Tech Ltd",
    "firstTrade": "30-Oct-2026",
    "id": 43,
-   "lastTrade": "10-Dec-2026",
+   "lastTrade": "14-Dec-2026",
    "person": "MICROCURVES TRADING PRIVATE LIMITED",
-   "saleCount": 4,
+   "saleCount": 5,
    "sales": [
     {
      "date": "30-Oct-2026",
@@ -36,10 +36,17 @@
       "bulk"
      ],
      "valueCr": 55.95
+    },
+    {
+     "date": "14-Dec-2026",
+     "sources": [
+      "bulk"
+     ],
+     "valueCr": 7.71
     }
    ],
    "storedTotalCr": 160.12,
-   "totalCr": 160.12,
+   "totalCr": 167.83,
    "weeks": 6
   },
   {
@@ -1622,5 +1629,5 @@
   }
  ],
  "count": 36,
- "generatedAt": "2026-12-04T21:56:54.747485+00:00"
+ "generatedAt": "2026-12-15T11:22:43.995480+00:00"
 }
