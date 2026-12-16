@@ -1,6 +1,54 @@
 {
- "dealCount": 546,
+ "dealCount": 544,
  "deals": [
+  {
+   "amountCr": 165.76,
+   "amountRaw": "165.76cr confirmed via NSE block deal",
+   "company": "Sansera Engineering Ltd",
+   "confidence": "high",
+   "confirmed": true,
+   "createdAt": "2026-12-16T22:09:05.666203+00:00",
+   "dealType": "bulk deal",
+   "enrichmentState": null,
+   "id": 1483,
+   "individuals": [
+    "UNNI KOTHENATH RAJAGOPAL",
+    "FATHERAJ SINGHVI",
+    "D NIVEDITHA",
+    "D NAMITHA"
+   ],
+   "listed": true,
+   "oneLine": "UNNI KOTHENATH RAJAGOPAL sold shares in Sansera Engineering Ltd (confirmed, NSE bulk deal)",
+   "primaryOutlet": "NSE",
+   "seller": "UNNI KOTHENATH RAJAGOPAL",
+   "sizeBand": null,
+   "sizeSource": "stated",
+   "sourceCount": 6,
+   "ticker": "SANSERA.NS",
+   "updatedAt": "2026-12-16T22:09:05.700463+00:00",
+   "updates": [
+    {
+     "attachedAt": "2026-12-16T22:09:05.671060+00:00",
+     "title": "Sansera Engineering Ltd: bulk deal"
+    },
+    {
+     "attachedAt": "2026-12-16T22:09:05.681910+00:00",
+     "title": "Sansera Engineering Ltd: block deal"
+    },
+    {
+     "attachedAt": "2026-12-16T22:09:05.686194+00:00",
+     "title": "Sansera Engineering Ltd: block deal"
+    },
+    {
+     "attachedAt": "2026-12-16T22:09:05.695466+00:00",
+     "title": "Sansera Engineering Ltd: block deal"
+    },
+    {
+     "attachedAt": "2026-12-16T22:09:05.699516+00:00",
+     "title": "Sansera Engineering Ltd: block deal"
+    }
+   ]
+  },
   {
    "amountCr": 252.5,
    "amountRaw": "252.5cr confirmed via NSE block deal",
@@ -16378,110 +16426,9 @@
      "title": "Hyderabad Granules promoter sells 7% stake to raise 1.5k crore"
     }
    ]
-  },
-  {
-   "amountCr": 2890.8,
-   "amountRaw": "$328.5 million",
-   "company": "Yatharth Hospitals",
-   "confidence": "medium",
-   "confirmed": false,
-   "createdAt": "2026-09-17T08:31:15.819990+00:00",
-   "dealType": "strategic buyout",
-   "enrichmentState": null,
-   "id": 892,
-   "individuals": [],
-   "listed": false,
-   "oneLine": "Advent International to invest $328.5 million in Yatharth Hospitals",
-   "primaryOutlet": "Business Line",
-   "seller": "Yatharth Hospitals",
-   "sizeBand": null,
-   "sizeSource": "stated",
-   "sourceCount": 4,
-   "ticker": null,
-   "updatedAt": "2026-09-22T05:25:44.626626+00:00",
-   "updates": [
-    {
-     "attachedAt": "2026-09-17T10:31:18.782100+00:00",
-     "title": "Advent International Bets Rs 3,150 Crore On Yatharth Hospitals, Buys 24.9% Stake"
-    },
-    {
-     "attachedAt": "2026-09-18T01:31:32.027080+00:00",
-     "title": "Advent International To Mop Up Nearly 25% Stake In Yatharth Hospitals For Rs 3,150 Crore"
-    },
-    {
-     "attachedAt": "2026-09-18T05:31:22.178521+00:00",
-     "title": "Yatharth Hospitals shares rally 10% to fresh record high as Advent set to acquire 25% stake; stock up 20%"
-    }
-   ]
-  },
-  {
-   "amountCr": 282.0,
-   "amountRaw": "Rs 282 crore",
-   "company": "Emami",
-   "confidence": "medium",
-   "confirmed": false,
-   "createdAt": "2026-09-17T08:31:15.811830+00:00",
-   "dealType": "promoter sale",
-   "enrichmentState": null,
-   "id": 891,
-   "individuals": [],
-   "listed": true,
-   "oneLine": "Emami announces Rs 282 crore share buyback",
-   "primaryOutlet": "Zee Business",
-   "seller": "open market shareholders",
-   "sizeBand": null,
-   "sizeSource": "stated",
-   "sourceCount": 4,
-   "ticker": "EMAMILTD.NS",
-   "updatedAt": "2026-09-17T08:31:22.787997+00:00",
-   "updates": [
-    {
-     "attachedAt": "2026-09-17T08:31:15.815921+00:00",
-     "title": "Emami shares jump 7% as board approves buyback plans of ₹282 crore; check price, other details"
-    },
-    {
-     "attachedAt": "2026-09-17T10:31:18.786061+00:00",
-     "title": "Emami board approves Rs 282 crore share buyback at maximum price of Rs 475"
-    },
-    {
-     "attachedAt": "2026-09-21T01:36:15.001458+00:00",
-     "title": "Emami Approves Rs 282 Crore Share Buyback At Rs 475"
-    }
-   ]
-  },
-  {
-   "amountCr": 3150.0,
-   "amountRaw": "₹3,150 crore",
-   "company": "Yatharth Hospital",
-   "confidence": "medium",
-   "confirmed": false,
-   "createdAt": "2026-09-17T08:31:15.804918+00:00",
-   "dealType": "strategic buyout",
-   "enrichmentState": null,
-   "id": 890,
-   "individuals": [],
-   "listed": true,
-   "oneLine": "Advent International buys 24.9% stake in Yatharth Hospital for Rs 3,150 crore",
-   "primaryOutlet": "Fortune India",
-   "seller": "Yatharth Hospital and Trauma Care Services",
-   "sizeBand": null,
-   "sizeSource": "stated",
-   "sourceCount": 3,
-   "ticker": "YATHARTH.NS",
-   "updatedAt": "2026-09-22T05:25:44.623687+00:00",
-   "updates": [
-    {
-     "attachedAt": "2026-09-17T08:31:15.809007+00:00",
-     "title": "Advent International joins India’s hospital gold rush with Rs 3,150 crore Yatharth bet"
-    },
-    {
-     "attachedAt": "2026-09-18T02:31:04.273830+00:00",
-     "title": "Advent International to acquire 24.9% stake in Yatharth Hospital for Rs 3150 crore"
-    }
-   ]
   }
  ],
  "feedWindowDays": 90,
- "generatedAt": "2026-12-15T11:22:43.995480+00:00",
- "totalDeals": 1129
+ "generatedAt": "2026-12-16T22:09:05.700463+00:00",
+ "totalDeals": 1130
 }

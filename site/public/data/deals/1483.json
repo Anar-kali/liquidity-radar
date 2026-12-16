@@ -1,0 +1,72 @@
+{
+ "advisers": [],
+ "amountCr": 165.76,
+ "amountRaw": "165.76cr confirmed via NSE block deal",
+ "buyer": null,
+ "company": "Sansera Engineering Ltd",
+ "confidence": "high",
+ "confirmed": true,
+ "createdAt": "2026-12-16T22:09:05.666203+00:00",
+ "dealType": "bulk deal",
+ "enrichmentState": null,
+ "id": 1483,
+ "individuals": [
+  "UNNI KOTHENATH RAJAGOPAL",
+  "FATHERAJ SINGHVI",
+  "D NIVEDITHA",
+  "D NAMITHA"
+ ],
+ "listed": true,
+ "oneLine": "UNNI KOTHENATH RAJAGOPAL sold shares in Sansera Engineering Ltd (confirmed, NSE bulk deal)",
+ "primaryUrl": "",
+ "seller": "UNNI KOTHENATH RAJAGOPAL",
+ "sizeBand": null,
+ "sizeSource": "stated",
+ "sources": [
+  {
+   "attachedAt": "2026-12-16T22:09:05.667277+00:00",
+   "outlet": "NSE",
+   "resolvable": true,
+   "title": "Sansera Engineering Ltd: bulk deal",
+   "url": ""
+  },
+  {
+   "attachedAt": "2026-12-16T22:09:05.671060+00:00",
+   "outlet": "NSE",
+   "resolvable": true,
+   "title": "Sansera Engineering Ltd: bulk deal",
+   "url": ""
+  },
+  {
+   "attachedAt": "2026-12-16T22:09:05.681910+00:00",
+   "outlet": "NSE",
+   "resolvable": true,
+   "title": "Sansera Engineering Ltd: block deal",
+   "url": ""
+  },
+  {
+   "attachedAt": "2026-12-16T22:09:05.686194+00:00",
+   "outlet": "NSE",
+   "resolvable": true,
+   "title": "Sansera Engineering Ltd: block deal",
+   "url": ""
+  },
+  {
+   "attachedAt": "2026-12-16T22:09:05.695466+00:00",
+   "outlet": "NSE",
+   "resolvable": true,
+   "title": "Sansera Engineering Ltd: block deal",
+   "url": ""
+  },
+  {
+   "attachedAt": "2026-12-16T22:09:05.699516+00:00",
+   "outlet": "NSE",
+   "resolvable": true,
+   "title": "Sansera Engineering Ltd: block deal",
+   "url": ""
+  }
+ ],
+ "synopsis": null,
+ "ticker": "SANSERA.NS",
+ "updatedAt": "2026-12-16T22:09:05.700463+00:00"
+}
