@@ -1,13 +1,62 @@
 {
  "alerts": [
   {
+   "alertedAt": "2026-12-16T06:57:01.224638+00:00",
+   "company": "Quick Heal Tech Ltd",
+   "firstTrade": "04-Dec-2026",
+   "id": 44,
+   "lastTrade": "15-Dec-2026",
+   "person": "HRTI PRIVATE LIMITED",
+   "saleCount": 5,
+   "sales": [
+    {
+     "date": "04-Dec-2026",
+     "sources": [
+      "bulk"
+     ],
+     "valueCr": 4.99
+    },
+    {
+     "date": "09-Dec-2026",
+     "sources": [
+      "bulk"
+     ],
+     "valueCr": 48.57
+    },
+    {
+     "date": "10-Dec-2026",
+     "sources": [
+      "bulk"
+     ],
+     "valueCr": 58.59
+    },
+    {
+     "date": "14-Dec-2026",
+     "sources": [
+      "bulk"
+     ],
+     "valueCr": 15.67
+    },
+    {
+     "date": "15-Dec-2026",
+     "sources": [
+      "bulk"
+     ],
+     "valueCr": 36.17
+    }
+   ],
+   "storedTotalCr": 163.99,
+   "totalCr": 163.99,
+   "weeks": 2
+  },
+  {
    "alertedAt": "2026-12-11T07:08:20.509399+00:00",
    "company": "Quick Heal Tech Ltd",
    "firstTrade": "30-Oct-2026",
    "id": 43,
-   "lastTrade": "14-Dec-2026",
+   "lastTrade": "15-Dec-2026",
    "person": "MICROCURVES TRADING PRIVATE LIMITED",
-   "saleCount": 5,
+   "saleCount": 6,
    "sales": [
     {
      "date": "30-Oct-2026",
@@ -43,11 +92,18 @@
       "bulk"
      ],
      "valueCr": 7.71
+    },
+    {
+     "date": "15-Dec-2026",
+     "sources": [
+      "bulk"
+     ],
+     "valueCr": 9.97
     }
    ],
    "storedTotalCr": 160.12,
-   "totalCr": 167.83,
-   "weeks": 6
+   "totalCr": 177.8,
+   "weeks": 7
   },
   {
    "alertedAt": "2026-12-10T04:59:47.531893+00:00",
@@ -1628,6 +1684,6 @@
    "weeks": 15
   }
  ],
- "count": 36,
+ "count": 37,
  "generatedAt": "2026-12-15T11:22:43.995480+00:00"
 }
