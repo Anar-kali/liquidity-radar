@@ -1,6 +1,109 @@
 {
- "dealCount": 471,
+ "dealCount": 454,
  "deals": [
+  {
+   "amountCr": 302.57,
+   "amountRaw": "302.57cr confirmed via NSE block deal",
+   "company": "Network18 Media & Inv Ltd",
+   "confidence": "high",
+   "confirmed": true,
+   "createdAt": "2026-12-23T19:53:40.562937+00:00",
+   "dealType": "bulk deal",
+   "enrichmentState": null,
+   "id": 1485,
+   "individuals": [
+    "ADVENTURE MARKETING PRIVATE LIMITED",
+    "COLORFUL MEDIA PRIVATE LIMITED",
+    "RB MEDIA HOLDINGS PRIVATE LIMITED",
+    "RB MEDIASOFT PRIVATE LIMITED",
+    "RRB MEDIASOFT PRIVATE LIMITED",
+    "WATERMARK INFRATECH PRIVATE LIMITED"
+   ],
+   "listed": false,
+   "oneLine": "ADVENTURE MARKETING PRIVATE LIMITED sold shares in Network18 Media & Inv Ltd (confirmed, NSE bulk deal)",
+   "primaryOutlet": "NSE",
+   "seller": "ADVENTURE MARKETING PRIVATE LIMITED",
+   "sizeBand": null,
+   "sizeSource": "stated",
+   "sourceCount": 12,
+   "ticker": null,
+   "updatedAt": "2026-12-23T19:53:40.619150+00:00",
+   "updates": [
+    {
+     "attachedAt": "2026-12-23T19:53:40.566781+00:00",
+     "title": "Network18 Media & Inv Ltd: bulk deal"
+    },
+    {
+     "attachedAt": "2026-12-23T19:53:40.570485+00:00",
+     "title": "Network18 Media & Inv Ltd: bulk deal"
+    },
+    {
+     "attachedAt": "2026-12-23T19:53:40.574378+00:00",
+     "title": "Network18 Media & Inv Ltd: bulk deal"
+    },
+    {
+     "attachedAt": "2026-12-23T19:53:40.578444+00:00",
+     "title": "Network18 Media & Inv Ltd: bulk deal"
+    },
+    {
+     "attachedAt": "2026-12-23T19:53:40.582411+00:00",
+     "title": "Network18 Media & Inv Ltd: bulk deal"
+    },
+    {
+     "attachedAt": "2026-12-23T19:53:40.598421+00:00",
+     "title": "Network18 Media & Inv Ltd: block deal"
+    },
+    {
+     "attachedAt": "2026-12-23T19:53:40.602361+00:00",
+     "title": "Network18 Media & Inv Ltd: block deal"
+    },
+    {
+     "attachedAt": "2026-12-23T19:53:40.606223+00:00",
+     "title": "Network18 Media & Inv Ltd: block deal"
+    },
+    {
+     "attachedAt": "2026-12-23T19:53:40.610155+00:00",
+     "title": "Network18 Media & Inv Ltd: block deal"
+    },
+    {
+     "attachedAt": "2026-12-23T19:53:40.613964+00:00",
+     "title": "Network18 Media & Inv Ltd: block deal"
+    },
+    {
+     "attachedAt": "2026-12-23T19:53:40.617891+00:00",
+     "title": "Network18 Media & Inv Ltd: block deal"
+    }
+   ]
+  },
+  {
+   "amountCr": 174.98,
+   "amountRaw": "174.98cr confirmed via NSE block deal",
+   "company": "Dalmia Bharat Sug In Ltd",
+   "confidence": "high",
+   "confirmed": true,
+   "createdAt": "2026-12-23T19:53:40.534289+00:00",
+   "dealType": "bulk deal",
+   "enrichmentState": null,
+   "id": 1484,
+   "individuals": [
+    "DALMIA BHARAT LIMITED"
+   ],
+   "listed": false,
+   "oneLine": "DALMIA BHARAT LIMITED sold shares in Dalmia Bharat Sug In Ltd (confirmed, NSE bulk deal)",
+   "primaryOutlet": "NSE",
+   "seller": "DALMIA BHARAT LIMITED",
+   "sizeBand": null,
+   "sizeSource": "stated",
+   "sourceCount": 2,
+   "ticker": null,
+   "updatedAt": "2026-12-23T19:53:40.595380+00:00",
+   "updates": [
+    {
+     "attachedAt": "2026-12-23T19:53:40.594578+00:00",
+     "title": "Dalmia Bharat Sug In Ltd: block deal"
+    }
+   ]
+  },
   {
    "amountCr": 165.76,
    "amountRaw": "165.76cr confirmed via NSE block deal",
@@ -13604,540 +13707,9 @@
    "ticker": null,
    "updatedAt": "2026-09-25T01:31:20.776265+00:00",
    "updates": []
-  },
-  {
-   "amountCr": 202.0,
-   "amountRaw": "₹202 Cr",
-   "company": "FirstCry",
-   "confidence": "medium",
-   "confirmed": false,
-   "createdAt": "2026-09-24T17:31:14.007478+00:00",
-   "dealType": "block deal",
-   "enrichmentState": null,
-   "id": 1004,
-   "individuals": [],
-   "listed": true,
-   "oneLine": "Private equity investors exit FirstCry in bulk and block deals.",
-   "primaryOutlet": "Moneycontrol.com",
-   "seller": "PE investors",
-   "sizeBand": null,
-   "sizeSource": "stated",
-   "sourceCount": 3,
-   "ticker": "FIRSTCRY.NS",
-   "updatedAt": "2026-09-25T01:31:14.083256+00:00",
-   "updates": [
-    {
-     "attachedAt": "2026-09-25T01:31:14.082353+00:00",
-     "title": "TPG Exits FirstCry With ₹202 Cr Bulk Deal"
-    },
-    {
-     "attachedAt": "2026-09-25T04:46:07.482237+00:00",
-     "title": "TPG Exits FirstCry Through Rs 202 Cr Bulk Deal"
-    }
-   ]
-  },
-  {
-   "amountCr": 513.0,
-   "amountRaw": "₹513 cr",
-   "company": "BlueStone",
-   "confidence": "medium",
-   "confirmed": false,
-   "createdAt": "2026-09-24T16:31:58.191150+00:00",
-   "dealType": "block deal",
-   "enrichmentState": null,
-   "id": 1002,
-   "individuals": [],
-   "listed": true,
-   "oneLine": "Accel and 360 ONE offloaded BlueStone shares via block deals worth Rs 513 cr.",
-   "primaryOutlet": "Inc42",
-   "seller": "Accel and 360 ONE",
-   "sizeBand": null,
-   "sizeSource": "stated",
-   "sourceCount": 5,
-   "ticker": "BLUESTONE.NS",
-   "updatedAt": "2026-09-25T09:16:02.541733+00:00",
-   "updates": [
-    {
-     "attachedAt": "2026-09-25T07:01:12.614937+00:00",
-     "title": "Accel India sells 2.5% stake in Bluestone Jewellery"
-    },
-    {
-     "attachedAt": "2026-09-25T09:16:02.540689+00:00",
-     "title": "Accel India, 360 ONE Group sell over 4% stake in BlueStone for ₹513 cr"
-    },
-    {
-     "attachedAt": "2026-09-25T12:16:01.753417+00:00",
-     "title": "Accel, 360 ONE offload 4.07% stake in BlueStone for Rs 513 Cr via bulk deals"
-    },
-    {
-     "attachedAt": "2026-09-25T16:01:25.012131+00:00",
-     "title": "Accel, 360 ONE sell Rs 513 cr BlueStone stake"
-    }
-   ]
-  },
-  {
-   "amountCr": 326.0,
-   "amountRaw": "Rs 326 crore",
-   "company": "Electromech Infraprojects",
-   "confidence": "medium",
-   "confirmed": false,
-   "createdAt": "2026-09-24T15:34:58.236183+00:00",
-   "dealType": "IPO-OFS",
-   "enrichmentState": null,
-   "id": 1001,
-   "individuals": [
-    "Shreyas Shibulal"
-   ],
-   "listed": false,
-   "oneLine": "Electromech Infraprojects files IPO papers to raise Rs 326 crore via fresh issue.",
-   "primaryOutlet": "Moneycontrol.com",
-   "seller": "Maniar family (promoters) and investor AIG Direct LLC",
-   "sizeBand": null,
-   "sizeSource": "stated",
-   "sourceCount": 5,
-   "ticker": null,
-   "updatedAt": "2026-09-24T15:48:24.531324+00:00",
-   "updates": [
-    {
-     "attachedAt": "2026-10-05T11:31:35.678685+00:00",
-     "title": "Electromech Infraprojects Limited- DRHPElectromech Infraprojects Limited"
-    },
-    {
-     "attachedAt": "2026-10-05T11:31:35.688136+00:00",
-     "title": "Electromech Infraprojects Limited"
-    },
-    {
-     "attachedAt": "2026-10-26T13:39:05.760392+00:00",
-     "title": "Electromech Infraprojects files DRHP for IPO with fresh issue of up to ₹326 crore"
-    },
-    {
-     "attachedAt": "2026-10-26T16:16:36.700193+00:00",
-     "title": "Electromech Infraprojects Files DRHP For Rs 326 Cr Fresh Issue, OFS Of 18.91 Lakh Shares"
-    }
-   ]
-  },
-  {
-   "amountCr": 168.0,
-   "amountRaw": "Rs 168 crore",
-   "company": "SN Genelab",
-   "confidence": "medium",
-   "confirmed": false,
-   "createdAt": "2026-09-24T15:34:58.225359+00:00",
-   "dealType": "strategic buyout",
-   "enrichmentState": null,
-   "id": 1000,
-   "individuals": [],
-   "listed": false,
-   "oneLine": "Dr Lal PathLabs to acquire 70% stake in SN Genelab for Rs 168 crore.",
-   "primaryOutlet": "ET Corporate",
-   "seller": "SN Genelab",
-   "sizeBand": null,
-   "sizeSource": "stated",
-   "sourceCount": 2,
-   "ticker": null,
-   "updatedAt": "2026-09-24T15:43:13.566795+00:00",
-   "updates": [
-    {
-     "attachedAt": "2026-09-25T06:31:13.835822+00:00",
-     "title": "Dr Lal PathLabs to acquire 70% stake in Gujarat-based SN Genelab for up to ₹199.5 Cr"
-    }
-   ]
-  },
-  {
-   "amountCr": 450.12,
-   "amountRaw": "₹450.12 Crore",
-   "company": "Godrej Consumer Products",
-   "confidence": "medium",
-   "confirmed": false,
-   "createdAt": "2026-09-24T15:34:58.215871+00:00",
-   "dealType": "block deal",
-   "enrichmentState": null,
-   "id": 999,
-   "individuals": [],
-   "listed": true,
-   "oneLine": "Godrej Industries sold a stake in Godrej Consumer for ₹450.12 Crore.",
-   "primaryOutlet": "Sahi",
-   "seller": "Godrej Industries",
-   "sizeBand": null,
-   "sizeSource": "stated",
-   "sourceCount": 1,
-   "ticker": "GODREJCP.NS",
-   "updatedAt": "2026-09-24T15:36:04.274121+00:00",
-   "updates": []
-  },
-  {
-   "amountCr": 3100.0,
-   "amountRaw": "INR 3,100-crore",
-   "company": "GAIL Gas",
-   "confidence": "medium",
-   "confirmed": false,
-   "createdAt": "2026-09-24T15:34:58.186899+00:00",
-   "dealType": "IPO-OFS",
-   "enrichmentState": "failed",
-   "id": 998,
-   "individuals": [],
-   "listed": false,
-   "oneLine": "GAIL Gas is looking for bankers to manage its INR 3,100-crore IPO.",
-   "primaryOutlet": "Prop News Time",
-   "seller": null,
-   "sizeBand": null,
-   "sizeSource": "stated",
-   "sourceCount": 1,
-   "ticker": null,
-   "updatedAt": "2026-09-24T15:34:58.186899+00:00",
-   "updates": []
-  },
-  {
-   "amountCr": 250.0,
-   "amountRaw": "Rs 250 crore",
-   "company": "DSP Design Associates",
-   "confidence": "medium",
-   "confirmed": false,
-   "createdAt": "2026-09-24T13:37:39.203377+00:00",
-   "dealType": "strategic buyout",
-   "enrichmentState": null,
-   "id": 997,
-   "individuals": [
-    "Bimal Desai",
-    "Anuj Puri"
-   ],
-   "listed": false,
-   "oneLine": "Anarock acquires a 51% stake in DSP Design Associates for Rs 250 crore, cashing out founders.",
-   "primaryOutlet": "ET Corporate",
-   "seller": "Founding leadership of DSP Design Associates",
-   "sizeBand": null,
-   "sizeSource": "stated",
-   "sourceCount": 1,
-   "ticker": null,
-   "updatedAt": "2026-09-24T13:37:59.280993+00:00",
-   "updates": []
-  },
-  {
-   "amountCr": 218.0,
-   "amountRaw": "₹218 crore",
-   "company": "SRIT India",
-   "confidence": "medium",
-   "confirmed": false,
-   "createdAt": "2026-09-24T12:02:12.836026+00:00",
-   "dealType": "IPO-OFS",
-   "enrichmentState": null,
-   "id": 996,
-   "individuals": [],
-   "listed": true,
-   "oneLine": "SRIT India plans to raise ₹218 crore via an IPO.",
-   "primaryOutlet": "TradingView",
-   "seller": "SRIT India",
-   "sizeBand": null,
-   "sizeSource": "stated",
-   "sourceCount": 4,
-   "ticker": "SRIT.NS",
-   "updatedAt": "2026-09-24T12:02:16.975989+00:00",
-   "updates": [
-    {
-     "attachedAt": "2026-09-28T11:31:13.182162+00:00",
-     "title": "SRIT India Limited - RHPSRIT India Limited"
-    },
-    {
-     "attachedAt": "2026-09-28T11:31:13.191018+00:00",
-     "title": "SRIT India Limited"
-    },
-    {
-     "attachedAt": "2026-10-01T09:16:02.929413+00:00",
-     "title": "SRIT India Limited"
-    }
-   ]
-  },
-  {
-   "amountCr": null,
-   "amountRaw": null,
-   "company": "Skoda Auto Volkswagen India Pvt",
-   "confidence": "medium",
-   "confirmed": false,
-   "createdAt": "2026-09-24T11:31:03.532073+00:00",
-   "dealType": "strategic buyout",
-   "enrichmentState": null,
-   "id": 995,
-   "individuals": [],
-   "listed": false,
-   "oneLine": "JSW seeks a majority stake in Skoda Auto Volkswagen India",
-   "primaryOutlet": "Mint",
-   "seller": "Volkswagen AG",
-   "sizeBand": "OVER_2000",
-   "sizeSource": "band",
-   "sourceCount": 1,
-   "ticker": null,
-   "updatedAt": "2026-09-24T11:31:07.410385+00:00",
-   "updates": []
-  },
-  {
-   "amountCr": null,
-   "amountRaw": null,
-   "company": "Quality Enviro Engineers",
-   "confidence": "medium",
-   "confirmed": false,
-   "createdAt": "2026-09-24T10:16:05.924776+00:00",
-   "dealType": "unknown",
-   "enrichmentState": null,
-   "id": 994,
-   "individuals": [
-    "Ashwani Srivastava",
-    "Neha Srivastava",
-    "Rajiv Kumar",
-    "Devendra Singh",
-    "Amit Kumar Gupta",
-    "Puneet Singh Marwah"
-   ],
-   "listed": false,
-   "oneLine": "Quality Enviro Engineers plans an SME IPO.",
-   "primaryOutlet": "UnlistedZone",
-   "seller": null,
-   "sizeBand": null,
-   "sizeSource": "unknown",
-   "sourceCount": 1,
-   "ticker": null,
-   "updatedAt": "2026-09-24T10:16:20.028833+00:00",
-   "updates": []
-  },
-  {
-   "amountCr": null,
-   "amountRaw": null,
-   "company": "Vardaan Biotech Limited",
-   "confidence": "medium",
-   "confirmed": false,
-   "createdAt": "2026-09-24T10:01:18.071609+00:00",
-   "dealType": "DRHP filing",
-   "enrichmentState": "failed",
-   "id": 993,
-   "individuals": [],
-   "listed": false,
-   "oneLine": "Vardaan Biotech Limited files DRHP with SEBI for an upcoming IPO.",
-   "primaryOutlet": "Draft Abridged Prospectus",
-   "seller": null,
-   "sizeBand": null,
-   "sizeSource": "unknown",
-   "sourceCount": 2,
-   "ticker": null,
-   "updatedAt": "2026-09-24T10:01:18.071609+00:00",
-   "updates": [
-    {
-     "attachedAt": "2026-09-24T10:01:18.082222+00:00",
-     "title": "VARDAAN BIOTECH LIMITED"
-    }
-   ]
-  },
-  {
-   "amountCr": null,
-   "amountRaw": null,
-   "company": "Oscar Global",
-   "confidence": "medium",
-   "confirmed": false,
-   "createdAt": "2026-09-24T07:01:13.993187+00:00",
-   "dealType": "open offer",
-   "enrichmentState": null,
-   "id": 992,
-   "individuals": [
-    "Gopal Bhatter"
-   ],
-   "listed": false,
-   "oneLine": "JBCG Advisory announces an open offer following a control change in Oscar Global.",
-   "primaryOutlet": "Whalesbook",
-   "seller": "Gopal Bhatter and Gopal Bhatter HUF",
-   "sizeBand": null,
-   "sizeSource": "unknown",
-   "sourceCount": 1,
-   "ticker": null,
-   "updatedAt": "2026-09-24T07:01:18.328881+00:00",
-   "updates": []
-  },
-  {
-   "amountCr": null,
-   "amountRaw": null,
-   "company": "Sammaan Capital",
-   "confidence": "medium",
-   "confirmed": false,
-   "createdAt": "2026-09-24T05:01:10.657918+00:00",
-   "dealType": "strategic buyout",
-   "enrichmentState": "failed",
-   "id": 991,
-   "individuals": [],
-   "listed": true,
-   "oneLine": "Avenir Investment acquires control of Sammaan Capital",
-   "primaryOutlet": "scanx.trade",
-   "seller": null,
-   "sizeBand": null,
-   "sizeSource": "mcap_plausible",
-   "sourceCount": 1,
-   "ticker": "SAMMAANCAP.NS",
-   "updatedAt": "2026-09-24T05:01:10.657918+00:00",
-   "updates": []
-  },
-  {
-   "amountCr": 300.0,
-   "amountRaw": "Rs 300 crore",
-   "company": "Koolking Industries",
-   "confidence": "medium",
-   "confirmed": false,
-   "createdAt": "2026-09-24T04:45:58.336754+00:00",
-   "dealType": "DRHP filing",
-   "enrichmentState": null,
-   "id": 990,
-   "individuals": [],
-   "listed": false,
-   "oneLine": "Koolking Industries files IPO papers to raise Rs 300 crore.",
-   "primaryOutlet": "Moneycontrol.com",
-   "seller": "promoters",
-   "sizeBand": null,
-   "sizeSource": "stated",
-   "sourceCount": 4,
-   "ticker": null,
-   "updatedAt": "2026-09-24T04:46:02.298277+00:00",
-   "updates": [
-    {
-     "attachedAt": "2026-09-28T12:17:22.576536+00:00",
-     "title": "Koolking Industries India Limited files DHRP for IPO"
-    },
-    {
-     "attachedAt": "2026-10-05T06:01:33.998235+00:00",
-     "title": "Koolking Industries India Limited – DRHPKoolking Industries India Limited"
-    },
-    {
-     "attachedAt": "2026-10-05T06:01:34.007723+00:00",
-     "title": "Koolking Industries India Limited"
-    }
-   ]
-  },
-  {
-   "amountCr": 357.0,
-   "amountRaw": "₹357 Crore",
-   "company": "ABD",
-   "confidence": "medium",
-   "confirmed": false,
-   "createdAt": "2026-09-24T04:01:14.252395+00:00",
-   "dealType": "promoter sale",
-   "enrichmentState": null,
-   "id": 989,
-   "individuals": [
-    "Bina Kishore Chhabria"
-   ],
-   "listed": false,
-   "oneLine": "ABD promoter sells a 1.96% stake for ₹357 crore, receiving a cash payout.",
-   "primaryOutlet": "HDFC Sky",
-   "seller": "ABD Promoter",
-   "sizeBand": null,
-   "sizeSource": "stated",
-   "sourceCount": 1,
-   "ticker": null,
-   "updatedAt": "2026-09-24T04:01:29.666504+00:00",
-   "updates": []
-  },
-  {
-   "amountCr": 2000.0,
-   "amountRaw": "Rs 2,000-2,500 crore",
-   "company": "AssetGro Fintech",
-   "confidence": "medium",
-   "confirmed": false,
-   "createdAt": "2026-09-24T01:31:13.350409+00:00",
-   "dealType": "IPO-OFS",
-   "enrichmentState": null,
-   "id": 988,
-   "individuals": [],
-   "listed": false,
-   "oneLine": "AssetGro Fintech plans an IPO filing with Sebi targeting Rs 2,000-2,500 crore.",
-   "primaryOutlet": "The Economic Times",
-   "seller": "existing shareholders",
-   "sizeBand": null,
-   "sizeSource": "stated",
-   "sourceCount": 3,
-   "ticker": null,
-   "updatedAt": "2026-09-24T01:31:31.432175+00:00",
-   "updates": [
-    {
-     "attachedAt": "2026-09-28T12:17:22.526041+00:00",
-     "title": "StockGro parent AssetGro Fintech prepares confidential IPO filing"
-    },
-    {
-     "attachedAt": "2026-09-29T12:46:09.795342+00:00",
-     "title": "StockGro parent AssetGro Fintech files confidential pre-filed IPO papers with Sebi"
-    }
-   ]
-  },
-  {
-   "amountCr": 1500.0,
-   "amountRaw": "Rs 1,500 crore",
-   "company": "WhiteOak Capital",
-   "confidence": "medium",
-   "confirmed": false,
-   "createdAt": "2026-09-24T01:31:13.335545+00:00",
-   "dealType": "IPO-OFS",
-   "enrichmentState": null,
-   "id": 987,
-   "individuals": [
-    "Prashant Khemka"
-   ],
-   "listed": false,
-   "oneLine": "WhiteOak Capital plans D-Street foray with a Rs 1,500 crore IPO.",
-   "primaryOutlet": "The Economic Times",
-   "seller": "WhiteOak Capital",
-   "sizeBand": null,
-   "sizeSource": "stated",
-   "sourceCount": 1,
-   "ticker": null,
-   "updatedAt": "2026-09-24T01:31:27.344877+00:00",
-   "updates": []
-  },
-  {
-   "amountCr": 678.3,
-   "amountRaw": "9% x mcap ~Rs 7536cr = ~Rs 678cr",
-   "company": "Nephrocare Health Services",
-   "confidence": "medium",
-   "confirmed": false,
-   "createdAt": "2026-09-24T01:31:13.319072+00:00",
-   "dealType": "block deal",
-   "enrichmentState": null,
-   "id": 986,
-   "individuals": [
-    "Vikram Vuppala"
-   ],
-   "listed": true,
-   "oneLine": "Investors likely to sell a 9% stake in Nephrocare Health Services in a block deal.",
-   "primaryOutlet": "IndiaIPO",
-   "seller": "Investors",
-   "sizeBand": null,
-   "sizeSource": "computed",
-   "sourceCount": 2,
-   "ticker": "NEPHROPLUS.NS",
-   "updatedAt": "2026-09-24T01:31:23.428351+00:00",
-   "updates": [
-    {
-     "attachedAt": "2026-09-25T02:46:00.337543+00:00",
-     "title": "Nephrocare investors to sell 9% stake for Rs 650 crore under block deal"
-    }
-   ]
-  },
-  {
-   "amountCr": 650.0,
-   "amountRaw": "Up To Rs 650-Crore",
-   "company": "Nephroplus",
-   "confidence": "medium",
-   "confirmed": false,
-   "createdAt": "2026-09-24T01:31:13.283262+00:00",
-   "dealType": "block deal",
-   "enrichmentState": "failed",
-   "id": 985,
-   "individuals": [],
-   "listed": false,
-   "oneLine": "Investcorp, Bessemer and promoters are likely to offload stake in a block deal worth up to Rs 650 crore.",
-   "primaryOutlet": "NDTV Profit",
-   "seller": "Investcorp, Bessemer, Promoters",
-   "sizeBand": null,
-   "sizeSource": "stated",
-   "sourceCount": 1,
-   "ticker": null,
-   "updatedAt": "2026-09-24T01:31:13.283262+00:00",
-   "updates": []
   }
  ],
  "feedWindowDays": 90,
- "generatedAt": "2026-12-16T22:09:05.700463+00:00",
- "totalDeals": 1130
+ "generatedAt": "2026-12-23T19:53:40.619150+00:00",
+ "totalDeals": 1132
 }

@@ -1,0 +1,116 @@
+{
+ "advisers": [],
+ "amountCr": 302.57,
+ "amountRaw": "302.57cr confirmed via NSE block deal",
+ "buyer": null,
+ "company": "Network18 Media & Inv Ltd",
+ "confidence": "high",
+ "confirmed": true,
+ "createdAt": "2026-12-23T19:53:40.562937+00:00",
+ "dealType": "bulk deal",
+ "enrichmentState": null,
+ "id": 1485,
+ "individuals": [
+  "ADVENTURE MARKETING PRIVATE LIMITED",
+  "COLORFUL MEDIA PRIVATE LIMITED",
+  "RB MEDIA HOLDINGS PRIVATE LIMITED",
+  "RB MEDIASOFT PRIVATE LIMITED",
+  "RRB MEDIASOFT PRIVATE LIMITED",
+  "WATERMARK INFRATECH PRIVATE LIMITED"
+ ],
+ "listed": false,
+ "oneLine": "ADVENTURE MARKETING PRIVATE LIMITED sold shares in Network18 Media & Inv Ltd (confirmed, NSE bulk deal)",
+ "primaryUrl": "",
+ "seller": "ADVENTURE MARKETING PRIVATE LIMITED",
+ "sizeBand": null,
+ "sizeSource": "stated",
+ "sources": [
+  {
+   "attachedAt": "2026-12-23T19:53:40.563847+00:00",
+   "outlet": "NSE",
+   "resolvable": true,
+   "title": "Network18 Media & Inv Ltd: bulk deal",
+   "url": ""
+  },
+  {
+   "attachedAt": "2026-12-23T19:53:40.566781+00:00",
+   "outlet": "NSE",
+   "resolvable": true,
+   "title": "Network18 Media & Inv Ltd: bulk deal",
+   "url": ""
+  },
+  {
+   "attachedAt": "2026-12-23T19:53:40.570485+00:00",
+   "outlet": "NSE",
+   "resolvable": true,
+   "title": "Network18 Media & Inv Ltd: bulk deal",
+   "url": ""
+  },
+  {
+   "attachedAt": "2026-12-23T19:53:40.574378+00:00",
+   "outlet": "NSE",
+   "resolvable": true,
+   "title": "Network18 Media & Inv Ltd: bulk deal",
+   "url": ""
+  },
+  {
+   "attachedAt": "2026-12-23T19:53:40.578444+00:00",
+   "outlet": "NSE",
+   "resolvable": true,
+   "title": "Network18 Media & Inv Ltd: bulk deal",
+   "url": ""
+  },
+  {
+   "attachedAt": "2026-12-23T19:53:40.582411+00:00",
+   "outlet": "NSE",
+   "resolvable": true,
+   "title": "Network18 Media & Inv Ltd: bulk deal",
+   "url": ""
+  },
+  {
+   "attachedAt": "2026-12-23T19:53:40.598421+00:00",
+   "outlet": "NSE",
+   "resolvable": true,
+   "title": "Network18 Media & Inv Ltd: block deal",
+   "url": ""
+  },
+  {
+   "attachedAt": "2026-12-23T19:53:40.602361+00:00",
+   "outlet": "NSE",
+   "resolvable": true,
+   "title": "Network18 Media & Inv Ltd: block deal",
+   "url": ""
+  },
+  {
+   "attachedAt": "2026-12-23T19:53:40.606223+00:00",
+   "outlet": "NSE",
+   "resolvable": true,
+   "title": "Network18 Media & Inv Ltd: block deal",
+   "url": ""
+  },
+  {
+   "attachedAt": "2026-12-23T19:53:40.610155+00:00",
+   "outlet": "NSE",
+   "resolvable": true,
+   "title": "Network18 Media & Inv Ltd: block deal",
+   "url": ""
+  },
+  {
+   "attachedAt": "2026-12-23T19:53:40.613964+00:00",
+   "outlet": "NSE",
+   "resolvable": true,
+   "title": "Network18 Media & Inv Ltd: block deal",
+   "url": ""
+  },
+  {
+   "attachedAt": "2026-12-23T19:53:40.617891+00:00",
+   "outlet": "NSE",
+   "resolvable": true,
+   "title": "Network18 Media & Inv Ltd: block deal",
+   "url": ""
+  }
+ ],
+ "synopsis": null,
+ "ticker": null,
+ "updatedAt": "2026-12-23T19:53:40.619150+00:00"
+}

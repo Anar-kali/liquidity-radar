@@ -1,0 +1,41 @@
+{
+ "advisers": [],
+ "amountCr": 174.98,
+ "amountRaw": "174.98cr confirmed via NSE block deal",
+ "buyer": null,
+ "company": "Dalmia Bharat Sug In Ltd",
+ "confidence": "high",
+ "confirmed": true,
+ "createdAt": "2026-12-23T19:53:40.534289+00:00",
+ "dealType": "bulk deal",
+ "enrichmentState": null,
+ "id": 1484,
+ "individuals": [
+  "DALMIA BHARAT LIMITED"
+ ],
+ "listed": false,
+ "oneLine": "DALMIA BHARAT LIMITED sold shares in Dalmia Bharat Sug In Ltd (confirmed, NSE bulk deal)",
+ "primaryUrl": "",
+ "seller": "DALMIA BHARAT LIMITED",
+ "sizeBand": null,
+ "sizeSource": "stated",
+ "sources": [
+  {
+   "attachedAt": "2026-12-23T19:53:40.535318+00:00",
+   "outlet": "NSE",
+   "resolvable": true,
+   "title": "Dalmia Bharat Sug In Ltd: bulk deal",
+   "url": ""
+  },
+  {
+   "attachedAt": "2026-12-23T19:53:40.594578+00:00",
+   "outlet": "NSE",
+   "resolvable": true,
+   "title": "Dalmia Bharat Sug In Ltd: block deal",
+   "url": ""
+  }
+ ],
+ "synopsis": null,
+ "ticker": null,
+ "updatedAt": "2026-12-23T19:53:40.595380+00:00"
+}
