@@ -330,9 +330,9 @@
    "company": "BLS Polymers Limited",
    "firstTrade": "03-Nov-2026",
    "id": 36,
-   "lastTrade": "19-Nov-2026",
+   "lastTrade": "28-Dec-2026",
    "person": "MICROCURVES TRADING PRIVATE LIMITED",
-   "saleCount": 7,
+   "saleCount": 8,
    "sales": [
     {
      "date": "03-Nov-2026",
@@ -382,11 +382,18 @@
       "bulk"
      ],
      "valueCr": 40.26
+    },
+    {
+     "date": "28-Dec-2026",
+     "sources": [
+      "bulk"
+     ],
+     "valueCr": 10.24
     }
    ],
    "storedTotalCr": 311.11,
-   "totalCr": 311.11,
-   "weeks": 2
+   "totalCr": 321.35,
+   "weeks": 8
   },
   {
    "alertedAt": "2026-12-01T04:36:51.213100+00:00",
